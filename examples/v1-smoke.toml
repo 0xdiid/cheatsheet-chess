@@ -1,0 +1,32 @@
+# Small integration run. Synthetic positions and few games cannot establish
+# human usability or a stable model ranking.
+[v1]
+tier = "guide1000-work3000"
+word_budget = 1000
+effort_budget = 3000
+# No cumulative game-work cap by default; set game_effort_budget for an explicit ablation.
+games_per_opponent = 4
+max_plies = 200
+
+[[v1.opponents]]
+name = "random"
+kind = "random"
+nominal_elo = 400.0
+
+[[v1.opponents]]
+name = "greedy"
+kind = "greedy"
+nominal_elo = 800.0
+
+[[v1.opponents]]
+name = "sf-1320"
+kind = "stockfish"
+nominal_elo = 1320.0
+uci_elo = 1320
+depth = 6
+
+[authoring]
+dev_suite = "data/synthetic/development.json"
+dev_labels = "data/synthetic/development.labels.json"
+test_suite = "data/synthetic/test.json"
+test_labels = "data/synthetic/test.labels.json"

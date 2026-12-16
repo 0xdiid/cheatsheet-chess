@@ -1,0 +1,134 @@
+{
+  "definitions": [
+    {
+      "body": {
+        "args": [
+          {
+            "name": "piece",
+            "op": "var"
+          }
+        ],
+        "op": "lookup",
+        "values": {
+          "bishop": 3,
+          "king": 0,
+          "knight": 3,
+          "none": 0,
+          "pawn": 1,
+          "queen": 9,
+          "rook": 5
+        }
+      },
+      "id": "value",
+      "parameters": [
+        {
+          "name": "piece",
+          "type": "piece"
+        }
+      ],
+      "returns": "number",
+      "term": "Piece value"
+    },
+    {
+      "body": {
+        "args": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "name": "move",
+                    "op": "var"
+                  }
+                ],
+                "op": "captured"
+              }
+            ],
+            "name": "value",
+            "op": "call"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "name": "move",
+                        "op": "var"
+                      }
+                    ],
+                    "op": "promotion"
+                  },
+                  {
+                    "op": "piece",
+                    "value": "none"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "op": "number",
+                "value": 0
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "name": "move",
+                            "op": "var"
+                          }
+                        ],
+                        "op": "promotion"
+                      }
+                    ],
+                    "name": "value",
+                    "op": "call"
+                  },
+                  {
+                    "op": "number",
+                    "value": 1
+                  }
+                ],
+                "op": "sub"
+              }
+            ],
+            "op": "if"
+          }
+        ],
+        "op": "add"
+      },
+      "id": "gain",
+      "parameters": [
+        {
+          "name": "move",
+          "type": "move"
+        }
+      ],
+      "returns": "number",
+      "term": "Capture and promotion gain"
+    }
+  ],
+  "format_version": 1,
+  "name": "Capture and promotion baseline",
+  "rules": [
+    {
+      "id": "gain",
+      "name": "Prefer a larger immediate gain",
+      "prefer": {
+        "args": [
+          {
+            "name": "move",
+            "op": "var"
+          }
+        ],
+        "name": "gain",
+        "op": "call"
+      },
+      "scan_limit": 218
+    }
+  ]
+}

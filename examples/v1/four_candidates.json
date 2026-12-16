@@ -1,0 +1,492 @@
+{
+  "format_version": 1,
+  "name": "Four candidates: material and safety",
+  "definitions": [
+    {
+      "id": "value",
+      "term": "Piece value",
+      "parameters": [
+        {
+          "name": "piece",
+          "type": "piece"
+        }
+      ],
+      "returns": "number",
+      "body": {
+        "op": "lookup",
+        "args": [
+          {
+            "op": "var",
+            "args": [],
+            "name": "piece"
+          }
+        ],
+        "values": {
+          "none": 0,
+          "pawn": 1,
+          "knight": 3,
+          "bishop": 3,
+          "rook": 5,
+          "queen": 9,
+          "king": 0
+        }
+      }
+    },
+    {
+      "id": "centrality",
+      "term": "Centrality",
+      "parameters": [
+        {
+          "name": "square",
+          "type": "square"
+        }
+      ],
+      "returns": "number",
+      "body": {
+        "op": "add",
+        "args": [
+          {
+            "op": "min",
+            "args": [
+              {
+                "op": "sub",
+                "args": [
+                  {
+                    "op": "file",
+                    "args": [
+                      {
+                        "op": "var",
+                        "args": [],
+                        "name": "square"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "number",
+                    "args": [],
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "op": "sub",
+                "args": [
+                  {
+                    "op": "number",
+                    "args": [],
+                    "value": 8
+                  },
+                  {
+                    "op": "file",
+                    "args": [
+                      {
+                        "op": "var",
+                        "args": [],
+                        "name": "square"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "min",
+            "args": [
+              {
+                "op": "sub",
+                "args": [
+                  {
+                    "op": "rank",
+                    "args": [
+                      {
+                        "op": "var",
+                        "args": [],
+                        "name": "square"
+                      },
+                      {
+                        "op": "color",
+                        "args": [],
+                        "value": "white"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "number",
+                    "args": [],
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "op": "sub",
+                "args": [
+                  {
+                    "op": "number",
+                    "args": [],
+                    "value": 8
+                  },
+                  {
+                    "op": "rank",
+                    "args": [
+                      {
+                        "op": "var",
+                        "args": [],
+                        "name": "square"
+                      },
+                      {
+                        "op": "color",
+                        "args": [],
+                        "value": "white"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gain",
+      "term": "Capture and promotion gain",
+      "parameters": [
+        {
+          "name": "move",
+          "type": "move"
+        }
+      ],
+      "returns": "number",
+      "body": {
+        "op": "add",
+        "args": [
+          {
+            "op": "call",
+            "args": [
+              {
+                "op": "captured",
+                "args": [
+                  {
+                    "op": "var",
+                    "args": [],
+                    "name": "move"
+                  }
+                ]
+              }
+            ],
+            "name": "value"
+          },
+          {
+            "op": "if",
+            "args": [
+              {
+                "op": "eq",
+                "args": [
+                  {
+                    "op": "promotion",
+                    "args": [
+                      {
+                        "op": "var",
+                        "args": [],
+                        "name": "move"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "piece",
+                    "args": [],
+                    "value": "none"
+                  }
+                ]
+              },
+              {
+                "op": "number",
+                "args": [],
+                "value": 0
+              },
+              {
+                "op": "sub",
+                "args": [
+                  {
+                    "op": "call",
+                    "args": [
+                      {
+                        "op": "promotion",
+                        "args": [
+                          {
+                            "op": "var",
+                            "args": [],
+                            "name": "move"
+                          }
+                        ]
+                      }
+                    ],
+                    "name": "value"
+                  },
+                  {
+                    "op": "number",
+                    "args": [],
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "choose",
+      "name": "Compare four candidates",
+      "when": {
+        "op": "bool",
+        "args": [],
+        "value": true
+      },
+      "source": "legal",
+      "scan_limit": 218,
+      "select": "best",
+      "where": {
+        "op": "bool",
+        "args": [],
+        "value": true
+      },
+      "shortlist": {
+        "size": 4,
+        "by": {
+          "op": "add",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "number",
+                  "args": [],
+                  "value": 10
+                },
+                {
+                  "op": "call",
+                  "args": [
+                    {
+                      "op": "var",
+                      "args": [],
+                      "name": "move"
+                    }
+                  ],
+                  "name": "gain"
+                }
+              ]
+            },
+            {
+              "op": "call",
+              "args": [
+                {
+                  "op": "to",
+                  "args": [
+                    {
+                      "op": "var",
+                      "args": [],
+                      "name": "move"
+                    }
+                  ]
+                }
+              ],
+              "name": "centrality"
+            }
+          ]
+        }
+      },
+      "prefer": {
+        "op": "if",
+        "args": [
+          {
+            "op": "after",
+            "args": [
+              {
+                "op": "var",
+                "args": [],
+                "name": "move"
+              },
+              {
+                "op": "mate",
+                "args": []
+              }
+            ]
+          },
+          {
+            "op": "number",
+            "args": [],
+            "value": 100000
+          },
+          {
+            "op": "if",
+            "args": [
+              {
+                "op": "after",
+                "args": [
+                  {
+                    "op": "var",
+                    "args": [],
+                    "name": "move"
+                  },
+                  {
+                    "op": "or",
+                    "args": [
+                      {
+                        "op": "stalemate",
+                        "args": []
+                      },
+                      {
+                        "op": "le",
+                        "args": [
+                          {
+                            "op": "number",
+                            "args": [],
+                            "value": 2
+                          },
+                          {
+                            "op": "repetitions",
+                            "args": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "number",
+                "args": [],
+                "value": -100000
+              },
+              {
+                "op": "sub",
+                "args": [
+                  {
+                    "op": "add",
+                    "args": [
+                      {
+                        "op": "mul",
+                        "args": [
+                          {
+                            "op": "number",
+                            "args": [],
+                            "value": 10
+                          },
+                          {
+                            "op": "call",
+                            "args": [
+                              {
+                                "op": "var",
+                                "args": [],
+                                "name": "move"
+                              }
+                            ],
+                            "name": "gain"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "call",
+                        "args": [
+                          {
+                            "op": "to",
+                            "args": [
+                              {
+                                "op": "var",
+                                "args": [],
+                                "name": "move"
+                              }
+                            ]
+                          }
+                        ],
+                        "name": "centrality"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "mul",
+                    "args": [
+                      {
+                        "op": "number",
+                        "args": [],
+                        "value": 10
+                      },
+                      {
+                        "op": "after",
+                        "args": [
+                          {
+                            "op": "var",
+                            "args": [],
+                            "name": "move"
+                          },
+                          {
+                            "op": "if",
+                            "args": [
+                              {
+                                "op": "attacked",
+                                "args": [
+                                  {
+                                    "op": "to",
+                                    "args": [
+                                      {
+                                        "op": "var",
+                                        "args": [],
+                                        "name": "move"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "op": "color",
+                                    "args": [],
+                                    "value": "opponent"
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "call",
+                                "args": [
+                                  {
+                                    "op": "piece_at",
+                                    "args": [
+                                      {
+                                        "op": "to",
+                                        "args": [
+                                          {
+                                            "op": "var",
+                                            "args": [],
+                                            "name": "move"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ],
+                                "name": "value"
+                              },
+                              {
+                                "op": "number",
+                                "args": [],
+                                "value": 0
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "fallback": "first_legal",
+  "on_budget": "best_completed",
+  "tie_break": "source_destination_promotion"
+}

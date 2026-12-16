@@ -1,0 +1,235 @@
+{
+  "definitions": [
+    {
+      "body": {
+        "args": [
+          {
+            "name": "p",
+            "op": "var"
+          }
+        ],
+        "op": "lookup",
+        "values": {
+          "bishop": 3,
+          "king": 0,
+          "knight": 3,
+          "none": 0,
+          "pawn": 1,
+          "queen": 9,
+          "rook": 5
+        }
+      },
+      "id": "worth",
+      "parameters": [
+        {
+          "name": "p",
+          "type": "piece"
+        }
+      ],
+      "returns": "number",
+      "term": "material value of a piece"
+    }
+  ],
+  "format_version": 1,
+  "name": "Grok pilot revision: short ordered rules",
+  "rules": [
+    {
+      "id": "mate",
+      "name": "Deliver checkmate",
+      "scan_limit": 218,
+      "select": "first",
+      "where": {
+        "args": [
+          {
+            "name": "move",
+            "op": "var"
+          },
+          {
+            "op": "mate"
+          }
+        ],
+        "op": "after"
+      }
+    },
+    {
+      "id": "promotion",
+      "name": "Promote to queen without stalemate",
+      "scan_limit": 32,
+      "select": "first",
+      "source": "pawn",
+      "where": {
+        "args": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "name": "move",
+                    "op": "var"
+                  }
+                ],
+                "op": "promotion"
+              },
+              {
+                "op": "piece",
+                "value": "queen"
+              }
+            ],
+            "op": "eq"
+          },
+          {
+            "args": [
+              {
+                "name": "move",
+                "op": "var"
+              },
+              {
+                "args": [
+                  {
+                    "op": "stalemate"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "after"
+          }
+        ],
+        "op": "and"
+      }
+    },
+    {
+      "id": "capture",
+      "name": "Take an unattacked capture destination",
+      "prefer": {
+        "args": [
+          {
+            "args": [
+              {
+                "name": "move",
+                "op": "var"
+              }
+            ],
+            "op": "captured"
+          }
+        ],
+        "name": "worth",
+        "op": "call"
+      },
+      "scan_limit": 16,
+      "source": "captures",
+      "where": {
+        "args": [
+          {
+            "name": "move",
+            "op": "var"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "name": "move",
+                            "op": "var"
+                          }
+                        ],
+                        "op": "to"
+                      },
+                      {
+                        "op": "color",
+                        "value": "opponent"
+                      }
+                    ],
+                    "op": "attacked"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "op": "stalemate"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "and"
+          }
+        ],
+        "op": "after"
+      }
+    },
+    {
+      "id": "castle",
+      "name": "Castle when legal",
+      "scan_limit": 8,
+      "select": "first",
+      "source": "king",
+      "where": {
+        "args": [
+          {
+            "name": "move",
+            "op": "var"
+          }
+        ],
+        "op": "castles"
+      }
+    },
+    {
+      "id": "safe",
+      "name": "Move to an unattacked square without stalemate",
+      "scan_limit": 12,
+      "select": "first",
+      "where": {
+        "args": [
+          {
+            "name": "move",
+            "op": "var"
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "name": "move",
+                            "op": "var"
+                          }
+                        ],
+                        "op": "to"
+                      },
+                      {
+                        "op": "color",
+                        "value": "opponent"
+                      }
+                    ],
+                    "op": "attacked"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "op": "stalemate"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "and"
+          }
+        ],
+        "op": "after"
+      }
+    }
+  ]
+}

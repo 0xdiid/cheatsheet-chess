@@ -1,0 +1,199 @@
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. g4 c6 2. Bg2 d5 3. Bf1 Nd7 4. f4 Nb6 5. e3 e5 6. h3 e4 7. Qe2 g6 8. Nc3 Be7 9. Nf3 Bd7 10. Qd1 h6 11. Nxd5 Nc4 12. Ng5 Nf6 13. Bxc4 h5 14. d4 Bf5 15. Rf1 Bd7 16. Qd3 Rc8 17. Nh7 Bd6 18. Ng5 Nh7 19. Qxe4+ Kf8 20. Rh1 Bc5 21. Nc7 hxg4 22. Kf2 Bb6 23. Be6 f6 24. c4 Bc5 25. Qf3 gxh3 26. Qe4 Bxd4 27. Na8 a6 28. Qg2 Ba7 29. Qg1 b6 30. Nxb6 Bxe6 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. Nc3 b5 2. Nf3 Nh6 3. h3 Rg8 4. e3 g5 5. Nh2 c6 6. Qe2 Qb6 7. a3 Qc7 8. d3 Bg7 9. Ng4 Kf8 10. Nf6 Ba6 11. Qf3 d6 12. Qe2 Nd7 13. Kd2 Qb7 14. Rg1 Qb6 15. Nce4 Qa5+ 16. c3 Qb4 17. Kc2 Qxc3+ 18. Kb1 e5 19. Nxh7+ Ke8 20. h4 Qd2 21. Nc5 Rf8 22. f4 Ng8 23. b4 Qa2+ 24. Rxa2 Nxc5 25. Qh5 Rb8 26. Qxg5 Bh6 27. Nf6+ Ke7 28. Qxg8 Rbc8 29. Qh7 Bb7 30. Rh1 Bxf4 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. h4 c6 2. a3 e6 3. f4 h5 4. d3 Qf6 5. Nf3 e5 6. f5 g6 7. e3 Kd8 8. Qd2 Qe6 9. Qd1 Qb3 10. Kf2 Ne7 11. cxb3 b6 12. g4 b5 13. Rg1 a6 14. Nxe5 Rh7 15. Ra2 g5 16. e4 Ra7 17. Bd2 Ra8 18. Rg2 Nd5 19. Rg1 Nb6 20. Ke1 gxh4 21. Bc3 Ke7 22. Be2 b4 23. Ra1 Nc4 24. g5 Bh6 25. Qc2 Bg7 26. Rg3 Ra7 27. Bg4 Kf8 28. g6 a5 29. axb4 f6 30. Bxh5 Ra6 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. h4 a6 2. e3 a5 3. Qg4 h5 4. f4 Rh6 5. Kd1 f5 6. c3 Rb6 7. Qg3 Ra7 8. Ke1 Nh6 9. Be2 a4 10. Bxh5+ Nf7 11. Rh3 a3 12. b4 Rf6 13. Ne2 g6 14. Nxa3 e6 15. Nb5 c6 16. Qf2 gxh5 17. d4 Ra5 18. d5 Ke7 19. Qf3 Bg7 20. dxe6 Qf8 21. Ned4 Rxb5 22. Qe4 Rxe6 23. Qc2 Rf6 24. Rh1 Rc5 25. Nb5 d5 26. a4 Ke6 27. Kd1 Rc4 28. g4 Qh8 29. Ba3 Nd7 30. Qc1 c5 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. b4 d5 2. h4 Nf6 3. d3 Rg8 4. Bh6 Bg4 5. Bxg7 Kd7 6. Bh6 Bh5 7. c4 dxc4 8. Kd2 Bg7 9. a3 b6 10. Be3 b5 11. Nf3 Re8 12. Kc1 a6 13. Ba7 Ne4 14. Bc5 Nxf2 15. Be3 c6 16. Qb3 Kc7 17. d4 Kc8 18. Kc2 Qd6 19. Qa2 Rf8 20. Nh2 Ra7 21. Bh6 Nh3 22. d5 Ra8 23. dxc6 f5 24. Ng4 c3 25. Nf2 Bf6 26. Bc1 Nf4 27. Bxf4 Kd8 28. Bxd6 Bg5 29. Nh3 Re8 30. Qb3 Ra7 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. a3 a6 2. e3 e6 3. Bb5 h5 4. h3 c5 5. c3 Qe7 6. g3 Rh6 7. Kf1 Rh8 8. Bc4 Rh7 9. Ba2 Rh6 10. Kg2 f6 11. Nf3 a5 12. Ne1 Kd8 13. Bd5 Na6 14. Rf1 h4 15. f4 Rh8 16. Qa4 Nc7 17. Nf3 Qd6 18. Qb3 Be7 19. Nxh4 Nb5 20. Be4 Qb6 21. Kh1 Qa6 22. Qc2 Nxc3 23. Qxc3 Bd6 24. f5 g5 25. d3 Bc7 26. Nd2 b6 27. Bc6 Qa7 28. Rf4 exf5 29. Bf3 Bxf4 30. Qd4 d5 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. e3 d6 2. Qg4 Nc6 3. Qf3 Na5 4. a4 Bd7 5. Qxb7 Bb5 6. Qa6 Nc6 7. a5 f5 8. b4 Nd4 9. Ra2 c5 10. Ra4 f4 11. exd4 Qxa5 12. Bb2 Bxa4 13. Qb6 cxb4 14. Qxa7 e5 15. Qa6 Qb6 16. Ne2 Kd8 17. Qxa4 Qc7 18. dxe5 Ne7 19. Qxa8+ Kd7 20. Qa4+ Nc6 21. Na3 h5 22. Nc1 Qb7 23. Nb3 f3 24. Qxb4 Qb5 25. Bxb5 fxg2 26. exd6 Ke8 27. Bd3 Ne7 28. Qd4 h4 29. Bc3 Nd5 30. d7+ Kd8 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. Na3 c5 2. Nb1 g5 3. a3 Nc6 4. g3 b6 5. f3 f5 6. d4 h6 7. Qd3 Qc7 8. b4 f4 9. c3 g4 10. e4 Qd8 11. Nh3 cxb4 12. gxf4 gxf3 13. Nd2 Rb8 14. Qc2 Ra8 15. Qb2 Qc7 16. Qb3 Kd8 17. cxb4 Nb8 18. Qe3 Nc6 19. Bd3 f2+ 20. Kxf2 Nxd4 21. Bf1 d6 22. Nc4 Nf5 23. Ra2 Bb7 24. Ra1 e5 25. Be2 Qg7 26. Qc5 Be7 27. Rb1 a6 28. Nb2 Ng3 29. Rf1 b5 30. Qd4 Nxf1 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. a3 a5 2. c3 h5 3. h4 g5 4. c4 a4 5. e4 d5 6. b4 f6 7. d4 dxc4 8. b5 Qd5 9. g4 Ra7 10. Bg2 Qe6 11. Rh3 Nh6 12. Qb3 Nf5 13. Qb2 Kf7 14. Kd1 Ra5 15. Re3 Nd7 16. Qc3 Ra6 17. b6 Kg6 18. Qe1 Nxe3+ 19. Kd2 Qd5 20. f3 Ra8 21. Ke2 Nxb6 22. Nc3 Nd1 23. Be3 f5 24. Bf4 Qb5 25. exf5+ Kh6 26. Rxd1 Nd7 27. Qf2 Nb6 28. Kd2 Qe8 29. gxh5 Bxf5 30. Be5 Qc6 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. Nh3 g5 2. c3 h5 3. f4 Na6 4. b3 gxf4 5. Ng5 c5 6. e3 Bh6 7. h4 b6 8. g3 e5 9. gxf4 Bb7 10. Bb5 Qc8 11. Nh7 Nb4 12. fxe5 Bf8 13. Ba4 Qb8 14. Ng5 Nd5 15. b4 Ngf6 16. bxc5 Ng4 17. Bb3 f6 18. Rg1 Bxc5 19. a4 Bxe3 20. Bxd5 b5 21. Ne4 Kf8 22. Nf2 Bxd2+ 23. Qxd2 Qxe5+ 24. Ne4 bxa4 25. Ba3+ Ke8 26. Bc4 Qd4 27. Qh6 Rxh6 28. Ng5 Qe3+ 29. Kd1 fxg5 30. Bg8 a5 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. e4 a6 2. d4 d5 3. g4 b5 4. Ne2 dxe4 5. Bd2 e6 6. Bh6 Ra7 7. b3 f6 8. Bg2 a5 9. c4 Qxd4 10. Be3 Nc6 11. Nd2 Be7 12. Nc3 g5 13. Rf1 Bf8 14. Qc1 b4 15. f3 Qxd2+ 16. Qxd2 Bd7 17. Bd4 Rb7 18. Kd1 Kd8 19. Qe3 Rb5 20. Nxe4 Ke7 21. a3 e5 22. Qf2 f5 23. Rb1 bxa3 24. Bh3 Rb8 25. b4 Bh6 26. Nd6 Rb6 27. Rc1 Bc8 28. Nb7 Rxb4 29. Kd2 e4 30. Rb1 Rb2+ *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. Nc3 g5 2. Ne4 d5 3. Nc5 Bd7 4. Rb1 Bg4 5. Nd3 e6 6. b3 f6 7. e3 Qe7 8. Qxg4 c6 9. Qh3 d4 10. b4 a6 11. Kd1 g4 12. Qh5+ Kd8 13. a3 b5 14. Qf5 Qg7 15. Qh5 Ke7 16. f4 Nh6 17. Qg6 Ng8 18. Qf5 Qg5 19. Nf2 Qxf5 20. exd4 Kd7 21. Ne2 Qd5 22. Ne4 g3 23. h3 Qe5 24. Ng5 Qxf4 25. Ke1 Qe5 26. c3 Be7 27. d5 exd5 28. Nf7 h5 29. Ra1 Qf5 30. Rb1 c5 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. b4 b6 2. e4 f6 3. g3 Ba6 4. Bb2 h5 5. Qxh5+ Rxh5 6. Bc1 Rg5 7. f3 b5 8. e5 fxe5 9. d3 d5 10. Nh3 Nd7 11. Nc3 e6 12. g4 Nb6 13. Ng1 e4 14. Kf2 exf3 15. Nb1 Bxb4 16. Na3 Qc8 17. Ne2 c5 18. h3 Kd7 19. Kxf3 Kd6 20. c3 Bxa3 21. h4 Re5 22. d4 Qe8 23. Kg2 Qf8 24. dxc5+ Kc6 25. Rh3 Rb8 26. Nd4+ Kxc5 27. g5 Nd7 28. Nc6 Qd6 29. Bc4 d4 30. Rh1 Qxc6+ *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. f4 e6 2. g3 a6 3. e4 Ke7 4. Ne2 Kd6 5. h3 a5 6. Rg1 Ra6 7. b3 Qe7 8. Ba3+ Kc6 9. f5 Qd6 10. Rh1 h5 11. Bg2 Nf6 12. Bb2 Kb6 13. Na3 Qe7 14. Kf1 exf5 15. Ke1 fxe4 16. Rf1 c5 17. Rf5 Ng4 18. Bc3 Nh6 19. Rb1 Qh4 20. Nc1 Qxg3+ 21. Kf1 Qg4 22. Qe1 Qe2+ 23. Kg1 Qe3+ 24. Qxe3 Nxf5 25. Bh1 g6 26. Bb2 Nxe3 27. Bg2 a4 28. bxa4 Ra5 29. c3 d6 30. Kh1 Ka7 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. Na3 d5 2. c4 Bh3 3. e3 Bf5 4. Rb1 e5 5. h4 Be7 6. Ke2 Bh3 7. cxd5 Bg4+ 8. Kd3 f6 9. Be2 Bxa3 10. Ke4 Bf5+ 11. Kxf5 b6 12. e4 a6 13. Ke6 Qxd5+ 14. exd5 Nd7 15. Bf3 Bd6 16. Qc2 g6 17. Qxc7 b5 18. Bh5 Rb8 19. f4 Bc5 20. b4 Rb6+ 21. Qc6 Bf2 22. g4 Kf8 23. Ba3 Rb8 24. Qc5+ Ne7 25. Bxg6 h5 26. Ne2 Re8 27. Rhc1 Bxc5 28. Ra1 Bd4 29. Bf5 Bg1 30. Rab1 Ng8+ *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. Nc3 Nh6 2. g4 Rg8 3. b3 Rh8 4. Nf3 b5 5. Rb1 a6 6. a4 Ra7 7. d4 f6 8. Qd2 Nxg4 9. Na2 Ne3 10. Qb4 f5 11. h4 Nd5 12. Ng5 h5 13. Bd2 c5 14. Rc1 bxa4 15. Kd1 Nb6 16. Be3 Rh7 17. Kd2 e5 18. Ke1 Na8 19. Qc3 g6 20. Nb4 Qe7 21. Rb1 Rc7 22. Qxc5 Kd8 23. Rh3 Bg7 24. dxe5 Rh8 25. Rg3 d5 26. Ne4 Qg5 27. Rh3 Be6 28. Bf4 Qg3 29. Ng5 Rc6 30. Nf3 axb3 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. d3 f6 2. Na3 b6 3. Nc4 a5 4. h4 h5 5. Nd2 Ra7 6. e3 g5 7. Rh2 Ra6 8. Be2 Bg7 9. d4 c6 10. Nc4 b5 11. Rb1 gxh4 12. Nxa5 e6 13. g4 Ra7 14. f4 Rh7 15. Bd2 Ne7 16. Bc1 Ra6 17. gxh5 Rh6 18. Nf3 Kf7 19. Bf1 Qb6 20. Bg2 Rg6 21. b3 f5 22. h6 Rxh6 23. Kf2 Kg8 24. Kg1 Qd8 25. Ng5 Rg6 26. Nc4 Be5 27. dxe5 Kf8 28. Bh3 Qa5 29. e4 Rb6 30. Rg2 Qa8 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. e4 b6 2. Bc4 e5 3. Nh3 d5 4. d3 Bxh3 5. exd5 Nc6 6. dxc6 Be7 7. Qf3 Bf8 8. Qh5 Qg5 9. Qxf7+ Kd8 10. Nc3 Rc8 11. Qe7+ Bxe7 12. Bf4 Bxg2 13. Nb5 a5 14. b4 Bc5 15. Bf7 Bxh1 16. Kf1 Ke7 17. Nc3 Bd5 18. Bxg8 Kd8 19. Be6 Qg3 20. Rd1 Be4 21. bxc5 Bd5 22. Nb5 Ra8 23. Bh6 Qg6 24. Bf5 Be6 25. Bxg6 Bc8 26. Bxh7 Bf5 27. Nc3 g5 28. Bf8 Rxh7 29. Ra1 e4 30. a4 bxc5 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. b3 d6 2. g3 f6 3. a3 Be6 4. Bh3 a5 5. d4 f5 6. Bf4 b5 7. Bg4 d5 8. c3 c5 9. Qc1 Bd7 10. h4 b4 11. Nh3 Bc8 12. Bf3 c4 13. bxc4 Qc7 14. e4 Qd7 15. c5 g6 16. h5 Qd6 17. Qb2 Kd8 18. Bc1 Ra6 19. c6 Qxg3 20. Ke2 g5 21. Rd1 Ra8 22. Bxg5 Ra6 23. Bc1 Qg7 24. cxb4 axb4 25. Rh1 Qh6 26. c7+ Ke8 27. Re1 Qg5 28. Bd2 Qh6 29. Bg2 Kd7 30. Bh1 b3 *
+
+[Event "Synthetic integration fixture"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Seeded random fixture"]
+[Black "Seeded random fixture"]
+[Result "*"]
+
+1. Na3 Na6 2. Nh3 d5 3. Nb1 d4 4. e4 Qd5 5. Qf3 Qc6 6. b3 Qa4 7. Bxa6 h6 8. Ba3 Qxb3 9. Kf1 Qc4+ 10. Ke1 Rb8 11. Qd3 e5 12. Bb4 f5 13. g3 fxe4 14. Qc3 d3 15. Ng5 Bd7 16. Bxb7 g6 17. Qb2 Nf6 18. g4 Ra8 19. Ba3 Qe6 20. Bxf8 e3 21. dxe3 Qb3 22. h4 Nh7 23. Rg1 Qxa2 24. Bg2 Qc4 25. Bb7 Rb8 26. Rh1 Qd4 27. Rh3 Be6 28. Qb4 Rxb7 29. Nf7 h5 30. Bg7 Qd8 *

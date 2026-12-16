@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.egg-info/
+runs/
+session.json
+bot_workspace/
+.pytest_cache/
+.DS_Store
+.chessbench_labels.json

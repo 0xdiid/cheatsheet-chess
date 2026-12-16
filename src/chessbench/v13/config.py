@@ -1,0 +1,25 @@
+"""One published default protocol. Overrides are explicitly custom experiments."""
+
+from pydantic import Field
+
+from .policy import Strict
+
+
+class Settings(Strict):
+    protocol: str = "classical-constitution-1.3"
+    guide_words: int = Field(default=1200, ge=100, le=4000)
+    work_per_move: int = Field(default=60000, ge=100, le=200000)
+    imagined_positions: int = Field(default=1024, ge=8, le=4096)
+    move_timeout: float = Field(default=10.0, gt=0, le=60)
+    max_plies: int = Field(default=240, ge=2, le=600)
+    games_per_opponent: int = Field(default=8, ge=2, le=40, multiple_of=2)
+    seed: int = 1300
+
+
+DEFAULTS = Settings()
+AUTHOR_ROUNDS = 3
+REPAIRS_PER_ROUND = 1
+MAX_TOKENS = 16384
+REPAIR_TOKENS = 8192
+REASONING_TOKENS = 2048
+TRIALS = 1
