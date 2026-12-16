@@ -7,6 +7,7 @@ import math
 import os
 from pathlib import Path
 import re
+import time
 from urllib.parse import quote
 
 import httpx
@@ -15,6 +16,7 @@ from .config import MAX_TOKENS, REPAIR_TOKENS, REASONING_TOKENS
 from .records import digest, read_sealed, seal, write_json
 
 BASE_URL = "https://openrouter.ai/api/v1"
+RATE_LIMIT_RETRIES = 4
 
 
 class ProviderError(RuntimeError):
@@ -122,7 +124,7 @@ class Gateway:
     def __init__(self, client=None, api_key=None):
         self.api_key = api_key if api_key is not None else os.environ.get("OPENROUTER_API_KEY")
         self.client = client or httpx.Client(timeout=httpx.Timeout(300, connect=15, write=30, pool=15))
-        self.owns_client, self.catalog = client is None, None
+        self.owns_client, self.catalog, self.sleep = client is None, None, time.sleep
 
     def close(self):
         if self.owns_client: self.client.close()
@@ -180,15 +182,19 @@ class Gateway:
             raise ProviderError("Set OPENROUTER_API_KEY to author a model constitution. Local evaluate, build, trace and baseline commands need no key.")
         envelope = {"request": request, "request_sha256": request_hash, "status": "prepared"}
         write_json(checkpoint, seal(envelope))
-        try:
-            response = self.client.post(BASE_URL + "/chat/completions", json=request,
-                headers={"Authorization": "Bearer " + self.api_key, "X-OpenRouter-Title": "chessbench 1.5"})
-        except httpx.HTTPError as exc:
-            write_json(checkpoint, seal({**envelope, "status": "transport_error", "delivery_unknown": True,
-                "error": redact(str(exc), self.api_key)}))
-            raise ProviderError(f"Transport failure; request delivery/billing unknown. Saved at {checkpoint}", artifact=str(checkpoint)) from exc
-        try: body = response.json()
-        except ValueError: body = {"raw_body": response.text[:16000]}
+        for attempt in range(RATE_LIMIT_RETRIES + 1):
+            try:
+                response = self.client.post(BASE_URL + "/chat/completions", json=request,
+                    headers={"Authorization": "Bearer " + self.api_key, "X-OpenRouter-Title": "chessbench 1.5"})
+            except httpx.HTTPError as exc:
+                write_json(checkpoint, seal({**envelope, "status": "transport_error", "delivery_unknown": True,
+                    "error": redact(str(exc), self.api_key)}))
+                raise ProviderError(f"Transport failure; request delivery/billing unknown. Saved at {checkpoint}", artifact=str(checkpoint)) from exc
+            try: body = response.json()
+            except ValueError: body = {"raw_body": response.text[:16000]}
+            # A rate limit is a definite non-delivery, so waiting and resending cannot double-bill.
+            if response.status_code != 429 or attempt == RATE_LIMIT_RETRIES: break
+            self.sleep(retry_after(response, body))
         body = redact(body, self.api_key)
         error = response.is_error or not isinstance(body, dict) or body.get("error") is not None or "choices" not in body
         saved = {**envelope, "status": "http_error" if error else "response", "http_status": response.status_code,
@@ -198,6 +204,14 @@ class Gateway:
             detail = str(body.get("error", body) if isinstance(body, dict) else body)[:1200]
             raise ProviderError(f"Provider HTTP {response.status_code}: {detail}. Saved at {checkpoint}", status=response.status_code, artifact=str(checkpoint))
         return body
+
+
+def retry_after(response, body):
+    """Seconds the provider asked for, from the header or OpenRouter's error metadata; 5 to 60."""
+    try: upstream = body["error"]["metadata"]["headers"]["Retry-After"]
+    except (KeyError, TypeError): upstream = None
+    try: return min(60.0, max(5.0, float(response.headers.get("retry-after") or upstream)))
+    except (TypeError, ValueError): return 15.0
 
 
 def audit_usage(response, limit, reasoning):

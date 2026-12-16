@@ -124,3 +124,20 @@ def test_base_provider_slug_excludes_advertised_variants():
     assert p['provider_tag'] == 'test'
     assert p['provider']['ignore'] == ['test/turbo']
 
+
+def test_rate_limits_wait_as_asked_then_resend_and_other_errors_do_not(tmp_path):
+    calls, waits = [], []
+    def handler(request):
+        calls.append(request)
+        if len(calls) < 3:
+            return httpx.Response(429, json={"error": {"code": 429, "metadata": {"headers": {"Retry-After": "14"}}}})
+        return httpx.Response(200, json={"choices": [{"message": {"content": "{}"}}]})
+    gateway = Gateway(httpx.Client(transport=httpx.MockTransport(handler)), api_key="test-secret")
+    gateway.sleep = waits.append
+    gateway.request(plan(), [{"role": "user", "content": "write policy"}], tmp_path / "ok.json", seed=0)
+    assert len(calls) == 3 and waits == [14.0, 14.0]
+    calls.clear()
+    gateway.client = httpx.Client(transport=httpx.MockTransport(lambda r: calls.append(r) or httpx.Response(429, json={"error": {}})))
+    with pytest.raises(ProviderError, match="429"):
+        gateway.request(plan(), [{"role": "user", "content": "write policy"}], tmp_path / "limited.json", seed=0)
+    assert len(calls) == 5
