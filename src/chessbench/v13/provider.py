@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import copy
 import difflib
 import math
 import os
@@ -13,7 +12,6 @@ from urllib.parse import quote
 import httpx
 
 from .config import MAX_TOKENS, REPAIR_TOKENS, REASONING_TOKENS
-from .policy import Constitution
 from .records import digest, read_sealed, seal, write_json
 
 BASE_URL = "https://openrouter.ai/api/v1"
@@ -33,23 +31,6 @@ def redact(value, key=None):
         if key: value = value.replace(key, "[redacted]")
         return re.sub(r"(?i)bearer\s+[A-Za-z0-9_.-]+|sk-or-[A-Za-z0-9_-]+", "[redacted]", value)
     return value
-
-
-def strict_schema():
-    """Require explicit defaults for providers' strict JSON-schema subset."""
-    schema = copy.deepcopy(Constitution.model_json_schema())
-    def visit(value):
-        if isinstance(value, dict):
-            value.pop("default", None)
-            if "const" in value: value["enum"] = [value.pop("const")]
-            if value.get("type") == "object" and "properties" in value:
-                value["additionalProperties"] = False
-                value["required"] = list(value["properties"])
-            for child in value.values(): visit(child)
-        elif isinstance(value, list):
-            for child in value: visit(child)
-    visit(schema)
-    return schema
 
 
 def reasoning_controls(model, supported, *, repair=False):
@@ -96,7 +77,9 @@ def plan_request(model, endpoint_data):
             repair, repair_note = reasoning_controls(model, supported, repair=True)
         except ProviderError:
             continue
-        output = "schema" if "structured_outputs" in supported and "response_format" in supported else "json" if "response_format" in supported else "text"
+        # No strict-schema mode: the schema is recursive, which several providers
+        # reject, and guaranteed structure for only some models would be unequal.
+        output = "json" if "response_format" in supported else "text"
         pricing = endpoint.get("pricing") or {}
         try:
             price = float(pricing["prompt"]) + float(pricing["completion"])
@@ -109,7 +92,7 @@ def plan_request(model, endpoint_data):
         deferred = any(part in ("flex", "batch") for part in endpoint["tag"].split("/"))
         native = endpoint["tag"].split("/")[0] == model["id"].split("/")[0]
         precision = endpoint.get("quantization") in ("bf16", "fp16", "fp32", "fp8", "int8")
-        key = (deferred, not native, {"schema": 0, "json": 1, "text": 2}[output], not precision, price, endpoint["tag"])
+        key = (deferred, not native, output != "json", not precision, price, endpoint["tag"])
         candidates.append((key, endpoint, normal, repair, note, repair_note, output))
     if not candidates:
         raise ProviderError(f"No currently healthy endpoint for {model['id']} supports the required completion/reasoning controls")
@@ -183,9 +166,7 @@ class Gateway:
         if reasoning is not None: request["reasoning"] = reasoning
         if plan["temperature"] is not None: request["temperature"] = plan["temperature"]
         if plan["send_seed"]: request["seed"] = seed
-        if plan["output_mode"] == "schema":
-            request["response_format"] = {"type": "json_schema", "json_schema": {"name": "chess_constitution", "strict": True, "schema": strict_schema()}}
-        elif plan["output_mode"] == "json":
+        if plan["output_mode"] == "json":
             request["response_format"] = {"type": "json_object"}
         request_hash = digest(request)
         if checkpoint.exists():
@@ -201,7 +182,7 @@ class Gateway:
         write_json(checkpoint, seal(envelope))
         try:
             response = self.client.post(BASE_URL + "/chat/completions", json=request,
-                headers={"Authorization": "Bearer " + self.api_key, "X-OpenRouter-Title": "chessbench 1.4"})
+                headers={"Authorization": "Bearer " + self.api_key, "X-OpenRouter-Title": "chessbench 1.5"})
         except httpx.HTTPError as exc:
             write_json(checkpoint, seal({**envelope, "status": "transport_error", "delivery_unknown": True,
                 "error": redact(str(exc), self.api_key)}))

@@ -4,7 +4,7 @@ import httpx
 import pytest
 
 from chessbench.v13.baselines import baseline
-from chessbench.v13.provider import Gateway, ProviderError, plan_request, strict_schema, resolve_model, audit_usage
+from chessbench.v13.provider import Gateway, ProviderError, plan_request, resolve_model, audit_usage
 from chessbench.v13.records import read_sealed
 
 
@@ -28,7 +28,7 @@ def test_preflight_omits_unsupported_temperature_and_seed_and_pins_endpoint():
     assert p["temperature"] is None and not p["send_seed"]
     assert p["provider"] == {"only": ["test/fp16"], "allow_fallbacks": False, "require_parameters": True}
     assert p["reasoning"] == {"effort": "low", "exclude": True}
-    assert p["output_mode"] == "schema"
+    assert p["output_mode"] == "json"
 
 
 def test_numeric_reasoning_budget_only_when_advertised_and_repairs_are_bounded():
@@ -45,13 +45,6 @@ def test_preflight_rejects_unhealthy_or_insufficient_endpoints_before_post():
     for e in (endpoint(status=-2), endpoint(max_completion_tokens=1000), endpoint(supported_parameters=["max_tokens"])):
         with pytest.raises(ProviderError, match="No currently healthy"):
             plan_request(model(), {"endpoints": [e]})
-
-
-def test_strict_schema_has_explicit_required_fields_everywhere():
-    schema = strict_schema()
-    assert set(schema["required"]) == set(schema["properties"])
-    assert set(schema["$defs"]["Condition"]["required"]) == set(schema["$defs"]["Condition"]["properties"])
-    assert schema["properties"]["format_version"]["enum"] == ["1.3"]
 
 
 def test_names_resolve_only_exact_ids_or_unique_short_names():
@@ -130,3 +123,4 @@ def test_base_provider_slug_excludes_advertised_variants():
     p = plan_request(model(), {'endpoints': [normal, turbo]})
     assert p['provider_tag'] == 'test'
     assert p['provider']['ignore'] == ['test/turbo']
+

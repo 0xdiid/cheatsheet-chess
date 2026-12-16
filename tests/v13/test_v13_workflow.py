@@ -42,6 +42,7 @@ def test_three_revisions_keep_feasible_incumbent_and_resume_without_post(tmp_pat
         # Raw quality is not allowed to conceal an unfinished procedure.
         return fake_report(policy, .3 if policy == drafts[1] else 1, {drafts[0].name: 70, drafts[1].name: 95, drafts[2].name: 20}[policy.name])
     monkeypatch.setattr(benchmark, "run", evaluate)
+    monkeypatch.setattr(author, "AUTHOR_ROUNDS", 3)
     gateway = Gateway(httpx.Client(transport=httpx.MockTransport(handler)), api_key="test-secret")
     session = author.generate(provider_plan(), gateway, tmp_path)
     assert session["status"] == "valid" and session["selected_round"] == 1
@@ -60,17 +61,19 @@ def test_format_repairs_have_separate_token_allowance_and_do_not_consume_round(t
         calls.append(json.loads(request.content))
         return httpx.Response(200, json=response("not json" if len(calls) == 1 else None))
     monkeypatch.setattr(benchmark, "run", lambda p, *a, **k: fake_report(p))
+    monkeypatch.setattr(author, "AUTHOR_ROUNDS", 3)
     gateway = Gateway(httpx.Client(transport=httpx.MockTransport(handler)), api_key="test-secret")
     result = author.generate(provider_plan(), gateway, tmp_path)
     assert result["valid_drafts"] == 3 and result["chess_revisions"] == 2
     assert [c["max_tokens"] for c in calls] == [16384, 8192, 16384, 16384]
     assert "FORMAT REPAIR ONLY" in calls[1]["messages"][-1]["content"]
-    assert result["requested_tokens_ceiling"] == 73728
+    assert result["requested_tokens_ceiling"] == 8 * (16384 + 8192)
 
 
 @pytest.mark.parametrize("mode,status,requests", [("invalid", "invalid_submission", 6), ("refusal", "provider_refusal", 1),
     ("http", "infrastructure_failure", 1), ("malformed", "infrastructure_failure", 1)])
-def test_failures_are_distinct_and_bounded(tmp_path, mode, status, requests):
+def test_failures_are_distinct_and_bounded(tmp_path, monkeypatch, mode, status, requests):
+    monkeypatch.setattr(author, "AUTHOR_ROUNDS", 3)
     calls = []
     def handler(request):
         calls.append(request)

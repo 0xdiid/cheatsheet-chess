@@ -6,7 +6,7 @@ from .policy import Strict
 
 
 class Settings(Strict):
-    protocol: str = "classical-constitution-1.4"
+    protocol: str = "classical-constitution-1.5"
     guide_words: int = Field(default=1200, ge=100, le=4000)
     work_per_move: int = Field(default=60000, ge=100, le=200000)
     imagined_positions: int = Field(default=1024, ge=8, le=4096)
@@ -17,7 +17,7 @@ class Settings(Strict):
 
 
 DEFAULTS = Settings()
-AUTHOR_ROUNDS = 3
+AUTHOR_ROUNDS = 8
 REPAIRS_PER_ROUND = 1
 MAX_TOKENS = 16384
 REPAIR_TOKENS = 8192

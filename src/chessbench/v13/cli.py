@@ -44,7 +44,7 @@ def local_policy(target):
     if path.is_file():
         try: return load(path)
         except ValueError as exc:
-            raise ValueError(f"Cannot load v1.4 constitution {path}. For old policies use --v1.2. {exc}") from exc
+            raise ValueError(f"Cannot load v1.5 constitution {path}. For old policies use --v1.2. {exc}") from exc
     if target.endswith(".json") or target.startswith(("./", "../", "/")):
         raise FileNotFoundError(f"constitution not found: {target}")
     return None
@@ -65,7 +65,7 @@ def value_text(value): return "N/A" if value is None else f"{value:.1f}"
 
 
 def render_summary(data):
-    heading = "Chessbench 1.4" + (" — CUSTOM QUICK CHECK" if not data.get("default_protocol", True) else "")
+    heading = "Chessbench 1.5" + (" — CUSTOM QUICK CHECK" if not data.get("default_protocol", True) else "")
     lines = [heading, "", f"{'Model / constitution':<42} {'Score /100':>10} {'Arena':>8} {'Convert':>8} {'Tactics':>8} {'Complete':>9}", "-" * 91]
     for row in data["results"]:
         details = row.get("components") or {}
@@ -166,7 +166,7 @@ def evaluate_targets(args):
                                        for plan in plans.values() for trial in range(1, args.trials + 1)):
             raise ProviderError("Set OPENROUTER_API_KEY, then rerun the same command. No other configuration is required. Try evaluate baseline:reference locally.")
         comparison_dir = root / "comparisons" / digest([identity, targets, args.trials])[:16]
-        manifest = freeze_manifest(comparison_dir, {"kind": "constitution-comparison-1.4", "environment": environment(),
+        manifest = freeze_manifest(comparison_dir, {"kind": "constitution-comparison-1.5", "environment": environment(),
             "protocol_id": identity, "settings": settings.model_dump(), "targets": targets, "trials": args.trials,
             "author_spec": author.AUTHOR_SPEC, "score_spec": benchmark.SCORE_SPEC})
         rows, attempts = [], []
@@ -209,7 +209,7 @@ def evaluate_targets(args):
                              if policy == baseline("reference") and attempts[i * args.trials]["status"] == "complete"), None)
             control = existing["score"] if existing else benchmark.run(baseline("reference"), root / "controls" / identity, settings, progress=progress,
                                     provenance={"author": "published shared-vocabulary reference"})["score"]["value"]
-        data = {"version": "1.4", "fingerprint": manifest["fingerprint"], "protocol_id": identity,
+        data = {"version": "1.5", "fingerprint": manifest["fingerprint"], "protocol_id": identity,
                 "default_protocol": settings == DEFAULTS, "trials": args.trials, "results": rows, "attempts": attempts,
                 "reference_score": control, "score_spec": benchmark.SCORE_SPEC,
                 "path": str(comparison_dir / "comparison.json"), "human_benefit": None}
@@ -247,7 +247,7 @@ def require_policy(target):
 def main(argv=None):
     parser = Parser(prog="chessbench", description=__doc__)
     parser.set_defaults(output_format="pretty")
-    parser.add_argument("--version", action="version", version="chessbench protocol 1.4")
+    parser.add_argument("--version", action="version", version="chessbench protocol 1.5")
     sub = parser.add_subparsers(dest="command", required=True)
     for command in ("evaluate", "score", "compare"):
         p = sub.add_parser(command, help="author and evaluate model IDs, or evaluate a local constitution")
@@ -255,13 +255,13 @@ def main(argv=None):
             p.add_argument("targets", nargs="*")
             p.add_argument("--models", nargs="+")
         else: p.add_argument("target", help="provider/model, unique short model ID, constitution.json, or baseline:reference")
-        p.add_argument("--out", "--runs-dir", "--workdir", type=Path, default=Path("runs/v1_4"))
+        p.add_argument("--out", "--runs-dir", "--workdir", type=Path, default=Path("runs/v1_5"))
         p.add_argument("--trials", "-n", type=positive, default=TRIALS)
         p.add_argument("--fresh", action="store_true", help="start a fresh run; default resumes matching checkpoints")
         p.add_argument("--quick", action="store_true", help="small CUSTOM integration check; not the default benchmark score")
         p.set_defaults(func=evaluate_targets)
     p = sub.add_parser("build", help="write a playing card, learning guide, illustrated examples and execution contract")
-    p.add_argument("target"); p.add_argument("--out", "--workspace", type=Path, default=Path("runs/v1_4/guide"))
+    p.add_argument("target"); p.add_argument("--out", "--workspace", type=Path, default=Path("runs/v1_5/guide"))
     p.set_defaults(func=lambda a: print(json.dumps(guide.build(require_policy(a.target), a.out), indent=2)))
     p = sub.add_parser("validate", help="validate the typed procedure and playing-card length")
     p.add_argument("target")
@@ -270,7 +270,7 @@ def main(argv=None):
         if size["guide_words"] > DEFAULTS.guide_words: raise ValueError("playing card exceeds word limit")
         print(json.dumps({"valid": True, **size}, indent=2))
     p.set_defaults(func=validate)
-    p = sub.add_parser("schema", help="emit the v1.4 constitution schema")
+    p = sub.add_parser("schema", help="emit the v1.5 constitution schema")
     p.add_argument("--out", type=Path)
     p.set_defaults(func=lambda a: write_json(a.out, Constitution.model_json_schema()) if a.out else print(json.dumps(Constitution.model_json_schema(), indent=2)))
     p = sub.add_parser("trace", help="show the chosen rule, calculation and work on one position")
@@ -315,7 +315,7 @@ def main(argv=None):
                     plan = gateway.preflight(target)
                     rows.append({k: plan[k] for k in ("model", "provider_tag", "reasoning", "repair_reasoning", "temperature", "send_seed", "output_mode")})
                 except ProviderError as exc: rows.append({"model": target, "error": str(exc)})
-            print(json.dumps({"version": "1.4", "api_key_configured": bool(gateway.api_key), "local_protocol": "valid",
+            print(json.dumps({"version": "1.5", "api_key_configured": bool(gateway.api_key), "local_protocol": "valid",
                               "external_engine_required": False, "providers": rows}, indent=2))
             return int(any("error" in r for r in rows))
         finally: gateway.close()
@@ -325,7 +325,7 @@ def main(argv=None):
     prepare = study_commands.add_parser("prepare")
     prepare.add_argument("target")
     prepare.add_argument("--participants", type=int, default=18)
-    prepare.add_argument("--out", type=Path, default=Path("runs/v1_4/study"))
+    prepare.add_argument("--out", type=Path, default=Path("runs/v1_5/study"))
     prepare.set_defaults(func=lambda a: print(json.dumps(study.prepare(require_policy(a.target), a.out, a.participants), indent=2)))
     analyse = study_commands.add_parser("analyse", aliases=["analyze"])
     analyse.add_argument("directory", type=Path)
@@ -337,13 +337,13 @@ def main(argv=None):
         print(json.dumps(report, indent=2))
     analyse.set_defaults(func=analyse_study)
     p = sub.add_parser("leaderboard", help="read saved comparisons, separated by protocol")
-    p.add_argument("--out", "--runs-dir", type=Path, default=Path("runs/v1_4"))
+    p.add_argument("--out", "--runs-dir", type=Path, default=Path("runs/v1_5"))
     def leaderboard(a):
         reports = [read_sealed(p) for p in sorted(a.out.rglob("comparison.json"))]
-        reports = [r for r in reports if r.get("version") == "1.4"]
+        reports = [r for r in reports if r.get("version") == "1.5"]
         if a.output_format == "json": print(json.dumps(reports, indent=2))
         else:
-            if not reports: print("No v1.4 comparisons found.")
+            if not reports: print("No v1.5 comparisons found.")
             for report in reports: print(render_summary(report) + "\n")
     p.set_defaults(func=leaderboard)
     args = parser.parse_args(argv)

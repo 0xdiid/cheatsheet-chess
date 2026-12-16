@@ -1,4 +1,4 @@
-"""Reuse atomic, sealed records, with a distinct v1.4 protocol identity."""
+"""Reuse atomic, sealed records, with a distinct v1.5 protocol identity."""
 
 from ..v1.records import (digest, file_hash, freeze_manifest, interval, percentile,
                           read_sealed, seal, verify_source, write_json, SourceDrift)

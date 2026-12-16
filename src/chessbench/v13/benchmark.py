@@ -1,6 +1,7 @@
 """An opinionated score, with its evidence and limitations kept visible."""
 
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import random
 import statistics
@@ -16,7 +17,7 @@ from .records import (digest, environment, freeze_manifest, interval, percentile
 from .runtime import Interpreter
 
 SCORE_SPEC = {
-    "version": "constitution-score-1.4",
+    "version": "constitution-score-1.5",
     "scale": [0, 100],
     "weights": {"arena": .70, "conversion": .20, "tactics": .10},
     "formula": "100 * (0.70 * arena + 0.20 * conversion + 0.10 * tactics) * completion * guide_factor",
@@ -101,11 +102,10 @@ def play_game(policy, settings, spec):
 
 def game_specs(split, settings):
     openings = fixtures.OPENINGS[split]
-    names = OPPONENTS if split == "test" else ("greedy", "defender", "reference")
     # One game per opening and colour: the constitution opponents are deterministic.
     n = min(settings.games_per_opponent, 2 * len(openings))
     specs = []
-    for opponent in names:
+    for opponent in OPPONENTS:
         for i in range(n):
             pair = i // 2
             opening = openings[pair % len(openings)].split()
@@ -154,7 +154,7 @@ def run(policy, out, settings=DEFAULTS, *, split="test", progress=None, provenan
     out = Path(out)
     size = guide.complexity(policy, settings)
     if size["guide_words"] > settings.guide_words: raise ValueError("playing card exceeds word limit")
-    manifest = freeze_manifest(out, {"kind": "constitution-evaluation-1.4", "environment": environment(),
+    manifest = freeze_manifest(out, {"kind": "constitution-evaluation-1.5", "environment": environment(),
         "policy": policy.model_dump(), "settings": settings.model_dump(), "fixtures": fixtures.protocol(split),
         "score_spec": SCORE_SPEC, "opponents": DESCRIPTIONS, "provenance": provenance or {"author": "local"}})
     path = out / "report.json"
@@ -166,22 +166,24 @@ def run(policy, out, settings=DEFAULTS, *, split="test", progress=None, provenan
     games, tasks = [], []
     try:
         specs = game_specs(split, settings)
-        for i, spec in enumerate(specs):
-            verify_source(manifest["environment"])
-            game_path = out / "games" / f"{spec['id']}.json"
-            if game_path.exists():
-                game = read_sealed(game_path)
-                if game["fingerprint"] != manifest["fingerprint"]: raise ValueError("game checkpoint protocol mismatch")
-            else:
-                if progress: progress(f"{policy.name}: game {i + 1}/{len(specs)} ({spec['opponent']}, {spec['color']}, {spec['kind']})")
-                game = seal({**play_game(policy, settings, spec), "fingerprint": manifest["fingerprint"]})
-                verify_source(manifest["environment"])
-                write_json(game_path, game)
+        paths = [out / "games" / f"{spec['id']}.json" for spec in specs]
+        missing = [spec for spec, game_path in zip(specs, paths) if not game_path.exists()]
+        verify_source(manifest["environment"])
+        if missing:
+            if progress: progress(f"{policy.name}: playing {len(missing)} of {len(specs)} games")
+            # Games are independent and deterministic, so worker count cannot change a result.
+            with ProcessPoolExecutor() as pool:
+                for spec, game in zip(missing, pool.map(play_game, *zip(*((policy, settings, s) for s in missing)))):
+                    verify_source(manifest["environment"])
+                    write_json(out / "games" / f"{spec['id']}.json", seal({**game, "fingerprint": manifest["fingerprint"]}))
+        for game_path in paths:
+            game = read_sealed(game_path)
+            if game["fingerprint"] != manifest["fingerprint"]: raise ValueError("game checkpoint protocol mismatch")
             games.append(game)
         for task in fixtures.tasks(split):
             decision = Interpreter(policy, settings).decide(chess.Board(task["fen"])).to_dict()
             tasks.append({**task, "decision": decision, "success": decision["move"] in task["acceptable"]})
-        report = {"status": "complete", "fingerprint": manifest["fingerprint"], "version": "1.4",
+        report = {"status": "complete", "fingerprint": manifest["fingerprint"], "version": "1.5",
                   "name": policy.name, "split": split, "policy_sha256": digest(policy.model_dump()),
                   "policy_rules": [{"id": r.id, "name": r.name} for r in policy.rules],
                   "settings": settings.model_dump(), "default_protocol": settings.model_dump(exclude={"seed"}) == DEFAULTS.model_dump(exclude={"seed"}),

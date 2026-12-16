@@ -1,4 +1,4 @@
-"""Three measured revisions, each with one separate bounded format repair."""
+"""Measured revisions, each with one separate bounded format repair."""
 
 from pathlib import Path
 import json
@@ -13,13 +13,13 @@ from .records import digest, environment, freeze_manifest, read_sealed, seal, ve
 from .vocabulary import CATALOG
 
 AUTHOR_SPEC = {
-    "version": "classical-author-1.4", "rounds": AUTHOR_ROUNDS, "repairs_per_round": REPAIRS_PER_ROUND,
+    "version": "classical-author-1.5", "rounds": AUTHOR_ROUNDS, "repairs_per_round": REPAIRS_PER_ROUND,
     "normal_tokens": MAX_TOKENS, "repair_tokens": REPAIR_TOKENS,
     "maximum_requests": AUTHOR_ROUNDS * (1 + REPAIRS_PER_ROUND),
     "maximum_requested_completion_tokens": AUTHOR_ROUNDS * (MAX_TOKENS + REPAIRS_PER_ROUND * REPAIR_TOKENS),
     "selection": "No forfeits and at least 95% procedure completion first; then the public version of the final score. Below feasibility, prioritize fewer forfeits, then completion. Earlier exact ties survive.",
     "provider": "Capability-preflighted and pinned endpoint; ordinary capacity preferred over flex/batch, then native provider, schema output, precision, price. No silent provider fallback.",
-    "independence": "Three rounds are revisions within one authored artifact, not three independent trials.",
+    "independence": "Rounds are revisions within one authored artifact, not independent trials.",
 }
 
 
@@ -100,7 +100,7 @@ def validation_error(exc):
 def generate(plan, gateway, out, settings=DEFAULTS, *, progress=None):
     out = Path(out)
     base = prompt(settings)
-    manifest = freeze_manifest(out, {"kind": "constitution-author-1.4", "environment": environment(),
+    manifest = freeze_manifest(out, {"kind": "constitution-author-1.5", "environment": environment(),
         "plan": plan, "settings": settings.model_dump(), "author_spec": AUTHOR_SPEC,
         "prompt_sha256": digest(base), "development_sha256": fixtures.protocol("development")["sha256"]})
     session_path = out / "session.json"
@@ -182,7 +182,7 @@ def generate(plan, gateway, out, settings=DEFAULTS, *, progress=None):
     audits = [audit_usage(r.get("response") if isinstance(r.get("response"), dict) else {},
                           r["request"]["max_tokens"], r["request"].get("reasoning")) for r in request_records]
     violations = [p for a in audits for p in a["problems"]]
-    result = {"status": status, "fingerprint": manifest["fingerprint"], "model": plan["model"], "version": "1.4",
+    result = {"status": status, "fingerprint": manifest["fingerprint"], "model": plan["model"], "version": "1.5",
               "constitution": incumbent.model_dump() if incumbent else None, "selected_round": selected_round,
               "attempts": attempts, "error": last_error if status != "valid" else None,
               "valid_drafts": sum(a["outcome"] == "valid" for a in attempts),

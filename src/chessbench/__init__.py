@@ -5,4 +5,4 @@ playing strength, provisional operation costs, and observed human usability.
 Historical compiler-based experiments are retained as the legacy track.
 """
 
-__version__ = "1.4.0"
+__version__ = "1.5.0"
