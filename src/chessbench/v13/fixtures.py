@@ -13,7 +13,10 @@ from .vocabulary import VALUES, captured_square
 
 OPENINGS = {
     "development": ["e2e4 e7e5 g1f3 b8c6", "d2d4 d7d5 c2c4 e7e6"],
-    "test": ["e2e4 c7c5 g1f3 d7d6", "d2d4 g8f6 c2c4 g7g6", "e2e4 e7e6 d2d4 d7d5", "c2c4 e7e5 b1c3 g8f6"],
+    "test": ["e2e4 c7c5 g1f3 d7d6", "d2d4 g8f6 c2c4 g7g6", "e2e4 e7e6 d2d4 d7d5", "c2c4 e7e5 b1c3 g8f6",
+             "e2e4 c7c6 d2d4 d7d5", "d2d4 d7d5 g1f3 g8f6", "e2e4 e7e5 f1c4 g8f6", "g1f3 d7d5 g2g3 g8f6",
+             "e2e4 d7d6 d2d4 g8f6", "d2d4 f7f5 g2g3 g8f6", "e2e4 e7e5 b1c3 g8f6", "c2c4 c7c5 g1f3 b8c6",
+             "e2e4 g7g6 d2d4 f8g7", "d2d4 e7e6 g1f3 c7c5", "e2e4 d7d5 e4d5 d8d5", "g1f3 g8f6 c2c4 e7e6"],
 }
 
 TACTICS = {
@@ -50,7 +53,11 @@ TACTICS = {
 CONVERSIONS = {
     "development": ["7k/8/5K2/8/8/8/8/Q7 w - - 0 1", "7k/8/5K2/8/8/8/8/R7 w - - 0 1"],
     "test": ["k7/8/2K5/8/8/8/8/7Q w - - 0 1", "7k/8/4K3/8/8/8/8/2R5 w - - 0 1",
-             "6k1/8/4K3/8/8/8/PP6/3Q4 w - - 0 1", "k7/8/3K4/8/8/8/5PPP/3R4 w - - 0 1"],
+             "6k1/8/4K3/8/8/8/PP6/3Q4 w - - 0 1", "k7/8/3K4/8/8/8/5PPP/3R4 w - - 0 1",
+             "4k3/8/8/8/8/8/8/3QK3 w - - 0 1", "4k3/8/8/8/8/8/8/4K2R w - - 0 1",
+             "4k3/8/8/8/8/8/8/R3K2R w - - 0 1", "4k3/8/8/8/8/8/8/2B1K2R w - - 0 1",
+             "4k3/pp6/8/8/8/8/PP6/3QK3 w - - 0 1", "4k3/ppp5/8/8/8/8/PPP5/2KR4 w - - 0 1",
+             "4k2r/8/8/8/8/8/8/R2QK3 w - - 0 1", "8/8/8/8/8/k7/5PPP/6K1 w - - 0 1"],
 }
 
 
@@ -143,7 +150,7 @@ def conversions(split):
 
 
 def protocol(split):
-    data = {"version": "classical-tasks-1.3", "source_kind": "constructed", "split": split,
+    data = {"version": "classical-tasks-1.4", "source_kind": "constructed", "split": split,
             "openings": OPENINGS[split], "tasks": tasks(split), "conversions": conversions(split),
             "task_objectives": {"mate": "Play mate in one; all legal moves checked.",
                 "mate_two": "Force checkmate within three plies against EVERY legal defence; exact exhaustive verification.",

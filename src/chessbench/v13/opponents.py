@@ -19,17 +19,16 @@ def value(board, color):
 
 class Opponent:
     def __init__(self, name, settings):
-        if name not in ("random", "greedy", "defender", "reference"):
+        if name not in OPPONENTS:
             raise ValueError(f"unknown opponent {name}")
         self.name, self.settings = name, settings
 
     def pick(self, board, rng):
         legal = sorted(board.legal_moves, key=lambda m: m.uci())
-        if self.name == "random": return rng.choice(legal)
-        if self.name == "reference":
+        if self.name in ("principles", "reference"):
             from .baselines import baseline
             from .runtime import Interpreter
-            decision = Interpreter(baseline("reference"), self.settings).decide(board)
+            decision = Interpreter(baseline(self.name), self.settings).decide(board)
             if decision.move is None:
                 raise RuntimeError("shared-vocabulary reference opponent failed")
             return chess.Move.from_uci(decision.move)
@@ -56,10 +55,12 @@ class Opponent:
         return rng.choice(candidates)
 
 
-OPPONENTS = ("random", "greedy", "defender", "reference")
+# Ordered roughly by difficulty. Every rung should leave real submissions
+# between 0 and 1; add a deeper searcher when the top rung saturates.
+OPPONENTS = ("greedy", "principles", "reference", "defender")
 DESCRIPTIONS = {
-    "random": "Uniform legal choices in canonical move order.",
     "greedy": "Immediate mate, otherwise maximize material after one move; seeded ties.",
     "defender": "Immediate mate, otherwise maximize worst material after every legal reply; seeded ties.",
+    "principles": "The published shared-principles constitution: no calculation, same vocabulary and limits as the submission.",
     "reference": "The published Classical reference constitution, with the same vocabulary and limits as the submission.",
 }

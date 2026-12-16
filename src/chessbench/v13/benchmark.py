@@ -16,11 +16,11 @@ from .records import (digest, environment, freeze_manifest, interval, percentile
 from .runtime import Interpreter
 
 SCORE_SPEC = {
-    "version": "constitution-score-1.3",
+    "version": "constitution-score-1.4",
     "scale": [0, 100],
     "weights": {"arena": .70, "conversion": .20, "tactics": .10},
     "formula": "100 * (0.70 * arena + 0.20 * conversion + 0.10 * tactics) * completion * guide_factor",
-    "arena": "Mean game score across the four equally weighted opponents; win 1, draw 0.5, loss or unfinished 0.",
+    "arena": "Mean game score across the equally weighted opponents; win 1, draw 0.5, loss or unfinished 0.",
     "conversion": "Fraction of conversion games won; draws and unfinished games do not demonstrate conversion.",
     "tactics": "Mean success rate across the equally weighted task categories.",
     "completion": "Fraction of game/task decisions completing their rule and, when used, a full comparison at the requested calculation depth.",
@@ -101,8 +101,9 @@ def play_game(policy, settings, spec):
 
 def game_specs(split, settings):
     openings = fixtures.OPENINGS[split]
-    names = OPPONENTS if split == "test" else ("greedy", "defender")
-    n = settings.games_per_opponent if split == "test" else 2
+    names = OPPONENTS if split == "test" else ("greedy", "defender", "reference")
+    # One game per opening and colour: the constitution opponents are deterministic.
+    n = min(settings.games_per_opponent, 2 * len(openings))
     specs = []
     for opponent in names:
         for i in range(n):
@@ -153,7 +154,7 @@ def run(policy, out, settings=DEFAULTS, *, split="test", progress=None, provenan
     out = Path(out)
     size = guide.complexity(policy, settings)
     if size["guide_words"] > settings.guide_words: raise ValueError("playing card exceeds word limit")
-    manifest = freeze_manifest(out, {"kind": "constitution-evaluation-1.3", "environment": environment(),
+    manifest = freeze_manifest(out, {"kind": "constitution-evaluation-1.4", "environment": environment(),
         "policy": policy.model_dump(), "settings": settings.model_dump(), "fixtures": fixtures.protocol(split),
         "score_spec": SCORE_SPEC, "opponents": DESCRIPTIONS, "provenance": provenance or {"author": "local"}})
     path = out / "report.json"
@@ -180,7 +181,7 @@ def run(policy, out, settings=DEFAULTS, *, split="test", progress=None, provenan
         for task in fixtures.tasks(split):
             decision = Interpreter(policy, settings).decide(chess.Board(task["fen"])).to_dict()
             tasks.append({**task, "decision": decision, "success": decision["move"] in task["acceptable"]})
-        report = {"status": "complete", "fingerprint": manifest["fingerprint"], "version": "1.3",
+        report = {"status": "complete", "fingerprint": manifest["fingerprint"], "version": "1.4",
                   "name": policy.name, "split": split, "policy_sha256": digest(policy.model_dump()),
                   "policy_rules": [{"id": r.id, "name": r.name} for r in policy.rules],
                   "settings": settings.model_dump(), "default_protocol": settings.model_dump(exclude={"seed"}) == DEFAULTS.model_dump(exclude={"seed"}),

@@ -13,7 +13,7 @@ from .records import digest, environment, freeze_manifest, read_sealed, seal, ve
 from .vocabulary import CATALOG
 
 AUTHOR_SPEC = {
-    "version": "classical-author-1.3", "rounds": AUTHOR_ROUNDS, "repairs_per_round": REPAIRS_PER_ROUND,
+    "version": "classical-author-1.4", "rounds": AUTHOR_ROUNDS, "repairs_per_round": REPAIRS_PER_ROUND,
     "normal_tokens": MAX_TOKENS, "repair_tokens": REPAIR_TOKENS,
     "maximum_requests": AUTHOR_ROUNDS * (1 + REPAIRS_PER_ROUND),
     "maximum_requested_completion_tokens": AUTHOR_ROUNDS * (MAX_TOKENS + REPAIRS_PER_ROUND * REPAIR_TOKENS),
@@ -21,6 +21,20 @@ AUTHOR_SPEC = {
     "provider": "Capability-preflighted and pinned endpoint; ordinary capacity preferred over flex/batch, then native provider, schema output, precision, price. No silent provider fallback.",
     "independence": "Three rounds are revisions within one authored artifact, not three independent trials.",
 }
+
+
+SYNTAX_EXAMPLE = Constitution.model_validate({"name": "Syntax illustration", "rules": [
+    {"id": "mate", "name": "Take checkmate", "choose": "first", "candidates": {"source": "checks", "where": {"concept": "gives_mate"}}},
+    {"id": "grab", "name": "Take the biggest piece", "candidates": {"order": [{"concept": "capture_value", "direction": "higher"}]}},
+]}).model_dump(exclude_defaults=True)
+
+
+def copied_from(constitution):
+    """Name of the published procedure a submission duplicates, ignoring its title."""
+    body = Constitution.model_validate(constitution).model_dump(exclude={"name"})
+    published = {"syntax-example": Constitution.model_validate(SYNTAX_EXAMPLE),
+                 **{name: baseline(name) for name in ("first-legal", "principles", "reference")}}
+    return next((name for name, policy in published.items() if policy.model_dump(exclude={"name"}) == body), None)
 
 
 def response_outcome(response):
@@ -70,7 +84,7 @@ def prompt(settings=DEFAULTS):
         f"Limits: {settings.model_dump_json()}. The playing card (not the common teaching/accounting appendices) must fit guide_words. "
         "Use at most one or two calculations unless the extra procedure earns its reading cost. Default limits are provisional classical-work allowances, not human seconds.\n\n"
         f"Shared vocabulary: {json.dumps(CATALOG)}\n\n"
-        f"Small valid example (you should improve it): {baseline('principles').model_dump_json()}\n\n"
+        f"Syntax illustration only (deliberately weak; a copy of it or of a published baseline does not score): {json.dumps(SYNTAX_EXAMPLE)}\n\n"
         f"Public development protocol: {json.dumps(fixtures.protocol('development'))}\n\n"
         f"Schema: {json.dumps(Constitution.model_json_schema())}"
     )
@@ -86,7 +100,7 @@ def validation_error(exc):
 def generate(plan, gateway, out, settings=DEFAULTS, *, progress=None):
     out = Path(out)
     base = prompt(settings)
-    manifest = freeze_manifest(out, {"kind": "constitution-author-1.3", "environment": environment(),
+    manifest = freeze_manifest(out, {"kind": "constitution-author-1.4", "environment": environment(),
         "plan": plan, "settings": settings.model_dump(), "author_spec": AUTHOR_SPEC,
         "prompt_sha256": digest(base), "development_sha256": fixtures.protocol("development")["sha256"]})
     session_path = out / "session.json"
@@ -168,7 +182,7 @@ def generate(plan, gateway, out, settings=DEFAULTS, *, progress=None):
     audits = [audit_usage(r.get("response") if isinstance(r.get("response"), dict) else {},
                           r["request"]["max_tokens"], r["request"].get("reasoning")) for r in request_records]
     violations = [p for a in audits for p in a["problems"]]
-    result = {"status": status, "fingerprint": manifest["fingerprint"], "model": plan["model"], "version": "1.3",
+    result = {"status": status, "fingerprint": manifest["fingerprint"], "model": plan["model"], "version": "1.4",
               "constitution": incumbent.model_dump() if incumbent else None, "selected_round": selected_round,
               "attempts": attempts, "error": last_error if status != "valid" else None,
               "valid_drafts": sum(a["outcome"] == "valid" for a in attempts),

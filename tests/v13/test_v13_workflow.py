@@ -120,11 +120,13 @@ def test_only_completed_primary_calculations_count():
 def test_default_suite_is_paired_disjoint_and_has_exact_legal_answers():
     fixtures.validate_splits()
     games = benchmark.game_specs("test", DEFAULTS)
-    assert len(games) == 40 and len(fixtures.tasks("test")) == 32
-    for opponent in ("random", "greedy", "defender", "reference"):
+    assert len(games) == 152 and len(fixtures.tasks("test")) == 32
+    assert sum(g["kind"] == "conversion" for g in games) == 24
+    for opponent in ("greedy", "principles", "reference", "defender"):
         rows = [g for g in games if g["opponent"] == opponent and g["kind"] == "arena"]
-        assert len(rows) == 8
-        assert sum(g["color"] == "white" for g in rows) == 4
+        assert len(rows) == 32
+        assert sum(g["color"] == "white" for g in rows) == 16
+        assert len({(tuple(g["opening"]), g["color"]) for g in rows}) == 32
         for a, b in zip(rows[::2], rows[1::2]):
             assert a["opening"] == b["opening"] and a["seed"] == b["seed"]
     for task in fixtures.tasks("test") + fixtures.tasks("development"):
@@ -136,7 +138,7 @@ def test_benchmark_checkpoints_resume_and_tampering_is_rejected(tmp_path, monkey
     policy = baseline("first-legal")
     settings = DEFAULTS.model_copy(update={"max_plies": 2, "games_per_opponent": 2})
     report = benchmark.run(policy, tmp_path, settings)
-    assert report["status"] == "complete" and len(report["games"]) == 16
+    assert report["status"] == "complete" and len(report["games"]) == 32
     monkeypatch.setattr(benchmark, "play_game", lambda *a: pytest.fail("completed games must not be replayed"))
     assert benchmark.run(policy, tmp_path, settings) == report
     (tmp_path / "report.json").unlink()  # recover the aggregate from game checkpoints
@@ -187,4 +189,7 @@ def test_accounting_violation_retains_artifact_but_has_no_model_score(tmp_path, 
     monkeypatch.setattr(author, "generate", lambda *a, **k: session)
     monkeypatch.setattr(benchmark, "run", lambda *a, **k: {"score": {"value": 75}})
     row = cli.model_trial("test/model", None, tmp_path, DEFAULTS, 1, "test", provider_plan())
+    assert row["score"] is None and row["artifact_score"] == 75 and row["status"] == "copied_baseline"
+    session["constitution"]["rules"].pop()
+    row = cli.model_trial("test/model", None, tmp_path / "own", DEFAULTS, 1, "test", provider_plan())
     assert row["score"] is None and row["artifact_score"] == 75 and row["status"] == "protocol_violation"
