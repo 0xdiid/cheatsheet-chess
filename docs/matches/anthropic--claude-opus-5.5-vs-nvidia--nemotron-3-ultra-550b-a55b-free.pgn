@@ -1,0 +1,623 @@
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 c5 2. Nf3 d6 3. Bc4 Nc6 4. O-O Nf6 5. Nc3 Bd7 6. Rb1 Nxe4 7. Nxe4 a5 8. a4 f5 9. Nxd6+ exd6 10. b3 Be7 11. Ba3 h5 12. Rb2 Rh6 13. Qe2 Rc8 14. c3 Rf6 15. Rc2 b6 16. Bd5 Rc7 17. Bxc6 Bxc6 18. Bxc5 bxc5 19. c4 Bxa4 20. bxa4 Rc6 21. Rc3 Qd7 22. Rd3 g6 23. Rd5 Kf7 24. Rxc5 dxc5 25. Ne5+ Ke6 26. Nxd7+ Kxd7 27. Qe5 Bd6 28. Qxf6 Bxh2+ 29. Kxh2 Rxf6 30. f4 Kc6 31. d3 g5 32. fxg5 Kd6 33. gxf6 Ke5 34. Kg3 Kxf6 35. Re1 h4+ 36. Kxh4 f4 37. g4 fxg3 38. Kxg3 Kf5 39. Re2 Kf6 40. Kf4 Kf7 41. Kf5 Kf8 42. Kf6 Kg8 43. Rh2 Kf8 44. Rh8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Nc6 4. Bf4 Bg7 5. Nf3 Nxd4 6. Qxd4 a5 7. O-O-O Ra6 8. a4 Re6 9. Kd2 Ne4+ 10. Nxe4 Bxd4 11. Nxd4 Rxe4 12. Bxc7 Rxd4+ 13. Ke1 Qxc7 14. Rxd4 b5 15. cxb5 Qa7 16. Rxd7 Kxd7 17. f4 Qa6 18. bxa6 Bxa6 19. Kd2 Bxe2 20. Bxe2 Kc6 21. Bf3+ Kc5 22. Kc3 e5 23. fxe5 f5 24. exf6 g5 25. Rd1 g4 26. Bxg4 h5 27. Bd7 Rh6 28. b3 Rxf6 29. Rd2 Rf3+ 30. gxf3 h4 31. Rd1 h3 32. Bxh3 Kb6 33. Rd7 Kc5 34. Rd2 Kb6 35. Bc8 Kc5 36. Bb7 Kb6 37. Rd7 Ka7 38. Kc4 Kb6 39. b4 axb4 40. Kxb4 Ka7 41. Ka5 Kb8 42. Kb5 Ka7 43. a5 Kb8 44. Kc6 Ka7 45. a6 Kb8 46. Kd6 Ka7 47. Kc5 Kb8 48. Kc6 Ka7 49. Kb5 Kb8 50. Ka5 Ka7 51. Rc7 Kb8 52. Bc6 Kxc7 53. Kb5 Kb8 54. Kb6 Kc8 55. a7 Kd8 56. a8=Q+ Ke7 57. Qg8 Kd6 58. f4 Ke7 59. Kc5 Kf6 60. Kd6 Kf5 61. Qg5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 e6 2. d4 d5 3. Bb5+ Ke7 4. Bg5+ Kd6 5. e5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. Rb1 Bc5 5. a4 Bxf2+ 6. Kxf2 Ng4+ 7. Ke1 Nxh2 8. Rxh2 Qh4+ 9. Rxh4 a5 10. Nd5 Ra6 11. Nxc7+ Ke7 12. Nxa6 bxa6 13. Re4 Bb7 14. b3 Rd8 15. Ba3+ Ke6 16. Ng5+ Kf5 17. g4+ Kxg5 18. Bg2 f6 19. Bc5 g6 20. Be3+ Kh4 21. Bf2+ Kg5 22. Be3+ Kh4 23. Bf2+ Kg5 24. Bf3 d6 25. Be3+ Kh4 26. Bf2+ Kg5 27. Be3+ Kh4 28. g5+ Kg3 29. gxf6 Rd7 30. Rb2 Nb4 31. Bf2+ Kh3 32. Rh4# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nc3 Qa5 5. Be3 Qb4 6. Bd3 Qxb2 7. Nxd5 Be6 8. Nc7+ Kd8 9. Nxa8 Bd5 10. Bxh7 Rxh7 11. Ne2 Bxg2 12. c4 Bxh1 13. Qd3 Qxa1+ 14. Kd2 Rxh2 15. Qf5 Qxa2+ 16. Kd3 Qb2 17. Qa5+ Ke8 18. Nc7+ Kd8 19. Nd5+ Ke8 20. Nc7+ Kd8 21. Nd5+ Ke8 22. Nc7+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. d4 d5 2. Nf3 Nf6 3. Nc3 Ng4 4. Bg5 Nc6 5. Rc1 Be6 6. a4 a5 7. Qd3 Rc8 8. h4 Qd6 9. Rh3 Qb4 10. Bxe7 Kxe7 11. Rd1 Qxb2 12. Nxd5+ Bxd5 13. Rd2 Qc1+ 14. Rd1 Qb2 15. Rd2 Qc1+ 16. Rd1 Nb4 17. Rxc1 Bc6 18. Qxh7 Rxh7 19. Rd1 Nxc2+ 20. Kd2 Bxa4 21. Kd3 Nxf2+ 22. Kd2 b5 23. Ne5 Nxd4 24. Nxf7 Bxd1 25. Re3+ Kxf7 26. Ke1 Rxh4 27. Kxf2 Bc5 28. Re5 Nxe2+ 29. Rxc5 Re4 30. Rxb5 c6 31. Rxa5 Rc7 32. Rf5+ Kg8 33. Ke1 g6 34. Bxe2 gxf5 35. Kxd1 c5 36. Bd3 Rg7 37. Bxe4 fxe4 38. Kc2 Rxg2+ 39. Kc1 Re2 40. Kb1 Kf7 41. Ka1 Ke6 42. Kb1 Kd5 43. Ka1 Kd4 44. Kb1 c4 45. Ka1 Kd5 46. Kb1 Kd4 47. Ka1 Kd5 48. Kb1 Ke5 49. Ka1 Kd4 50. Kb1 Kd5 51. Ka1 Kd4 52. Kb1 Kd5 53. Ka1 Ke5 54. Kb1 Rd2 55. Ka1 Rd5 56. Kb1 c3 57. Ka1 Kd4 58. Kb1 Re5 59. Kc1 Rd5 60. Kd1 Ke5+ 61. Ke1 Kd4 62. Kd1 Ke5+ 63. Ke1 c2 64. Kf2 c1=B 65. Kf1 Bd2 66. Kg1 Be3+ 67. Kh1 Bc5 68. Kh2 Bd4 69. Kh3 Bc5 70. Kg4 Bd4 71. Kh5 Be3 72. Kh4 Rd4 73. Kh3 Bf4 74. Kh4 Rd5 75. Kh3 Rd4 76. Kh4 Rd5 77. Kh3 Kd4 78. Kh4 Be5 79. Kh3 Kd3 80. Kg2 Kd4 81. Kf1 Kc4 82. Kf2 Kc5 83. Kf1 Kc4 84. Kf2 Kc5 85. Kf1 Kd6 86. Ke1 Rd4 87. Kf1 Kd5 88. Ke1 Rc4 89. Kd1 Rd4+ 90. Kc1 Rd3 91. Kb1 Re3 92. Kc1 Rd3 93. Kb1 Re3 94. Kc1 Bd4 95. Kd1 Rd3+ 96. Kc1 Ke5 97. Kb1 Kd5 98. Kc1 Ke5 99. Kb1 Re3 100. Kc1 Kd5 101. Kd1 Ke5 102. Kc1 Bc5 103. Kd1 Rd3+ 104. Ke1 Bd4 105. Kf1 Kd5 106. Ke1 Ke5 107. Kf1 Kd5 108. Ke1 Be5 109. Kf1 Rd4 110. Ke1 Rc4 111. Kd1 Rd4+ 112. Ke1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nf3 Nxe4 4. Nxe5 Qf6 5. Bxf7+ Kd8 6. Nxd7 Qxf2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. Nf3 d5 2. g3 Nf6 3. Nc3 Ng4 4. Bh3 Nc6 5. Bxg4 Bxg4 6. Nxd5 Qxd5 7. a4 Qc4 8. Ra3 Qe4 9. Rc3 Qxa4 10. Rxc6 bxc6 11. Ne5 Qe4 12. O-O Qxe5 13. c4 Qe4 14. b3 Qd4 15. Ba3 Qe4 16. Bc5 Qf5 17. Bxe7 Kxe7 18. d4 Qe4 19. b4 Rb8 20. c5 Rxb4 21. Qd2 Qd5 22. Qxb4 Bxe2 23. Re1 Qf3 24. Qc4 Qf6 25. Rxe2+ Kd8 26. Re3 Qf5 27. Kg2 Qg4 28. Qxf7 Qxd4 29. Re8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 Nc6 4. Rb1 Nf6 5. a3 Nxe4 6. Nxe4 Nxd4 7. a4 Nxc2+ 8. Qxc2 Bxb2 9. Bxb2 a5 10. Bxh8 d5 11. Ra1 Be6 12. Ra2 dxe4 13. Qxe4 Bxa2 14. Qxb7 Qd1+ 15. Kxd1 Rd8+ 16. Ke1 Rd1+ 17. Kxd1 Bb3+ 18. Qxb3 Kd7 19. Qxf7 Kc6 20. Qxe7 Kd5 21. Qxc7 Ke4 22. Qe5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. d4 e6 2. Nf3 c5 3. Nc3 Nc6 4. Rb1 Bd6 5. a3 Nge7 6. a4 Nxd4 7. a5 Qxa5 8. b4 Qa1 9. Rxa1 cxb4 10. Nxd4 bxc3 11. Ra2 Bxh2 12. Rxh2 d5 13. Ra1 Bd7 14. Ra5 Rd8 15. Rxa7 Rf8 16. Rxb7 e5 17. Rxh7 exd4 18. Rxg7 f5 19. Qxd4 Be6 20. Rbxe7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Nc6 4. Nxd5 Be6 5. Nxc7+ Kd7 6. Nxa8 Nf6 7. a3 a5 8. Rb1 Nd4 9. Nb6+ Kd6 10. b3 Nxb3 11. Rxb3 Bxb3 12. cxb3 e5 13. b4 Be7 14. bxa5 Rd8 15. a6 bxa6 16. Bxa6 Ne4 17. Bb7 Nxd2 18. Kxd2 Kc5+ 19. Nd5 Bg5+ 20. Ke1 Rxd5 21. Bxd5 Bxc1 22. Qxc1+ Kxd5 23. Qc8 Kd4 24. Qc6 Kd3 25. Nf3 f5 26. Nxe5+ Kd4 27. Kd2 Kxe5 28. Ke3 f4+ 29. Kd3 f3 30. gxf3 Kf4 31. Qd5 g5 32. Qe4# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. Nf3 Nf6 2. c4 e6 3. Nc3 Nc6 4. Rb1 Bc5 5. a3 Bxf2+ 6. Kxf2 Ng4+ 7. Ke1 Nxh2 8. Nxh2 Qh4+ 9. g3 Qxg3# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. e4 c5 2. Nf3 d6 3. Nc3 Nc6 4. Rb1 Nb4 5. a3 Nf6 6. axb4 cxb4 7. Na2 Nxe4 8. Nxb4 Qb6 9. Ra1 Qxf2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Ng4 4. Rb1 Nc6 5. a3 Na5 6. a4 Nxc4 7. a5 Nxa5 8. Bd2 Nc6 9. Ra1 Nxd4 10. Ra4 c5 11. Ra1 Qb6 12. Ra4 Qxb2 13. Ra5 b6 14. Ra4 f5 15. Ra3 Qxa3 16. Nb1 Qa2 17. Nc3 Qb2 18. Nb5 Nxb5 19. Qa4 d5 20. Qa1 Qxa1+ 21. Bc1 Qxc1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Qf6 4. Rb1 Nc6 5. a3 Qh4 6. a4 Bd6 7. a5 Nxa5 8. Bd2 Nc6 9. Ra1 Nxd4 10. Ra4 c5 11. Ra1 Bd7 12. Ra2 Rd8 13. Rxa7 Bb8 14. Rxb7 Bc6 15. Ra7 Bxa7 16. b3 Bb6 17. b4 cxb4 18. Na2 dxe4 19. Nxb4 Bc5 20. Nxc6 Nxc6 21. Qa1 Bxf2+ 22. Kd1 Qf4 23. Qxg7 Qxd2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. c4 e5 2. Nc3 Nf6 3. Rb1 Bc5 4. a3 Ng4 5. a4 Bxf2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 Nc6 4. Bc4 Bd7 5. Be3 Nxe4 6. Nxe4 Nxd4 7. Qxd4 a5 8. Bxf7+ Kxf7 9. Nxd6+ cxd6 10. Ne2 Ra6 11. Qc4+ Kf6 12. O-O e5 13. Rad1 Be7 14. Rd5 Re8 15. Rxd6+ Bxd6 16. b3 a4 17. bxa4 Rxa4 18. Qxa4 Bxa4 19. c4 Bb3 20. axb3 b5 21. cxb5 Ba3 22. Re1 Bb2 23. b4 Ba1 24. Rxa1 Qa5 25. Rxa5 Kf5 26. Ra6 Ke4 27. Rd6 Re6 28. Ng3# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Nc6 4. Be3 Nxd4 5. Qxd4 a5 6. Nf3 Ra6 7. Bg2 Re6 8. O-O-O Rxe3 9. Qxe3 h5 10. Rd4 c5 11. Rxd7 Kxd7 12. Qxc5 Rh6 13. Qxf5+ Kd6 14. Qf4+ Kc5 15. Qg5+ Kc4 16. Qb5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. Nge2 Bc5 5. O-O Nxe4 6. Nxe4 Bxf2+ 7. Nxf2 a5 8. a4 f5 9. Ra2 g5 10. Ra3 h5 11. Rd3 Rh6 12. b3 Rf6 13. Ba3 Ra7 14. Bc5 h4 15. Bxa7 Nxa7 16. c3 Nc6 17. Bd5 b6 18. Bxc6 dxc6 19. Rxd8+ Kxd8 20. c4 Be6 21. Qc2 Bxc4 22. bxc4 Kd7 23. Qd3+ Rd6 24. Qxf5+ Ke7 25. Qxe5+ Re6 26. Qxc7+ Kf6 27. Qxb6 Rxe2 28. Qxa5 Rxf2 29. Rxf2+ Ke6 30. Qxg5 h3 31. gxh3 c5 32. Qxc5 Kd7 33. Re2 Kd8 34. Kf2 Kd7 35. Re7+ Kd8 36. Qc7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. c4 c5 2. Nf3 Nc6 3. Na3 Nf6 4. Rb1 a5 5. Nb5 Ra6 6. a3 Ne4 7. a4 Nxd2 8. Bxd2 f5 9. Rc1 h5 10. Rc3 b6 11. Rd3 Bb7 12. h4 e6 13. Rh3 Be7 14. b3 Bxh4 15. Nxh4 Qxh4 16. Rxh4 Ne5 17. Nc7+ Ke7 18. Nxa6 Bxa6 19. Bxa5 bxa5 20. Rxd7+ Nxd7 21. Qd2 Bxc4 22. bxc4 Kf6 23. Qxd7 Kg5 24. Qxe6 Kxh4 25. Qxf5 g6 26. Qf4# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 a5 4. Bc4 Nc6 5. Be3 Nf6 6. Nge2 Ng4 7. Bxf7+ Kxf7 8. O-O Nb4 9. Rc1 Ra6 10. a4 Re6 11. b3 Bf6 12. Nf4 Rc6 13. Qxg4 Rxc3 14. Nxg6 b6 15. Nxh8+ Qxh8 16. Rcd1 Nxc2 17. Rd2 Rxb3 18. Rxc2 Ra3 19. Rxc7 Rxa4 20. Rxc8 Qxc8 21. Rd1 Qc2 22. Qxd7 Qxd1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. d4 e6 2. Nf3 c5 3. dxc5 Bxc5 4. Nc3 Nc6 5. Bf4 Qf6 6. Rc1 Qxf4 7. b3 Qb4 8. Qd2 Qg4 9. Rd1 Qb4 10. Qd3 Qf4 11. Rg1 Nb4 12. Qxh7 Rxh7 13. Rxd7 Kxd7 14. Nb5 Qc1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 d5 2. exd5 Qxd5 3. Ne2 Qc4 4. Na3 Qd5 5. b4 Qd6 6. Bb2 Qxb4 7. Be5 Qxa3 8. Bxc7 Qc5 9. Bxb8 Rxb8 10. Rc1 Qa5 11. Nd4 Qxa2 12. Bb5+ Kd8 13. O-O Qa5 14. c4 Qb6 15. Rc3 Qxd4 16. Qe2 Qf4 17. d3 Qd4 18. Rd1 Qxc3 19. Qe4 Qb3 20. Qxe7+ Kxe7 21. Rd2 Qb1+ 22. Rd1 Qxd1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "anthropic/claude-opus-5.5"]
+[Black "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. Nf3 Nf6 2. c4 e6 3. Nc3 Bc5 4. Ne5 d6 5. Nxf7 Kxf7 6. a4 Ng4 7. Ne4 Ne5 8. Nxc5 dxc5 9. Ra3 Nxc4 10. Rc3 Qd4 11. b3 Qd5 12. bxc4 Qd4 13. Bb2 Qd6 14. g4 Qc6 15. Bh3 Qxh1+ 16. Bf1 Qxh2 17. Re3 Qf4 18. Bg2 Qxc4 19. Bxb7 Bxb7 20. Be5 Qxg4 21. Bxc7 Qg1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 c5 2. Nf3 d6 3. Nc3 Nc6 4. Bc4 Nf6 5. Bxf7+ Kxf7 6. Ng5+ Ke8 7. Nxh7 Rxh7 8. Qh5+ Rxh5 9. a4 Bd7 10. Ra3 a5 11. f4 Ra6 12. Rf1 Rxh2 13. Rf3 Rxg2 14. b3 Nd4 15. Bb2 Nxc2+ 16. Kd1 Nxa3 17. Bxa3 Rg1+ 18. Ke2 Rg2+ 19. Kd3 Rc6 20. Bxc5 Rxc5 21. Kd4 Rxd2+ 22. Ke3 Rxc3+ 23. Kxd2 Rxf3 24. e5 Rxb3 25. exf6 Bxa4 26. fxe7 Qxe7 27. Kc2 Qe1 28. f5 Kd7 29. f6 Kc6 30. fxg7 Kb5 31. gxf8=B Kb4 32. Bxd6+ Kc4 33. Bb8 Rb1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Nc6 4. Be3 Bg7 5. Nf3 a5 6. a4 Ra6 7. Ra3 h5 8. Qd3 Rb6 9. Qxg6 fxg6 10. h4 Rxb2 11. Rh3 Rb4 12. Kd2 Rxc4 13. Kd3 Rxc3+ 14. Kxc3 Nd5+ 15. Kc4 Nb6+ 16. Kc5 d6+ 17. Kb5 Bxh3 18. gxh3 Na7+ 19. Kxa5 Nc4+ 20. Kb4 Nxa3 21. Kxa3 Nc6 22. Bg2 Bf6 23. Kb3 Na5+ 24. Kb4 Nc6+ 25. Kc4 d5+ 26. Kc5 Qd6+ 27. Kb5 Qb4# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bb4+ 5. Ke2 Nc6 6. Be3 Bd7 7. Nf3 Nge7 8. Nd6+ cxd6 9. a4 O-O 10. c4 a5 11. Qd3 h5 12. Qh7+ Kxh7 13. Ng5+ Kg6 14. Nxe6 fxe6 15. Rd1 Ra6 16. Rd3 Rf5 17. h4 Rb6 18. Rh3 Qc7 19. Rg3+ Kf7 20. Rxg7+ Kxg7 21. Bh6+ Kxh6 22. b3 Qd8 23. Ke3 Qc7 24. Be2 Kg6 25. Bxh5+ Kxh5 26. g4+ Kxg4 27. f3+ Rxf3+ 28. Ke4 Rf4+ 29. Ke3 Nf5+ 30. Ke2 Kxh4 31. Rh3+ Kxh3 32. Kd3 Ncxd4 33. c5 dxc5 34. Kc4 Ne3+ 35. Kd3 Bxa4 36. Kxe3 Bxb3 37. Kd3 Kg2 38. Ke3 a4 39. Kd3 Kf1 40. Ke3 a3 41. Kd3 a2 42. Ke3 a1=Q 43. Kd3 Qc3# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Bc5 4. Nxe5 O-O 5. Rb1 Na6 6. a3 g5 7. a4 Nb4 8. a5 a6 9. Ra1 Ra7 10. Ra2 Nxa2 11. Nxa2 Ne4 12. Nxf7 Bxf2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 c6 2. d4 d5 3. Nc3 a5 4. Be3 a4 5. Bd3 a3 6. Nge2 axb2 7. Nxd5 Ra5 8. Nxe7 Kxe7 9. Bg5+ Rxg5 10. a4 Rxg2 11. Ra3 b1=B 12. Qxb1 b5 13. Qb4+ c5 14. axb5 cxb4 15. Ra7+ Nd7 16. Rxd7+ Kxd7 17. f4 Ba6 18. bxa6 b3 19. cxb3 Kc8 20. Rf1 Rxh2 21. Rf3 Kd7 22. Bb5+ Ke6 23. f5+ Ke7 24. f6+ gxf6 25. Rxf6 Kxf6 26. e5+ Kg5 27. Kd2 Qxd4+ 28. Kc2 Qxe5 29. Kd3 Rxe2 30. a7 Qxb5+ 31. Kd4 Bg7# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. d4 d5 2. Nf3 Nf6 3. Nc3 a5 4. Be3 a4 5. Nxd5 Nxd5 6. c4 a3 7. bxa3 Rxa3 8. cxd5 Qxd5 9. Qa4+ Rxa4 10. Rd1 Rxa2 11. Rd3 Ra1+ 12. Kd2 Ra2+ 13. Kc3 Ra1 14. h4 Ra2 15. g3 Ra1 16. Bg2 Ra2 17. Rhd1 Rxe2 18. Kb4 Na6+ 19. Kc3 Nb4 20. Kxb4 b5 21. Bf4 Rxf2 22. Bxc7 Rxg2 23. Bf4 Qc4+ 24. Ka5 Qa4+ 25. Kb6 Qc2 26. Kxb5 Qe2 27. Kc5 Qc2+ 28. Kd5 Qe2 29. Ng5 Qc2 30. Nxf7 Kxf7 31. Be5 Bb7# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 a5 4. Nge2 a4 5. Nxa4 Rxa4 6. Bxf7+ Kxf7 7. h4 Nxe4 8. g4 Ra5 9. c4 Ra6 10. Rh3 Ra5 11. Rf3+ Ke6 12. Rxf8 Rxf8 13. Nd4+ exd4 14. b4 Nxf2 15. bxa5 Qxh4 16. Ba3 Nxg4+ 17. Ke2 Nc6 18. Bxf8 Nxa5 19. Bxg7 Nxc4 20. Bxd4 b5 21. Rc1 Na3 22. Rxc7 Qh2+ 23. Kd3 Qxc7 24. Qxg4+ Kd5 25. Qe4+ Kd6 26. Qxh7 Nb1 27. Qg6+ Ke7 28. Bf6+ Kd6 29. Ba1+ Ke7 30. Bf6+ Kd6 31. Ba1+ Kc5 32. Bd4+ Kb4 33. Qd6+ Qxd6 34. a3+ Kxa3 35. Kc2 Qxd4 36. Kxb1 Qb2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. Nf3 d5 2. g3 Nf6 3. Nc3 a5 4. Bg2 a4 5. Nxd5 Nxd5 6. c4 Ra5 7. cxd5 Rxd5 8. Qxa4+ Nc6 9. Rb1 Be6 10. a3 b5 11. Qa5 Nxa5 12. b4 Nb7 13. Bb2 Nd6 14. Bxg7 Bxg7 15. Rb3 Rxd2 16. Kxd2 Bxb3 17. Re1 Bc4 18. h4 Bb3 19. Kd3 Bc4+ 20. Ke3 Bd5 21. g4 c6 22. Ng5 Bxg2 23. Nxf7 Kxf7 24. Kf4 Kf6 25. g5+ Ke6 26. e3 Ne4 27. Re2 h5 28. gxh6 Bxh6+ 29. Kg4 Qd5 30. f3 Qf5# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 Nc6 4. Be3 Be6 5. Bd3 Nxd4 6. Bxd4 Bxa2 7. Nxa2 a5 8. Rb1 Rc8 9. Nb4 axb4 10. Ra1 c6 11. Ra2 Rc7 12. Ra1 Rd7 13. Ra2 e6 14. Ra1 Be7 15. Ra2 O-O 16. Ra1 Re8 17. Ra2 g5 18. Ra1 Kf8 19. Ra2 Qc7 20. Ra1 Qd8 21. Ra2 Qc7 22. Ra1 Qd8 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Na6 4. Be3 Nb4 5. Nf3 a5 6. Bg2 Ra6 7. a4 Rd6 8. Ra3 h5 9. Ne5 b6 10. Nxd7 Bxd7 11. f4 Nxc2+ 12. Qxc2 Rh6 13. Qxf5 Bxf5 14. Bc6+ Rxc6 15. h4 Qd6 16. Rf1 Rxc3 17. bxc3 Qxa3 18. Rf3 Qxa4 19. Kd2 Qc4 20. Kd1 Qxc3 21. Rf2 Qxe3 22. g4 Qxf2 23. gxf5 Qxd4+ 24. Kc1 Qxf4+ 25. Kb2 Qxf5 26. Kc3 Qb1 27. Kc4 Qb2 28. Kd3 Qc1 29. Kd4 Qc5+ 30. Kd3 Kd7 31. Kd2 Kc6 32. Kd3 Qc1 33. Kd4 Qc5+ 34. Kd3 Kb5 35. Kd2 Kb4 36. Kd3 Qc3# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. Nge2 Nc6 5. Bxf7+ Kxf7 6. a4 Re8 7. h4 a5 8. Rh3 Ra6 9. Rd3 Re6 10. Rxd7+ Bxd7 11. Ra2 h5 12. b3 Rb6 13. Bb2 Bxf2+ 14. Kxf2 Rb4 15. Ke3 Nxe4 16. Qf1+ Kg6 17. Nxe4 Qxh4 18. Bxe5 Rxe4+ 19. Kd3 Nxe5+ 20. Kc3 Rxe2 21. Qxe2 Kf5 22. Qf1+ Ke4 23. Qe2+ Kd5 24. Qxh5 Qd4# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. c4 c5 2. Nf3 Nc6 3. Nc3 Nf6 4. a4 a5 5. Ra3 Ra6 6. h4 Rb6 7. Rh3 Rb4 8. d3 Rxa4 9. Nxa4 d6 10. Ra1 Bxh3 11. gxh3 Qd7 12. Ra2 Qe6 13. Ra1 Qxc4 14. dxc4 Ne4 15. Ra2 h5 16. Ra1 f5 17. Ra2 e6 18. Ra1 Be7 19. Ra2 O-O 20. Ra1 Rf6 21. Ra2 Kf7 22. Ra1 Nb4 23. Ra2 Nxa2 24. Nb6 Nb4 25. b3 Nc6 26. b4 axb4 27. Na4 g6 28. Nb2 b6 29. Na4 Na5 30. Nxb6 Nc6 31. Na4 Na5 32. Nb2 Nc6 33. Na4 Na5 34. Nb2 Nc6 35. Na4 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 g6 2. d4 Bg7 3. Qg4 Bxd4 4. Qf4 Nc6 5. Qg4 Nf6 6. Qf4 Bxf2+ 7. Kxf2 Nxe4+ 8. Qxe4 a5 9. Qd5 Ra7 10. Qc4 Ne5 11. Qc5 Ng4+ 12. Kg3 Nxh2 13. Qxa7 Nxf1+ 14. Kf2 b5 15. Kxf1 e5 16. Qxa5 Qf6+ 17. Ke1 Bb7 18. Qxb5 Bxg2 19. Qc5 Bxh1 20. Qxc7 Qh4+ 21. Kd1 Qd4+ 22. Ke1 Qxg1+ 23. Kd2 Qd4+ 24. Ke1 Qh4+ 25. Kd1 Bf3+ 26. Kd2 Qd4+ 27. Ke1 Qd1+ 28. Kf2 Qe2+ 29. Kg1 Qg2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. d4 e6 2. Nf3 c5 3. Ne5 cxd4 4. Qxd4 Qa5+ 5. Kd1 Nf6 6. Qc4 Qxe5 7. Qxc8+ Ke7 8. Qxb7 Qd4+ 9. Ke1 a5 10. Qxa8 Qb4+ 11. Kd1 Qd4+ 12. Ke1 Qb4+ 13. Kd1 Qd4+ 14. Ke1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe5+ 4. Ne4 Qxe4+ 5. Qe2 Qxe2+ 6. Kxe2 Bg4+ 7. Kd3 Nc6 8. c4 Rd8+ 9. Kc2 Bf5+ 10. Kb3 Nf6 11. Nf3 a5 12. Ng5 Nd4+ 13. Ka3 Nc2+ 14. Kb3 Nxa1+ 15. Ka3 Nc2+ 16. Kb3 Na1+ 17. Ka3 Nc2+ 18. Kb3 Nd4+ 19. Ka3 e5+ 20. Ka4 Bc2+ 21. Kxa5 Ra8# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. Nf3 Nf6 2. c4 e6 3. Ne5 Bc5 4. Nd3 Bxf2+ 5. Nxf2 O-O 6. a4 Nc6 7. Ra3 Nd4 8. Rd3 Nxe2 9. Kxe2 c5 10. Nc3 a5 11. b3 Ra6 12. Ba3 Rb6 13. Bxc5 Rxb3 14. Qxb3 Re8 15. Qb5 e5 16. h4 Re6 17. g3 Qc7 18. Rg1 g6 19. Rg2 Kg7 20. Re3 Qd8 21. Qb1 Qc7 22. Qd3 Qxc5 23. Nfd1 b6 24. Rf2 Ng4 25. Qe4 Nxf2 26. Kxf2 Rf6+ 27. Ke1 Ba6 28. Qd3 Bxc4 29. Qxd7 Rxf1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. e4 c5 2. Nf3 d6 3. Bc4 a5 4. Ng5 a4 5. Bxf7+ Kd7 6. Ne6 a3 7. Nc3 axb2 8. Bxb2 Rxa2 9. Nxa2 Na6 10. Rc1 Nb4 11. Nc3 Nxc2+ 12. Rxc2 b5 13. Nxb5 Bb7 14. Rc4 Ba8 15. Bc3 Bxe4 16. Rxe4 Kc6 17. Nxd8+ Kxb5 18. Ne6 Kc6 19. Nxf8 Kb6 20. Bxg7 Ka6 21. Bxh8 Kb6 22. Bxg8 Ka7 23. Nxh7 Ka6 24. Rxe7 Ka5 25. Rd7 Ka6 26. Rxd6+ Ka7 27. Qc2 c4 28. Bxc4 Kb7 29. Bd4 Kc7 30. Qe4 Kxd6 31. Nf6 Kc7 32. g4 Kb8 33. Rf1 Kc7 34. h4 Kb8 35. Bd5 Kc7 36. Ke2 Kb8 37. d3 Kc7 38. Ke3 Kb8 39. Rd1 Kc7 40. Rd2 Kb8 41. Re2 Kc7 42. Be5+ Kd8 43. d4 Kc8 44. Rd2 Kd8 45. Rd3 Kc8 46. f3 Kd8 47. Kf4 Kc8 48. Re3 Kd8 49. Rd3 Kc8 50. Re3 Kd8 51. g5 Kc8 52. Rd3 Kd8 53. Re3 Kc8 54. Rd3 Kd8 55. Ke3 Kc8 56. f4 Kd8 57. h5 Kc8 58. Rc3+ Kd8 59. Rc4 Ke7 60. Rc5 Kd8 61. Rc4 Ke7 62. Rc5 Kd8 63. Kd3 Ke7 64. Rc4 Kd8 65. Rc5 Ke7 66. Rc4 Kd8 67. f5 Ke7 68. Rc5 Kd8 69. Rc4 Ke7 70. Rc5 Kd8 71. Kc4 Ke7 72. Kb4 Kd8 73. Kc3 Ke7 74. Kc4 Kd8 75. Kd3 Ke7 76. Rc4 Kd8 77. Rc5 Ke7 78. Rc4 Kd8 79. Ke3 Ke7 80. Kf4 Kd8 81. Rc5 Ke7 82. Rc4 Kd8 83. Rc5 Ke7 84. Ke3 Kd8 85. Rc4 Ke7 86. Rc5 Kd8 87. Rc4 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. d4 Nf6 2. c4 g6 3. Qa4 a5 4. Nc3 b5 5. cxb5 Ra7 6. Qc4 a4 7. Be3 a3 8. Qb3 axb2 9. Qxb2 Ra5 10. Rd1 Ra6 11. Nf3 Ra5 12. Ne5 Rxa2 13. Nxa2 c6 14. Nc3 cxb5 15. Nxb5 Na6 16. Qa2 Nb4 17. Qxf7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. e4 e6 2. d4 d5 3. Qh5 dxe4 4. Qe5 a5 5. Qxe4 a4 6. Qf4 Ra5 7. Qf3 Qxd4 8. Ne2 a3 9. Nxd4 axb2 10. Bxb2 Ra4 11. Bb5+ Nc6 12. Bxa4 Bd7 13. Qf4 Na5 14. Qxc7 Bxa4 15. Qxa5 Bxc2 16. Nxc2 b6 17. Qxb6 Ke7 18. Bd4 Kd7 19. Qb8 Ke7 20. Qc8 f5 21. Qc5+ Kd8 22. Qxf8+ Kc7 23. Bxg7 Kb6 24. Bxh8 Ka6 25. Qxg8 Ka7 26. Qxe6 f4 27. Qe4 Ka6 28. Qxf4 Kb5 29. Qc7 h5 30. Qe5+ Ka6 31. Qxh5 Ka7 32. Bd4+ Kb7 33. Qd5+ Kb8 34. Nc3 Kc8 35. Rc1 Kb8 36. a4 Kc8 37. Ne3 Kb8 38. g4 Kc7 39. Ne4+ Kb8 40. Rc5 Ka7 41. Rf1 Kb8 42. h4 Ka7 43. Ke2 Kb8 44. Rd1 Ka7 45. Rd2 Kb8 46. Rd3 Ka7 47. a5 Kb8 48. f3 Ka7 49. Rc4+ Ka6 50. Be5 Ka7 51. Rcd4 Ka6 52. Nc4 Ka7 53. Ke3 Ka6 54. Kf4 Ka7 55. Ne3 Ka6 56. Nc4 Ka7 57. Ne3 Ka6 58. Nf5 Ka7 59. Re3 Ka6 60. Red3 Ka7 61. Re3 Ka6 62. g5 Ka7 63. Red3 Ka6 64. Re3 Ka7 65. Red3 Ka6 66. Ke3 Ka7 67. f4 Ka6 68. Rc3 Ka7 69. Rcc4 Ka6 70. Rc5 Ka7 71. Rcc4 Ka6 72. Rc5 Ka7 73. Nfd6 Kb8 74. Qb7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 b5 4. cxb5 a5 5. Nxe5 a4 6. Qc2 a3 7. Qb3 axb2 8. Qxf7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 c6 2. d4 d5 3. Qh5 dxe4 4. Qe5 Nd7 5. Qxe4 Ngf6 6. Qf5 Rb8 7. Qf3 a5 8. Qf5 a4 9. Qf3 g6 10. Qa3 Ne4 11. Qxa4 Bg7 12. Qc4 O-O 13. Bd3 Bxd4 14. Bxe4 Bxf2+ 15. Kxf2 Ne5 16. Qc3 Bg4 17. Qxe5 b6 18. Bxc6 Rc8 19. Qe4 Rxc6 20. Qxc6 Qd4+ 21. Kf1 e5 22. Qb5 f5 23. Qb3+ Kg7 24. Qb5 Rf6 25. Bg5 Qxb2 26. Qxb2 Re6 27. Qb3 e4 28. Qxe6 b5 29. Qe5+ Kf7 30. Qxb5 Ke6 31. Qb7 h5 32. Qg7 Kd5 33. Qxg6 Ke5 34. Qf6+ Kd5 35. Nc3+ Kc5 36. Qe7+ Kc6 37. Qe6+ Kb7 38. Qd5+ Kb6 39. Qd4+ Kc6 40. Qd5+ Kb6 41. Qd4+ Kc6 42. Qc4+ Kb6 43. Qd5 Ka7 44. Qc5+ Ka6 45. Qc4+ Kb7 46. Qb4+ Kc7 47. Qc4+ Kb6 48. Qd5 Ka7 49. Qc5+ Ka6 50. Qc4+ Kb6 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. d4 d5 2. Nf3 Nf6 3. Ng5 Nc6 4. Nc3 Bd7 5. Be3 a5 6. Rc1 Ra6 7. a4 Rb6 8. Qd3 Rxb2 9. h4 Rb4 10. Rd1 Nxd4 11. Rd2 Nxe2 12. Kxe2 Bxa4 13. Qf5 Bxc2 14. Rxc2 Qd6 15. Qc8+ Qd8 16. Bc5 Qxc8 17. Rd2 Rxh4 18. Rxh4 Qf5 19. Nb5 Qxg5 20. Nxc7+ Kd7 21. Rb2 Qxh4 22. Rxb7 Qe4+ 23. Kd1 Qxg2 24. Bxg2 g5 25. Nxd5+ Ke6 26. Ra7 Nxd5 27. Rxa5 Nf4 28. Bd4 Nxg2 29. Bxh8 g4 30. Ra4 Kf5 31. Ra8 Bh6 32. Ra7 Ke4 33. Rxe7+ Kd5 34. Rxf7 Ke4 35. Rxh7 Bf4 36. Rg7 Kd4 37. Rxg4+ Kc4 38. Rxg2 Kc5 39. Rg4 Kd5 40. Rxf4 Kc5 41. Bd4+ Kc4 42. Ke2 Kb4 43. Ke3 Ka4 44. f3 Ka5 45. Ke4 Ka4 46. Be5 Ka5 47. Bd4 Ka4 48. Be5 Ka5 49. Kd4 Ka4 50. Kd5+ Ka5 51. Kd4 Ka4 52. Kd5+ Ka5 53. Rd4 Ka6 54. Ke4 Ka5 55. Rd5+ Kb4 56. Rd4+ Kc3 57. Rd5+ Kb4 58. Rd4+ Kc3 59. f4 Kb2 60. Rd5+ Kc2 61. Bd4 Kd1 62. Be5+ Ke2 63. Rd4 Ke1 64. f5 Ke2 65. Rc4 Kd1 66. Rd4+ Ke2 67. Rc4 Kd1 68. Rd4+ Ke2 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nf3 Nxe4 4. Nxe5 Bc5 5. Bxf7+ Ke7 6. Qe2 Nxd2 7. Kxd2 Bxf2 8. Qxf2 Na6 9. Qd4 b5 10. Qd5 g5 11. Qxa8 Nb4 12. Qxa7 Nxc2 13. Kxc2 Kd6 14. Nc3 Kxe5 15. Nxb5 c6 16. Qd4+ Kf5 17. Nd6# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "nvidia/nemotron-3-ultra-550b-a55b:free"]
+[Black "anthropic/claude-opus-5.5"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. Nf3 d5 2. g3 Nf6 3. Ng5 Nc6 4. Nc3 Bg4 5. a4 a5 6. Ra3 Ra6 7. Rb3 Nd4 8. Rxb7 Nxc2+ 9. Qxc2 Rc6 10. Ra7 Qd6 11. Rxa5 Rxc3 12. bxc3 e5 13. Qd3 Be7 14. Rb5 h5 15. Rg1 O-O 16. Rg2 c6 17. a5 cxb5 18. Qxb5 Rd8 19. h4 Bf5 20. Qb7 Qc5 21. Nf3 Qxa5 22. Qxe7 Ne4 23. Nxe5 Nxc3 24. Nxf7 Nxe2 25. Kxe2 g6 26. Qf6 Qc5 27. Nxd8 Qxc1 28. Qe5 Qc4+ 29. Ke1 Qxh4 30. gxh4 Kf8 31. Qxd5 Ke7 32. Qf7+ Kxd8 33. Qf8+ Kc7 34. Qc5+ Kb7 35. Qd5+ Kc7 36. Qc5+ Kb7 37. Qd5+ Kc7 38. Qe5+ Kd7 39. Qb5+ Ke6 40. Qe8+ Kd6 41. Rg5 Kc7 42. Qe5+ Kd7 43. Qd5+ Kc7 44. Qc5+ Kb7 45. Qd5+ Kc7 46. Qc5+ Kb7 47. Qd5+ Kc7 1/2-1/2

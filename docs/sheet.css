@@ -1,0 +1,166 @@
+/* Carbonless scoresheet: ballpoint ink on white, a yellow copy sheet, green for wins, pink for losses. */
+:root {
+  --ink: #1b2444; --paper: #fbfcfe; --rule: #c7cfdd; --faint: #5b6685;
+  --copy: #ffe77a; --won: #bfe3cd; --won-ink: #14502f; --lost: #f7c6d2; --lost-ink: #7a1f3a;
+  --display: "Bricolage Grotesque", "Arial Narrow", sans-serif;
+  --body: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e6eaf6; --paper: #141a2e; --rule: #38415f; --faint: #a3adc9;
+          --copy: #e9cf52; --won: #1f5a3c; --won-ink: #d5f3e1; --lost: #6b2238; --lost-ink: #ffdbe4; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.55 var(--body); }
+a { color: inherit; text-underline-offset: .18em; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; }
+small { color: var(--faint); font-size: .8em; }
+
+.top, main { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+.top { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 3rem; align-items: start; padding-top: 4rem; padding-bottom: 3rem; }
+.top h1 { font-size: clamp(4rem, 13vw, 9.5rem); font-weight: 800; letter-spacing: -.045em; line-height: .86; margin-bottom: 1.5rem; }
+.top p { max-width: 34rem; margin: 0 0 1rem; }
+.top .lede { font: 500 1.5rem/1.25 var(--display); }
+
+/* The yellow copy sheet: the one loud object on the page. */
+.note { background: var(--copy); color: #1b2444; padding: 1.5rem 1.5rem 1.25rem; transform: rotate(1.6deg); font-size: .95rem; line-height: 1.45;
+        box-shadow: 0 1px 0 #0002, 0 14px 30px -18px #0008; margin-top: 1.5rem; }
+.note h2 { font-size: 1.5rem; font-weight: 800; margin-bottom: .75rem; }
+.note p { margin: 0 0 .6rem; max-width: none; }
+.note .by { border-top: 1.5px dashed #1b244466; padding-top: .6rem; margin: .9rem 0 0; font-size: .85rem; }
+
+/* Section breaks are a strip of board squares. */
+main section { padding: 2.5rem 0 3rem; position: relative; }
+main section::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1rem;
+  background: repeating-conic-gradient(var(--ink) 0 25%, transparent 0 50%) 0 0 / 1rem 1rem; }
+main section h2 { margin-top: 1.5rem; }
+main h2 { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 800; letter-spacing: -.03em; margin-bottom: 1rem; }
+main h3 { font-size: 1.5rem; font-weight: 800; margin: 2.5rem 0 .5rem; }
+.about, #caveats li, #caveats p { max-width: 42rem; }
+.about { margin: 0 0 1.5rem; }
+#caveats ul { padding-left: 1.1rem; }
+#caveats li { margin-bottom: .5rem; }
+
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: .55rem .75rem .55rem 0; border-bottom: 1px solid var(--rule); vertical-align: middle; }
+thead th { font-weight: 400; color: var(--faint); font-size: .85rem; border-bottom: 2px solid var(--ink); white-space: nowrap; }
+tbody th { font-weight: 700; white-space: nowrap; }
+tbody th small { display: block; font-weight: 400; }
+.num { text-align: right; }
+.big { font: 800 1.35rem/1 var(--display); white-space: nowrap; }
+.big small { font: 400 .8rem var(--body); margin-left: .35rem; }
+
+/* Attempt strip: a ruled line from 0 to 100 with one dot per attempt. */
+.strip { position: relative; height: 2.25rem; min-width: 15rem; border-bottom: 1.5px solid var(--ink);
+         background: linear-gradient(90deg, var(--rule) 1px, transparent 1px) 0 100% / 10% .5rem repeat-x; }
+.strip .dot { position: absolute; bottom: -.5rem; width: 1rem; height: 1rem; margin-left: -.5rem; border-radius: 50%; background: var(--ink); text-decoration: none; }
+.strip .dot span { display: none; position: absolute; bottom: 1.05rem; left: 50%; transform: translateX(-50%); font-size: .72rem; color: var(--ink); font-weight: 700; }
+.strip .dot:hover span, .strip .dot:focus-visible span { display: block; }
+.strip .dot:hover, .strip .dot:focus-visible { background: var(--copy); box-shadow: 0 0 0 2px var(--ink); }
+.strip .dot.void { background: var(--paper); border: 2px solid var(--lost-ink); }
+.tick { position: absolute; bottom: 0; width: 0; height: 100%; border-left: 2px dashed var(--faint); }
+.key { color: var(--faint); font-size: .9rem; }
+.key .tick { position: static; display: inline-block; height: 1rem; vertical-align: -.15rem; margin-right: .4rem; }
+
+#cross th, #cross td { padding: 0; border: 1px solid var(--paper); }
+#cross thead th.col { text-align: center; padding: .3rem 0; border-bottom: 2px solid var(--ink); }
+#cross tbody th { padding: .2rem .75rem .2rem 0; font-size: .9rem; border-bottom: 1px solid var(--rule); }
+#cross .rank { display: inline-block; width: 1.5rem; color: var(--faint); font-weight: 400; }
+#cross td { width: 2.5rem; text-align: center; }
+#cross button { all: unset; display: block; width: 100%; min-width: 2.25rem; padding: .45rem 0; text-align: center; cursor: pointer; font-size: .85rem; }
+#cross .won { background: var(--won); color: var(--won-ink); }
+#cross .lost { background: var(--lost); color: var(--lost-ink); }
+#cross .level { background: var(--rule); }
+#cross .self { background: repeating-linear-gradient(45deg, var(--rule) 0 2px, transparent 2px 6px); }
+#cross button:hover { box-shadow: inset 0 0 0 2px var(--ink); }
+
+#match { margin-top: 2rem; padding: 1.5rem; background: color-mix(in srgb, var(--copy) 22%, var(--paper)); }
+#match h3 { margin-top: 0; }
+.games td, .games th { font-size: .9rem; }
+.tag { display: inline-block; padding: .1rem .5rem; background: var(--rule); font-size: .8rem; white-space: nowrap; }
+.tag::before { content: "\265F\FE0E"; margin-right: .3rem; }
+.tag.sacrifice::before { content: "\265B\FE0E"; }
+.tag.comeback::before { content: "\265C\FE0E"; }
+.tag.swindle::before { content: "\265E\FE0E"; }
+.tag.sacrifice { background: var(--copy); color: #1b2444; }
+.tag.comeback { background: var(--won); color: var(--won-ink); }
+.tag.swindle { background: var(--lost); color: var(--lost-ink); }
+details { margin-top: 1rem; }
+summary { cursor: pointer; text-decoration: underline; text-underline-offset: .18em; }
+
+.crumbs { max-width: 68rem; margin: 0 auto; padding: 1rem 1.25rem 0; display: flex; gap: 1.5rem; flex-wrap: wrap; font-size: .95rem; }
+.crumbs a:first-child { font: 800 1.1rem var(--display); text-decoration: none; margin-right: auto; }
+.crumbs a:first-child::before { content: "\265E\FE0E"; margin-right: .4rem; font-size: 1.3em; vertical-align: -.08em; }
+
+/* Hero exhibit: the note, and the mate it led to. */
+.exhibit { display: grid; gap: 0; justify-items: end; }
+.exhibit .note { justify-self: stretch; }
+.mate { display: block; width: min(15rem, 60%); margin: -1.25rem 1rem 0 0; transform: rotate(-2.2deg); text-decoration: none; position: relative; }
+.mate .board { box-shadow: 0 14px 30px -18px #000a; }
+.mate > span { display: block; font-size: .8rem; margin-top: .4rem; text-decoration: underline; text-underline-offset: .18em; }
+
+/* Knockout bracket. */
+.bracket { display: flex; gap: 1.75rem; min-width: 56rem; padding-bottom: .5rem; }
+.round { flex: 1; display: flex; flex-direction: column; }
+.round h4 { margin: 0 0 .75rem; font: 400 .85rem var(--body); color: var(--faint); }
+.ties { flex: 1; display: flex; flex-direction: column; justify-content: space-around; gap: .75rem; }
+.tie { display: block; text-decoration: none; border-left: 4px solid var(--ink); position: relative; }
+.tie::after { content: ""; position: absolute; left: 100%; top: 50%; width: 1.75rem; border-top: 1.5px solid var(--rule); }
+.side { display: grid; grid-template-columns: 1.4rem 1fr auto; gap: .35rem; align-items: baseline; padding: .3rem .5rem; font-size: .88rem; }
+.side + .side { border-top: 1px solid var(--paper); }
+.side b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side i { font-style: normal; font-variant-numeric: tabular-nums; }
+.side.through { background: var(--won); color: var(--won-ink); }
+.side.out { background: color-mix(in srgb, var(--rule) 45%, var(--paper)); color: var(--faint); }
+.side.out b { font-weight: 400; }
+.side small { color: inherit; opacity: .7; }
+.tie:hover, .tie:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.crown p { margin: 0; padding: .6rem .75rem; background: var(--copy); color: #1b2444; font: 800 1.15rem/1.15 var(--display); }
+.crown span { display: block; font-size: 2.75rem; line-height: 1; }
+
+/* Inner pages: one cheat sheet, or one featured game. */
+.doc { max-width: 60rem; padding-top: 2.5rem; padding-bottom: 4rem; }
+.doc h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); font-weight: 800; letter-spacing: -.035em; margin: .5rem 0 1.5rem; }
+.doc h2 { font-size: 1.9rem; margin: 3rem 0 .75rem; }
+.meta { color: var(--faint); margin: 0; }
+.facts { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; margin: 0; padding: 1rem 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); }
+.facts dt { color: var(--faint); font-size: .85rem; }
+.facts dd { margin: 0; font: 800 1.6rem/1.1 var(--display); }
+.links { padding-left: 1.1rem; }
+.links li { margin-bottom: .4rem; }
+.fine { max-width: 42rem; color: var(--faint); font-size: .95rem; }
+ul.fine { padding-left: 1.1rem; }
+
+/* The ladder: rules top to bottom, with the share of moves each one chose. */
+.ladder { list-style: none; margin: 0; padding: 0; counter-reset: rung; border-left: 2px solid var(--ink); }
+.ladder li { counter-increment: rung; display: grid; grid-template-columns: minmax(0, 1fr) 11rem; gap: 1.5rem; padding: 1rem 0 1rem 3.25rem; border-bottom: 1px solid var(--rule); position: relative; }
+.ladder li::before { content: counter(rung); position: absolute; left: 0; top: 1rem; width: 2.25rem; text-align: center; font: 800 1.4rem/1.2 var(--display); border-bottom: 2px solid var(--ink); }
+.rule h3 { display: inline; margin: 0 .6rem 0 0; font-size: 1.35rem; }
+.rule p { margin: .4rem 0 0; max-width: 38rem; }
+.looks { background: var(--copy); color: #1b2444; font-size: .8rem; padding: .1rem .5rem; white-space: nowrap; }
+.use { position: relative; align-self: start; padding-bottom: .6rem; }
+.use b { font: 800 1.5rem/1 var(--display); margin-right: .35rem; }
+.use span { color: var(--faint); font-size: .85rem; }
+.use i { position: absolute; left: 0; bottom: 0; height: .35rem; background: var(--ink); }
+.use::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: .35rem; background: var(--rule); z-index: -1; }
+
+/* Featured game: board diagrams drawn as a grid of squares. */
+.moments { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 2rem; margin: 2rem 0; }
+figure { margin: 0; }
+figcaption h3 { font-size: 1.25rem; margin: 1rem 0 .35rem; }
+figcaption p { margin: 0 0 .4rem; font-size: .95rem; }
+.board { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); grid-template-rows: repeat(8, minmax(0, 1fr)); aspect-ratio: 1; border: 2px solid #1b2444; container-type: inline-size; }
+.sq { display: grid; place-items: center; font-size: 9.5cqw; line-height: 1; min-height: 0; overflow: hidden; }
+.sq.l { background: #eef1f6; } .sq.d { background: #9aa9c4; }
+.sq.hl { background: var(--copy); }
+.sq .w { color: #fff; -webkit-text-stroke: .9px #1b2444; paint-order: stroke fill; }
+.sq .b { color: #1b2444; }
+.moves { max-width: 46rem; color: var(--faint); font-size: .95rem; }
+
+@media (max-width: 52rem) {
+  .top { grid-template-columns: 1fr; gap: 1rem; padding-top: 2.5rem; }
+  .note { transform: rotate(.8deg); }
+  .ladder li { grid-template-columns: 1fr; gap: .75rem; }
+  .use { max-width: 11rem; }
+}

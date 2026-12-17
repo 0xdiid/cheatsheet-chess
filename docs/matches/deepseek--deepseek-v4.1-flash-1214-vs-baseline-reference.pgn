@@ -1,0 +1,311 @@
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 c5 2. Nf3 d6 3. Bc4 Qa5 4. O-O Qa4 5. Bxf7+ Kxf7 6. Ng5+ Kf6 7. Nxh7+ Rxh7 8. Qf3+ Ke5 9. Qxf8 Qxc2 10. Qxc8 Qc4 11. Qf5+ Kd4 12. Qxh7 Qd3 13. Qxg7+ Kxe4 14. Qg4+ Kd5 15. Qxg8+ Kd4 16. Qg4+ Ke5 17. Re1+ Kd5 18. Qg5+ Kc6 19. Rxe7 Qc4 20. Na3 Qd3 21. f4 Qd4+ 22. Kh1 Qa4 23. g4 Qb4 24. Kg2 Qd4 25. Kf3 Qa4 26. h4 Qb4 27. Rb1 Qd4 28. Nc2 Qd3+ 29. Kf2 Qxc2 30. Rxb7 Qxb1 31. Ke3 Kxb7 32. Qe7+ Kc6 33. Qe8+ Kb6 34. Qd8+ Kb5 35. Qe8+ Ka5 36. Qd8+ Ka4 37. Qe8+ Ka5 38. Qd8+ Ka4 39. Qe8+ Kb4 40. a3+ Kb3 41. Qe6+ Kc2 42. Qe4+ Kxc1 43. Qh1+ Kxb2 44. Qb7+ Ka2 45. Qd5+ Kxa3 46. Qxa8 Qe1+ 47. Kf3 Qd1+ 48. Ke3 Qe1+ 49. Kf3 Qd1+ 50. Ke3 Qg1+ 51. Ke2 Qxg4+ 52. Ke1 Qxh4+ 53. Kd1 Qg4+ 54. Kc1 Qxf4 55. Qxb8 Qa4 56. Qb2# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Ng4 4. Bf4 Nc6 5. Nf3 Bg7 6. Rc1 O-O 7. a4 a5 8. Nd5 Ra6 9. Nxc7 f5 10. Nxa6 bxa6 11. Qd3 Qb6 12. Rc3 Qxb2 13. g3 Qa1+ 14. Rc1 Qb2 15. Bg2 Qa2 16. O-O Qxa4 17. Rc3 Qa2 18. Rd1 Qa4 19. Rd2 Qa1+ 20. Ne1 Qxe1+ 21. Bf1 Qxf2+ 22. Kh1 Qxf1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 e6 2. d4 d5 3. Bb5+ Nd7 4. exd5 exd5 5. Qe2+ Ne7 6. Nc3 a5 7. Nxd5 f5 8. Nxe7 Ra7 9. Nc6+ Qe7 10. Nxe7 b6 11. Nxc8+ Kf7 12. Nxa7 Bd6 13. Bxd7 Rd8 14. Qc4+ Kf8 15. Bxf5 Ke7 16. Nc6+ Ke8 17. Nxd8 Kxd8 18. Bg5+ Ke8 19. Bxh7 Kd7 20. Bf5+ Ke8 21. Qe6+ Kf8 22. Qc8+ Kf7 23. Qe6+ Kf8 24. O-O-O b5 25. Qc8+ Kf7 26. Qe6+ Kf8 27. Ne2 c6 28. Qxd6+ Kg8 29. Qe7 a4 30. Qe8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Ng4 4. Nd5 Nc6 5. a4 Bc5 6. e4 Nxf2 7. Nxc7+ Qxc7 8. Nxe5 Qxe5 9. Be2 Qxe4 10. O-O Nxd1+ 11. Kh1 Qxe2 12. Rf4 Qe1+ 13. Rf1 Qxf1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 Nc6 4. Bc4 Nb4 5. Be3 Nf6 6. Nge2 Ng4 7. Rc1 O-O 8. a4 a5 9. b3 Bf6 10. Qd2 h5 11. Rd1 Ra7 12. Nf4 b6 13. Nxg6 Bb7 14. Rf1 Nxh2 15. g3 Nf3+ 16. Ke2 Bc6 17. Kxf3 Rb7 18. Ne2 d6 19. c3 Qd7 20. Nef4 Qg4+ 21. Kg2 Bxe4+ 22. f3 Bc6 23. Kf2 Qxf3+ 24. Ke1 Qxg3+ 25. Qf2 Nc2+ 26. Kd2 Qg4 27. Kxc2 Be4+ 28. Kb2 Qf5 29. Rd2 Qg4 30. Ka3 Qf5 31. Kb2 Qg4 32. Ka3 Qf5 33. Rfd1 Qg4 34. Ka2 Qf5 35. Ka3 Qg4 36. Ka2 Qf5 37. Kb2 Qg4 38. Ka3 Qf5 39. Kb2 Qg4 40. Ka3 Qf5 41. Re1 Qg4 42. Ka2 Qf5 43. Ka3 Qg4 44. Ka2 Qf5 45. Kb2 Qg4 46. Ka3 Qf5 47. Kb2 Qg4 48. Ka3 Qf5 49. Rde2 Qg4 50. Ka2 Qf5 51. Ka3 Qg4 52. Ka2 Qf5 53. Kb2 Qg4 54. Ka3 Qf5 55. Kb2 Qg4 56. Ka3 Qf5 57. Rd1 Qg4 58. Kb2 Qf5 59. Ka3 Qg4 60. Kb2 Qf5 61. Rdd2 Qg4 62. Ka2 Qf5 63. Ka3 Qg4 64. Ka2 Qf5 65. Ka3 Qg4 66. Kb2 Qf5 67. Qe1 Qg4 68. Ka3 Qf3 69. Ka2 Qg4 70. Ka3 Qf3 71. Ka2 Qg4 72. Kb2 Qf3 73. Ka3 Qg4 74. Ka2 Qf3 75. Ka3 Qg4 76. Ka2 Qf3 77. Ka1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. d4 e6 2. Nf3 c5 3. Nc3 Qa5 4. Bg5 Qb4 5. Ne5 Qxb2 6. a4 Qxc3+ 7. Qd2 Qxa1+ 8. Qd1 Qc3+ 9. Qd2 Qa1+ 10. Qd1 Qc3+ 11. Qd2 Qb2 12. g4 Qa1+ 13. Qd1 Qc3+ 14. Qd2 Qa1+ 15. Qd1 Qc3+ 16. Qd2 Qb2 17. Bg2 Qa1+ 18. Qd1 Qxa4 19. Qd3 Qa1+ 20. Qd1 Qc3+ 21. Qd2 Qa1+ 22. Qd1 Qc3+ 23. Qd2 Qb2 24. Be4 Qa1+ 25. Qd1 Qa4 26. Qd3 Qa1+ 27. Qd1 Qa4 28. Qd3 Qb4+ 29. c3 Qb2 30. c4 Qa1+ 31. Qb1 Qxd4 32. Qc2 Qa1+ 33. Qb1 Qxe5 34. Qd3 Qxg5 35. Rf1 Qc1+ 36. Qd1 Qc3+ 37. Qd2 Qh3 38. Qg5 Qxh2 39. Kd2 Qh3 40. Rd1 Qb3 41. Re1 Qb4+ 42. Ke3 Qxe1 43. f3 Qc1+ 44. Kf2 Qxg5 45. Bd3 Qd2 46. Kg2 Qd1 47. Be4 Qxe2+ 48. Kh3 Qxc4 49. Kg3 Nf6 50. f4 Qxe4 51. Kh3 Qxf4 52. Kh4 Qxg4# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe5+ 4. Ne4 Qxe4+ 5. Ne2 Qc4 6. Rb1 Qxa2 7. Nd4 Qxb1 8. Bc4 Qa1 9. b4 Qxd4 10. Qe2 Qf4 11. Bb2 Qd6 12. Bc3 Qf4 13. Rf1 Qxh2 14. Bd4 Qxg2 15. c3 Nc6 16. Qe3 Bf5 17. b5 O-O-O 18. Bxf7 Kd7 19. c4 Qg4 20. c5 Qg2 21. Kd1 Qxf1+ 22. Qe1 Qxb5 23. Qe3 Qf1+ 24. Qe1 Qd3 25. Kc1 Qb1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. Nf3 Nf6 2. c4 e6 3. Nc3 Ng4 4. a4 Qf6 5. Ra2 Qf4 6. b3 Qf6 7. Bb2 Qf4 8. Rg1 Qf6 9. g3 Qh6 10. Bg2 Qf6 11. Rf1 Qh6 12. Ne4 Nc6 13. Qc2 Nb4 14. Bc3 Be7 15. Ra3 Nxc2+ 16. Kd1 Nxa3 17. Bd4 O-O 18. a5 Bb4 19. Ke1 Nc2+ 20. Kd1 Bxa5 21. Kxc2 f5 22. Rd1 fxe4 23. Kb2 Rf5 24. Ka3 Kf7 25. Re1 a6 26. Rd1 Rb8 27. Re1 c6 28. Rd1 d6 29. Re1 Bd7 30. Rd1 Rd8 31. Re1 Ke7 32. Rd1 g6 33. Re1 Qh5 34. Rd1 Qh6 35. Re1 Bc7 36. Kb2 a5 37. Kc1 Qh5 38. Kd1 Qh6 39. Rf1 Qh5 40. Ke1 Qh6 41. Bc3 b6 42. Bd4 Qh5 43. Bc3 Qh6 44. Bd4 Re8 45. Bc3 c5 46. Bb2 Qh5 47. Bg7 Rf7 48. Kd1 Rxg7 49. Ke1 Qh6 50. Kd1 Rf7 51. Ke1 Rf5 52. Kd1 Qh5 53. Ke1 Qh6 54. Kd1 Bd8 55. Ke1 Qh5 56. Kd1 Qh6 57. Ke1 Bc6 58. Kd1 Qh5 59. Ke1 Qh6 60. Kd1 Bc7 61. Ke1 Qh5 62. Kd1 Qh6 63. Ke1 Kd7 64. Kd1 Re7 65. Ke1 Qh5 66. Kd1 Qh6 67. Ke1 Bd8 68. Kd1 Qh5 69. Ke1 Qh6 70. Kd1 Nf6 71. Ke1 Qh5 72. Rg1 Ng4 73. Kd1 Nxf2+ 74. Ke1 Qg4 75. Kxf2 Qg5 76. Rc1 Qxd2 77. Rf1 Qa2 78. Rd1 Qxb3 79. Rd2 Qxc4 80. h4 Qc3 81. Ke1 Qc1+ 82. Rd1 Qc3+ 83. Rd2 Qc1+ 84. Rd1 Qc2 85. Kf2 Qxd1 86. e3 Qd2+ 87. Kg1 Qxe3+ 88. Kh2 Qe2 89. Kh3 Qf2 90. Bh1 Qf1+ 91. Bg2 Qe2 92. g4 Rf4 93. Ng5 Qxg4+ 94. Kh2 Qxh4+ 95. Bh3 Qxg5 96. Bf5 exf5 97. Kh1 Rh4# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 Nc6 4. Bc4 Nb4 5. Be3 Bd7 6. Nge2 Ng4 7. O-O a5 8. Rb1 Rc8 9. a3 h5 10. Rc1 b6 11. b3 c6 12. a4 Rc7 13. Qd2 f6 14. Rcd1 g6 15. Nf4 Bg7 16. Nxg6 Rh7 17. Rfe1 Rb7 18. Re2 Rc7 19. f3 Rb7 20. f4 Rc7 21. Kf1 Nxh2+ 22. Ke1 Ng4 23. Kf1 Rh6 24. Rde1 Rxg6 25. Qd1 Bf8 26. Qd2 Bh6 27. Qd1 h4 28. Bd2 Bf8 29. Bc1 Bg7 30. Ba3 Bf8 31. Bb2 Bg7 32. Ba3 Bh6 33. Bb2 Bxf4 34. Ba1 Rg5 35. Bb2 Rb7 36. Ba1 Qc7 37. Bb2 Kd8 38. Bf7 Ra7 39. Ba1 Ra6 40. Bb2 Qb7 41. Ba1 Qc8 42. Bb2 Qc7 43. Ba1 Ra7 44. Bb2 Rb7 45. Ba1 Rb8 46. Bb2 Rc8 47. Ba1 Qb7 48. Bb2 Rc7 49. Ba1 Qa6 50. Bb2 Ne3+ 51. Kf2 Rxg2+ 52. Kf3 Rg4 53. Qd2 Qb7 54. Ba3 Qa6 55. Bb2 Qc8 56. Ba3 Qb7 57. Bb2 Qa6 58. Ba3 Qc8 59. Bb2 Rg5 60. Kxf4 Qa6 61. Qxe3 Qb7 62. Ba3 Qa6 63. Rd2 Qb7 64. Bb2 Qa6 65. Ba3 Qc8 66. Bb2 Qb7 67. Ba3 Qa6 68. Bb2 Qc8 69. Ba3 Bg4 70. Bb2 Qd7 71. Ba3 Rb7 72. Bb2 Kc7 73. Ba3 Ra7 74. Rf2 Ra6 75. Rd2 Kd8 76. Bb2 Kc7 77. Ba3 Kb7 78. Bc4 Kc7 79. Rf2 Kd8 80. Bb2 Kc7 81. Ba3 Ra7 82. Rc1 Rb7 83. Re1 Kd8 84. Bb2 Rc7 85. Ba3 Ke8 86. Bb2 Rb7 87. Ba3 Ra7 88. Bb2 Rc7 89. Ba3 Kd8 90. Bb2 Rb7 91. Ba3 Kc7 92. Rc1 Kd8 93. Bb2 Rc7 94. Ba3 Ke8 95. Bb2 Rb7 96. Ba3 Ra7 97. Bb2 Rc7 98. Ba3 Kd8 99. Bb2 Rb7 100. Ba3 Ke8 101. Bb2 Ra7 102. Ba3 Kd8 103. Bb2 Kc7 104. Ba3 Ra8 105. Re1 Rd8 106. Rc1 Re8 107. Re1 Kd8 108. Bb2 Kc7 109. Ba3 Kb7 110. Bb2 Kc8 111. Ba3 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Ng4 4. Bg5 Nc6 5. Bg2 Nb4 6. Nf3 a5 7. Rc1 Ra6 8. a4 Rd6 9. O-O h5 10. b3 b6 11. Qd2 Ba6 12. Qf4 c6 13. Qxf5 Rg8 14. Qf4 e6 15. Rcd1 Nxc2 16. Qe4 Nb4 17. Qg6# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. Nf3 Ng4 5. O-O Nb4 6. Rb1 Bc5 7. a3 O-O 8. a4 a5 9. b3 h5 10. Ba3 Ra7 11. Rb2 b6 12. Qe2 Bb7 13. Rd1 Bc6 14. Re1 Rb7 15. Rd1 d6 16. Re1 Qd7 17. g3 Rd8 18. Kg2 g6 19. Ng5 Qf5 20. Rd1 Qxg5 21. f3 Bd4 22. Re1 Rd7 23. Rd1 Kf8 24. Re1 Ke7 25. Rd1 f6 26. Re1 Ra7 27. Rd1 Ra8 28. Re1 Rad8 29. Rd1 Re8 30. Re1 Bc5 31. Rd1 Red8 32. Re1 Rc8 33. Rd1 Bd4 34. Re1 Re8 35. Rd1 Red8 36. Re1 Bc5 37. Rd1 Re8 38. Re1 Rdd8 39. Rd1 Bd4 40. Re1 Bd7 41. Rd1 Bc6 42. Re1 Kd7 43. Rd1 Re7 44. Re1 Rde8 45. Rd1 Bc5 46. Re1 Rd8 47. Rd1 Ke8 48. Re1 Bd4 49. Rd1 Rdd7 50. Re1 Kd8 51. Rd1 Bc5 52. Re1 Ke8 53. Rd1 Kf8 54. Re1 Bd4 55. Rd1 Kg7 56. Re1 Kh6 57. Rd1 Bc5 58. Re1 Kg7 59. Rd1 Rd8 60. Re1 Bd4 61. Rd1 Bd7 62. Re1 Bc6 63. Rd1 Rde8 64. Re1 Bd7 65. Rd1 Bc6 66. Re1 Rd7 67. Rd1 Red8 68. Be6 Re7 69. Qc4 Nf2 70. Re1 Qxd2 71. Rf1 Nxe4+ 72. Kh1 Ng5 73. Rbb1 Qxc2 74. Rbe1 Qd2 75. Ra1 Nc2 76. Qxc6 Nxe6 77. Qd5 Ne3 78. Qe4 Qg2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4.1-flash-1214"]
+[Black "baseline:reference"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. c4 c5 2. Nf3 Nc6 3. Nc3 Qa5 4. Nd5 Qa6 5. Nc7+ Kd8 6. Nxa8 Qxc4 7. Rb1 Qxa2 8. g4 Qxb1 9. Bg2 Qe4 10. b3 Qb1 11. O-O Qe4 12. Bb2 Qxg4 13. d3 Qe6 14. Bc3 Qd6 15. h4 Qe6 16. Bd2 Qf5 17. Be3 Qd5 18. Qc2 Nb4 19. Qc3 Qf5 20. Qc4 Qh5 21. Qe4 Nf6 22. Qf4 Nbd5 23. Bxc5 Nxf4 24. Bxa7 Nxe2+ 25. Kh1 Qb5 26. Be3 Qxb3 27. Ne5 Qb5 28. Nxf7+ Ke8 29. Nxh8 Qxd3 30. Nc7+ Kd8 31. Nf7+ Kxc7 32. Re1 Qb3 33. Rxe2 Qd1+ 34. Kh2 Qxe2 35. Bd4 Ng4+ 36. Kg1 Qd1+ 37. Bf1 Qxd4 38. Bg2 Qxf2+ 39. Kh1 Qxf7 40. Kg1 Qf2+ 41. Kh1 Qe1+ 42. Bf1 Qxf1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 c5 2. Nf3 d6 3. Ng5 Nf6 4. Nc3 Nc6 5. Nb5 Bd7 6. Bc4 Nxe4 7. Bxf7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. d4 Nf6 2. c4 g6 3. Qa4 Ne4 4. Qa3 Nc6 5. Qf3 Nxd4 6. Qxe4 Nxe2 7. Bxe2 Bg7 8. Qd5 Bf6 9. Qb5 O-O 10. Qa4 c5 11. Qa3 Bd4 12. Qd3 Qa5+ 13. Kf1 Bxf2 14. Kxf2 Qb4 15. Qd5 a5 16. Qe5 Ra6 17. Qxe7 Rc6 18. Qe4 Rf6+ 19. Ke3 b6 20. Qe7 Ba6 21. Qxf6 Bxc4 22. Qf4 Bxe2 23. Qc7 Re8+ 24. Kf2 Qh4+ 25. g3 Qd4+ 26. Kg2 Qd5+ 27. Kh3 Qxh1 28. Qxd7 Bf1+ 29. Kg4 Qe4+ 30. Bf4 h5+ 31. Kg5 Bc4 32. Nd2 Qxf4+ 33. Kxf4 Bxa2 34. Qxe8+ Kh7 35. Rxa2 f6 36. Qe7+ Kh6 37. Qxf6 a4 38. Qh8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 e6 2. d4 d5 3. Qg4 Bb4+ 4. Nc3 Bxc3+ 5. bxc3 dxe4 6. Qxg7 Nc6 7. Qxh8 Nxd4 8. Qxg8+ Kd7 9. Qxf7+ Kc6 10. Qxh7 Nxc2+ 11. Ke2 Qd3# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. c4 e5 2. Nc3 Nf6 3. Qa4 Bc5 4. Qb5 Bxf2+ 5. Kxf2 Ng4+ 6. Kf3 Nxh2+ 7. Rxh2 Qf6+ 8. Ke4 Qf4+ 9. Kd3 Qg3+ 10. Ke4 Qf4+ 11. Kd3 Qg3+ 12. Ke4 Qf4+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 c6 2. d4 d5 3. Qh5 dxe4 4. Qc5 Nf6 5. Qe5 Bg4 6. Qg5 Qxd4 7. Qf4 Qd1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. d4 d5 2. Nf3 Nf6 3. Ng5 Nc6 4. Nc3 Bg4 5. Nb5 a5 6. Be3 Ra6 7. Rc1 Rb6 8. a4 Qd7 9. Qd3 h5 10. Qc3 Qf5 11. Nxc7+ Kd8 12. Nxf7+ Kxc7 13. Nxh8 Ne4 14. h4 Kd8 15. Rd1 Kc7 16. Rd3 Kd8 17. Rg1 Kc7 18. Kd1 Kd8 19. Qe1 Rxb2 20. Kc1 Rb6 21. Kd1 Rb1+ 22. Bc1 b6 23. Re3 Nxd4 24. Rd3 Kd7 25. Rxd4 Kd6 26. c4 Rb3 27. Kc2 Nxf2+ 28. Kxb3 Qb1+ 29. Kc3 Qb4+ 30. Kc2 Qxe1 31. cxd5 Bd7 32. Ng6 Kc7 33. Nxf8 Kb7 34. Nxd7 Ka6 35. Be3 Qa1 36. Bxf2 Qxa4+ 37. Rxa4 e6 38. dxe6 g5 39. hxg5 Kb5 40. Nxb6 h4 41. Rxh4 Ka6 42. Rh7 Kb5 43. Kb3 Ka6 44. e4# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Bc5 4. Nb5 Nxe4 5. Qf3 Nc6 6. Qxf7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. Nf3 d5 2. g3 Nf6 3. Ng5 Nc6 4. Nc3 Bg4 5. Nb5 a5 6. Bg2 Ra6 7. O-O Rb6 8. a4 Qd7 9. Ra3 Qf5 10. Nxc7+ Kd8 11. Nxf7+ Kxc7 12. Nxh8 Kd6 13. Re3 Rb4 14. Nf7+ Kc7 15. h4 Rxa4 16. b3 Rd4 17. Ba3 b6 18. c3 g6 19. Re1 Bg7 20. Kf1 Nd7 21. Bb2 Qxf7 22. Ba3 Qf5 23. Bb2 Bf6 24. Ba3 Kd8 25. Bb2 b5 26. Ba3 Ke8 27. Bd6 Kf7 28. Qc1 exd6 29. Qa3 Rxd2 30. Qxd6 Nd8 31. Qa6 Rc2 32. Qxa5 Rd2 33. Qxb5 Rc2 34. Qa4 Rd2 35. Qa5 Rc2 36. Qa4 Rd2 37. Qa5 Rc2 38. Qa8 Rd2 39. Qa4 Rc2 40. Qa5 Rd2 41. Qa4 Rc2 42. Qa5 Rd2 43. Qa8 Rc2 44. Qc8 Rb2 45. Qa8 Rxb3 46. Qa4 Rb6 47. Qa5 Rc6 48. Qa4 Rc5 49. Qa7 Rc4 50. Qa6 Rc5 51. Qd6 Rc4 52. Qa6 Rc5 53. Qd6 Rb5 54. Qa6 Nc5 55. Qxb5 Kg7 56. Qxc5 Nf7 57. Qc6 Nd8 58. Qc7+ Kh6 59. Qa5 Kg7 60. Qc7+ Kh6 61. Qa5 Kg7 62. Qb6 Nf7 63. Qb7 Kh6 64. Qxf7 Bh5 65. Qf8+ Bg7 66. Qg8 Bg4 67. Qd8 Qf7 68. Qg5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 Nc6 4. Nb5 Nxe4 5. Qf3 Be6 6. Qxe4 a5 7. Qf4 Ra6 8. Qe4 Rb6 9. Qf4 d5 10. Qf3 Qd7 11. Qc3 g6 12. Qc5 Bg7 13. Qc3 O-O 14. Qc5 Bf6 15. Qc3 Rd8 16. Qc5 a4 17. Nc3 Re8 18. Nxa4 Bf5 19. Be3 Qe6 20. O-O-O Qe4 21. Nc3 Qxc2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Nc6 4. Nb5 Ne4 5. Be3 a5 6. Nf3 Ra6 7. Bg2 Rb6 8. O-O Rxb5 9. Qd3 Rxb2 10. Qa3 Rxc2 11. Qd3 b6 12. Qxc2 Ba6 13. Qa4 Bxe2 14. Qc2 b5 15. Qxe2 h5 16. Qxb5 g6 17. Qa4 Bg7 18. Qb5 Bf6 19. Qa4 Rf8 20. Qb5 Rf7 21. Qc4 Qc8 22. Qd5 Qa6 23. Rad1 Qe2 24. a4 Nc3 25. Qb3 Kd8 26. Qxf7 Nxa4 27. Qf8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Nc3 Nf6 3. Nb5 Nxe4 4. Qf3 Bb4 5. Qxe4 c5 6. Qxe5+ Kf8 7. Qd6+ Ke8 8. Qe5+ Kf8 9. Qd6+ Kg8 10. Qd3 Nc6 11. Qe4 a5 12. Nd6 Ra7 13. Qc4 Qe7+ 14. Kd1 Qxd6 15. Qe4 b6 16. Qe8+ Qf8 17. Qe4 Qd6 18. Qe8+ Qf8 19. Qe4 Qd6 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:reference"]
+[Black "deepseek/deepseek-v4.1-flash-1214"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. c4 c5 2. Nf3 Nc6 3. Qa4 Nf6 4. Qb5 Ne4 5. Qa4 Rb8 6. Qb5 h5 7. Qa4 b6 8. Qa3 Bb7 9. Qd3 a5 10. Qxe4 Rc8 11. Qd5 Rc7 12. Qe4 Rg8 13. Qf4 a4 14. Qe4 Ba6 15. Qf4 Bb7 16. Qe4 Ba6 17. Qf4 Bb7 1/2-1/2

@@ -1,14 +1,16 @@
-# chessbench
+# Cheat Sheet
 
 How much chess can a model put into a written procedure?
+
+Using notes at the board is against the rules of chess. This benchmark asks a model to write the notes: a one-page cheat sheet that a fixed, limited player follows move by move. Results, every sheet and every tournament game are on the [results site](https://0xdiid.github.io/cheatsheet-chess/).
 
 **V1.6 turns a model ID into a score out of 100.** The model does not play chess and does not write code. It writes a constitution: ordered rules over a shared vocabulary of chess concepts, with bounded calculation. A fixed, deterministic interpreter then plays that procedure, exactly as written, against a ladder of opponents. The limits (a playing card of at most 1,200 words, calculation up to seven plies) are modelled on what a casual player could follow, but the score is about playing strength under those limits, not about people.
 
 ```sh
 uv sync
 # Set OPENROUTER_API_KEY in your environment for model authoring.
-uv run chessbench evaluate openai/gpt-6-astra
-uv run chessbench compare openai/gpt-6-astra anthropic/claude-opus-5 x-ai/grok-4.6
+uv run cheatsheet evaluate openai/gpt-6-astra
+uv run cheatsheet compare openai/gpt-6-astra anthropic/claude-opus-5 x-ai/grok-4.6
 ```
 
 No configuration file, engine installation, dataset preparation, or opponent selection is required. Unique short IDs also work, for example `evaluate gpt-6-astra`. Output is pretty by default; add `--json` for scripts. Results and illustrated guides are saved under `runs/v1_6/`. Run the same command to resume; add `--fresh` to author again.
@@ -16,8 +18,8 @@ No configuration file, engine installation, dataset preparation, or opponent sel
 Try the entire evaluation locally, without an API key:
 
 ```sh
-uv run chessbench evaluate baseline:reference
-uv run chessbench compare baseline:first-legal baseline:principles baseline:reference
+uv run cheatsheet evaluate baseline:reference
+uv run cheatsheet compare baseline:first-legal baseline:principles baseline:reference
 ```
 
 The defaults are deliberately fixed:
@@ -37,15 +39,24 @@ The score combines **70% arena performance, 20% endgame conversion, and 10% tact
 
 V1.6 keeps the v1.3 rule format and changes the measurement: the authoring prompt no longer contains a playable example, the saturated random opponent is replaced by the shared-principles procedure, there are four times as many arena games and three times as many conversions, authoring has eight rounds instead of three, and every model is asked for plain JSON instead of provider-specific strict schemas. V1.3 scores are not comparable; that protocol is the `v1.3` git tag and its runs stay under `runs/v1_3/`.
 
-Under v1.5, with three trials each, claude-opus-5.5 averaged 69.4, deepseek-v4.1-flash 60.3, kimi-k3.1-pro 49.3 and gpt-6-luna 42.9. V1.6 scores are not comparable with those.
+The v1.6 run of 16 models (three trials each, December 2026) ranged from 25.5 to 76.8. The top four, gemini-4-neon 76.8, gpt-6.3-astra 75.7, claude-fable-5.2 74.0 and qwen4-max 72.4, are within the spread between their own trials, so the benchmark places them in one tier. Scores from earlier protocol versions are not comparable.
 
-The score says nothing about whether a person could execute a constitution. Tools for that separate question remain (`chessbench build`, `trace`, `vocabulary`, `study prepare`, `study analyse`), but no human observations have been collected and none feed the score.
+## The Cheat Sheet Open
 
-Read [the v1.3 protocol and commands](docs/v1_3.md) (the rule format is unchanged), [v1.3 release validation](docs/v1_3-validation.md), and [the reference playing card](examples/v1_3/reference/guide.md).
+A separate round-robin plays the models' sheets against each other. Every sheet meets every other model's sheets over four openings with both colours. A win is 3 points and a draw is 1; a level match goes to the side with more wins, then to the side with more material left in its drawn games. The tournament depends on who entered, so it is a showcase and does not feed the benchmark score.
 
-For provider diagnostics, `uv run chessbench doctor MODEL…` checks current public capabilities without a paid request. Authoring pins a compatible endpoint, omits unsupported optional controls, preserves raw error bodies, and never automatically repeats a request with uncertain delivery or billing.
+```sh
+uv run python scripts/tournament.py runs/v1_6 OUT_DIR
+uv run python scripts/build_site.py runs/v1_6/comparisons/ID/comparison.json OUT_DIR docs
+```
 
-Earlier work remains available through `chessbench --v1.2 …`; its configuration, results, and [documentation](docs/v1/usage.md) belong to that older protocol. The v1.1 and v1.2 runs are preserved. Pre-redesign inspection commands use `--legacy`.
+The code calls a cheat sheet a constitution; they are the same thing.
+
+The score says nothing about whether a person could execute a constitution. Tools for that separate question remain (`cheatsheet build`, `trace`, `vocabulary`, `study prepare`, `study analyse`), but no human observations have been collected and none feed the score.
+
+Read [the v1.3 protocol and commands](docs/v1_3.md) (the rule format is unchanged) and [the reference playing card](examples/v1_3/reference/guide.md).
+
+For provider diagnostics, `uv run cheatsheet doctor MODEL…` checks current public capabilities without a paid request. Authoring pins a compatible endpoint, omits unsupported optional controls, preserves raw error bodies, and never automatically repeats a request with uncertain delivery or billing.
 
 For development:
 
@@ -55,4 +66,4 @@ uv run pytest -q
 uv run python scripts/check_protocol.py
 ```
 
-The simulated provider validates the workflow, not model quality. The primary implementation is in `src/chessbench/v13/`; earlier interpreters remain for compatibility and regression coverage.
+The simulated provider validates the workflow, not model quality. The implementation is in `src/chessbench/v13/`. Earlier protocols and their experiments are in the git history under the tags `v1.3` to `v1.6`.

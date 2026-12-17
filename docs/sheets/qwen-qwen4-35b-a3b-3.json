@@ -1,0 +1,429 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        },
+        {
+          "concept": "development_balance",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [],
+      "id": "probe",
+      "max_depth": 3,
+      "name": "Short probe",
+      "positions": 40,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 2,
+      "width": 2
+    }
+  ],
+  "definitions": [
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "ahead",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "repeats",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "pressing",
+      "name": "Ahead and not repeating"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "endgame",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "gives_stalemate",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "clean_end",
+      "name": "Sparse ending, no stalemate"
+    }
+  ],
+  "format_version": "1.3",
+  "name": "Classical Probe Constitution",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate",
+      "name": "Take mate at once",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "promotion",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "promote",
+      "name": "Promote to the best piece",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "captures",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "capture",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "grab",
+      "name": "Take with immediate safety",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "fork",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "fork",
+      "name": "Safe fork on the bigger target",
+      "when": null
+    },
+    {
+      "calculation": "probe",
+      "candidates": {
+        "order": [
+          {
+            "concept": "repeats",
+            "direction": "lower"
+          },
+          {
+            "concept": "gives_stalemate",
+            "direction": "lower"
+          },
+          {
+            "concept": "material",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_confinement",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "convert",
+      "name": "Ahead: press, never repeat",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "ahead",
+        "value": null
+      }
+    },
+    {
+      "calculation": "probe",
+      "candidates": {
+        "order": [
+          {
+            "concept": "repeats",
+            "direction": "lower"
+          },
+          {
+            "concept": "gives_stalemate",
+            "direction": "lower"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "material",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_confinement",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "spare",
+      "name": "Spare ending: activate the king",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "endgame",
+        "value": null
+      }
+    },
+    {
+      "calculation": "probe",
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "repeats",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "probe",
+      "name": "Probe the position",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "material",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          },
+          {
+            "concept": "repeats",
+            "direction": "lower"
+          }
+        ],
+        "source": "quiet",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "fallback",
+      "name": "Affordable quiet move",
+      "when": null
+    }
+  ]
+}

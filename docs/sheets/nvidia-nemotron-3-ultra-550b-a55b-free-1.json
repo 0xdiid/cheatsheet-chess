@@ -1,0 +1,461 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_mate",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "forcing",
+        "where": null
+      },
+      "depth": 2,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture"
+      ],
+      "id": "tactical",
+      "max_depth": 4,
+      "name": "Tactical evaluation",
+      "positions": 64,
+      "replies": {
+        "order": [],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 2,
+      "width": 2
+    },
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_mate",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_confinement",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_proximity",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "promotion"
+      ],
+      "id": "endgame",
+      "max_depth": 5,
+      "name": "Endgame technique",
+      "positions": 80,
+      "replies": {
+        "order": [],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 2,
+      "width": 3
+    }
+  ],
+  "definitions": [
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "capture",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_least",
+            "concept": "capture_value",
+            "value": 1
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "winning_capture",
+      "name": "Winning capture"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "development",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "safe_develop",
+      "name": "Safe development"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "ahead",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "endgame",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "ahead_not_endgame",
+      "name": "Ahead in non-endgame"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "gives_check",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "can_force_mate",
+      "name": "Forcing mate candidate"
+    }
+  ],
+  "format_version": "1.3",
+  "name": "Classical Constitution v2",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate_one",
+      "name": "Immediate checkmate",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "captures",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "winning_capture",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "winning_captures",
+      "name": "Winning captures",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "false",
+          "concept": "gives_stalemate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "avoid_stalemate",
+      "name": "Avoid stalemate when ahead",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "ahead",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "false",
+          "concept": "repeats",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "avoid_repetition",
+      "name": "Avoid repetition when ahead",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "ahead",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "development",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe_develop",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "safe_development",
+      "name": "Safe development",
+      "when": null
+    },
+    {
+      "calculation": "tactical",
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "can_force_mate",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "forcing_mate",
+      "name": "Forcing mate search",
+      "when": null
+    },
+    {
+      "calculation": "tactical",
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "forcing",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "tactical_calculation",
+      "name": "Tactical calculation",
+      "when": null
+    },
+    {
+      "calculation": "endgame",
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_mate",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "endgame_play",
+      "name": "Endgame technique",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "endgame",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "rank",
+      "id": "fallback",
+      "name": "Fallback move",
+      "when": null
+    }
+  ]
+}

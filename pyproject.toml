@@ -1,7 +1,7 @@
 [project]
-name = "chessbench"
+name = "cheatsheet-chess"
 version = "1.6.0"
-description = "Benchmark executable chess constitutions with deterministic human guides, bounded procedures, and separate strength and usability measurements."
+description = "Cheat Sheet: how much chess can a model put into a written procedure? A fixed, limited executor plays the notes each model writes."
 requires-python = ">=3.11"
 dependencies = [
     "chess>=1.10",
@@ -10,7 +10,7 @@ dependencies = [
 ]
 
 [project.scripts]
-chessbench = "chessbench.cli:main"
+cheatsheet = "chessbench.cli:main"
 
 [build-system]
 requires = ["hatchling"]

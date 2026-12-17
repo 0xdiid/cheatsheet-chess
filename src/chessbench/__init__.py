@@ -1,8 +1,3 @@
-"""Benchmark LLM-authored, executable chess constitutions.
-
-The v1.3 interpreter and human guide share one typed policy. Reports separate
-playing strength, provisional operation costs, and observed human usability.
-Historical compiler-based experiments are retained as the legacy track.
-"""
+"""Cheat Sheet: a model writes a chess procedure; a fixed, limited interpreter plays it."""
 
 __version__ = "1.6.0"

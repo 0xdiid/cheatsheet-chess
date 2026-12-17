@@ -1,0 +1,935 @@
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 c5 2. Nf3 d6 3. Bb5+ Nc6 4. Nc3 Nf6 5. a4 Bd7 6. Ra3 a5 7. Rf1 Ra7 8. h4 b6 9. b4 axb4 10. Bxc6 bxa3 11. Bxd7+ Rxd7 12. Bxa3 g6 13. Bxc5 dxc5 14. Ne5 Nxe4 15. Nxe4 Rd4 16. Nxc5 bxc5 17. Nxf7 Kxf7 18. Qf3+ Kg7 19. Qxf8+ Qxf8 20. c4 Rxc4 21. d4 Rxa4 22. dxc5 Rxh4 23. f4 h5 24. Rf3 e6 25. Kd2 Qxc5 26. Kd3 Rd8+ 27. Ke2 Rh1 28. g3 Kf6 29. Re3 Qc2+ 30. Kf3 Rf1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Nc6 4. Be3 Bg7 5. Nf3 a5 6. Rc1 Ra6 7. a4 Rb6 8. Qd3 Rxb2 9. h4 h5 10. Rh3 Rf8 11. Nd5 Nxd5 12. cxd5 Nxd4 13. Nxd4 Bxd4 14. Qxd4 Rb3 15. Rc4 Ra3 16. f4 Rb3 17. Rf3 Ra3 18. g4 Rb3 19. gxh5 d6 20. hxg6 fxg6 21. Bg2 Bd7 22. Kd2 Rf5 23. Qh8+ Rf8 24. Qxf8+ Kxf8 25. Rd4 Bxa4 26. Rxa4 Rb5 27. Rd4 b6 28. Kd3 Qd7 29. Kc4 Qg4 30. Kxb5 Qxg2 31. Kc4 Qxe2+ 32. Kb3 Qxf3 33. Kc3 Qxe3+ 34. Kb2 Qxd4+ 35. Ka2 Qxd5+ 36. Ka1 c5 37. Kb1 c4 38. Kb2 b5 39. Kc3 a4 40. Kb4 e6 41. Kc3 a3 42. Kb4 a2 43. f5 a1=Q 44. fxg6 Qc5# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 e6 2. d4 d5 3. Bb5+ Bd7 4. Bxd7+ Nxd7 5. exd5 exd5 6. Qe2+ Qe7 7. Nc3 Qxe2+ 8. Kxe2 Ne7 9. Be3 a5 10. Nf3 Ra6 11. Rad1 Rc6 12. Rhe1 b6 13. a4 Rc4 14. Rd3 f5 15. h4 h5 16. b4 axb4 17. Nxd5 Nxd5 18. Ne5 Nxe5 19. dxe5 Rxc2+ 20. Kd1 Nxe3+ 21. fxe3 Rxg2 22. Rd4 c5 23. Rxb4 cxb4 24. e4 g6 25. Re3 f4 26. Rd3 Ke7 27. Rd4 b3 28. Ke1 b2 29. Rd7+ Kxd7 30. e6+ Kxe6 31. a5 b1=Q# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. a4 Bc5 5. h4 a5 6. Rh3 Ra6 7. Ra3 Bxa3 8. bxa3 Rb6 9. Nxe5 Nxe5 10. Re3 Re6 11. Bb2 Nxc4 12. Rxe6+ dxe6 13. Nd5 Nxb2 14. Nxf6+ Qxf6 15. e4 Qxh4 16. Bb5+ Ke7 17. g4 g5 18. Qe2 c5 19. d4 cxd4 20. Qxb2 Qxg4 21. Qxd4 h5 22. Qxh8 Qxe4+ 23. Kd1 f5 24. Qxc8 b6 25. Qxe6+ Kxe6 26. Bd7+ Kxd7 27. Kd2 Qxa4 28. Kd3 Qxa3+ 29. Kc2 a4 30. Kd2 f4 31. Ke2 f3+ 32. Kd1 g4 33. Kd2 b5 34. Kc2 b4 35. Kd2 b3 36. Ke3 b2+ 37. Kd2 b1=R 38. Kc2 h4 39. Kxb1 h3 40. Kc2 h2 41. Kd2 h1=Q 42. Kc2 Qhc1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 c6 2. d4 d5 3. exd5 Qxd5 4. Nc3 Nd7 5. Be3 Ngf6 6. Nxd5 cxd5 7. Bd3 a5 8. Ne2 h5 9. Rc1 Ra7 10. a4 Nb6 11. Bb5+ Kd8 12. Qd3 Bg4 13. Rf1 Rg8 14. h4 Ra8 15. b4 axb4 16. c4 bxc3 17. Nxc3 Ra5 18. f4 Kc7 19. Nxd5+ Kb8 20. Nxb6 Ka7 21. Rc4 Kxb6 22. d5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. d4 d5 2. Nf3 Nf6 3. Nc3 Nc6 4. Be3 Bd7 5. Rc1 a5 6. a4 Ra6 7. Qd3 Rb6 8. Nxd5 Nxd5 9. c4 Rxb2 10. cxd5 Nb4 11. Rxc7 Qxc7 12. h4 Nxd3+ 13. exd3 Bxa4 14. g4 Qd6 15. Be2 Qxd5 16. Rf1 Qe6 17. Ne5 Rb1+ 18. Kd2 Rxf1 19. Bxf1 Qa2+ 20. Kc1 Qc2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Bc5 4. Nge2 Nc6 5. a4 O-O 6. Rf1 a5 7. h4 Ra7 8. Ra3 Bxa3 9. bxa3 b6 10. Bb2 Bb7 11. Nd5 Nxe4 12. Nxb6 cxb6 13. Bxe5 Nxe5 14. Bxf7+ Nxf7 15. c4 Qxh4 16. d4 Qg4 17. Qd3 Qxg2 18. f4 Bc6 19. Rf3 Qh1+ 20. Ng1 Qxg1+ 21. Ke2 Qg2+ 22. Kd1 Qh1+ 23. Kc2 Qg2+ 24. Kb1 Qh1+ 25. Ka2 Qg2+ 26. Ka1 Qh1+ 27. Kb2 Qg2+ 28. Kb3 Nfd6 29. Re3 Rxf4 30. Rxe4 Nxe4 31. Qe3 g5 32. Qxf4 gxf4 33. c5 Bd5# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. Nf3 d5 2. g3 Nf6 3. Nc3 Nc6 4. Bg2 Bd7 5. a4 a5 6. Ra3 Ra6 7. Rf1 Rb6 8. h4 Rb4 9. Nxd5 Nxd5 10. Rd3 Rxa4 11. Rxd5 Re4 12. Rxd7 Qxd7 13. c4 Rxc4 14. b4 axb4 15. Bb2 b5 16. Bd4 h5 17. e4 Qd6 18. Ne5 Rxd4 19. Nxc6 Qxc6 20. f4 Qc4 21. Rf3 Rxe4+ 22. Kf2 c5 23. d4 Qa2+ 24. Kf1 cxd4 25. Qd3 Qa1+ 26. Kf2 Qe1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 d6 2. d4 Nf6 3. Bb5+ Nc6 4. Nc3 Bd7 5. Be3 a5 6. Nge2 Ra7 7. Rc1 b6 8. a4 Rb7 9. Qd3 g6 10. f4 Bg7 11. Rf1 O-O 12. Rf3 e6 13. h4 Qe7 14. b4 Nxb4 15. Bxd7 Qxd7 16. Nd5 exd5 17. exd5 Qxa4 18. Qxg6 fxg6 19. g4 Nbxd5 20. c4 Nxg4 21. cxd5 Qb5 22. Rxc7 Rxc7 23. Kd1 Qxd5 24. Kd2 Qxf3 25. d5 Qxe3+ 26. Kd1 a4 27. Ke1 Rc1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Nc6 4. Be3 a5 5. Nf3 Ra6 6. Bg2 Rb6 7. Rc1 Rxb2 8. a4 Rb4 9. Qd3 b6 10. Qxf5 Ba6 11. Qxf6 exf6 12. Nd5 Rxa4 13. Nxf6+ Qxf6 14. c4 Bb4+ 15. Kd1 O-O 16. Rf1 d6 17. Ne5 dxe5 18. dxe5 Qxe5 19. Bxc6 Rd8+ 20. Bd5+ Rxd5+ 21. cxd5 Qxd5+ 22. Kc2 Bxe2 23. Bxb6 Qa2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bd3 Bc5 4. Nf3 Nc6 5. a4 O-O 6. Rf1 a5 7. h4 Ra7 8. Ra3 b6 9. b4 axb4 10. Nxe5 Nxe5 11. f4 bxc3 12. fxe5 cxd2+ 13. Kxd2 Qe7 14. exf6 gxf6 15. Qg4+ Kh8 16. Rxf6 Qxf6 17. Qxd7 Bxd7 18. Bb2 Qxb2 19. Rc3 Rxa4 20. g4 Bxg4 21. Rc4 Bf2 22. Rxa4 Bxh4 23. Rc4 b5 24. Rxc7 f6 25. Bxb5 Qxb5 26. c4 Qb3 27. Rc5 h6 28. Rd5 Qxc4 29. Ke3 Bg3 30. Rd4 Qe2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. c4 c5 2. Nf3 Nc6 3. Nc3 Nf6 4. a4 a5 5. Ra3 Ra6 6. h4 Rb6 7. Rh3 Rb4 8. Nd5 Rxc4 9. Nxf6+ exf6 10. Re3+ Be7 11. b4 Nxb4 12. Ba3 O-O 13. Bxb4 Rxb4 14. d4 cxd4 15. Rxe7 Qxe7 16. Nxd4 Qe4 17. Rd3 Qxh4 18. g4 Qxg4 19. Bh3 Qg1+ 20. Kd2 Qxf2 21. Be6 dxe6 22. Qc2 Bd7 23. Qc5 Bxa4 24. Qxb4 axb4 25. Re3 b6 26. Nxe6 b5 27. Nxf8 Kxf8 28. Kd3 f5 29. Kd4 f6 30. Kc5 Qxe3+ 31. Kxb4 f4 32. Ka5 f5 33. Kb4 g5 34. Ka5 g4 35. Kb4 g3 36. Ka5 g2 37. Kb4 g1=Q 38. Ka5 h5 39. Kb4 Qe1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 g6 2. d4 Bg7 3. Qg4 Bxd4 4. Qxd7+ Nxd7 5. Nf3 Ngf6 6. Nxd4 Nxe4 7. Nb5 Ne5 8. Nxc7+ Qxc7 9. Nc3 Nxc3 10. Bc4 Qxc4 11. Be3 Qe2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. d4 e6 2. Nf3 c5 3. Ne5 cxd4 4. Qxd4 Nf6 5. Qxd7+ Nbxd7 6. Nxf7 Kxf7 7. Nc3 Bc5 8. Ne4 Nxe4 9. Bf4 Nxf2 10. Be3 Nxh1 11. Bd4 Bxd4 12. Rd1 Bxb2 13. Rxd7+ Qxd7 14. c4 Bc3# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 d5 2. exd5 Qxd5 3. Qf3 Qxf3 4. Nxf3 Nc6 5. Ng5 Bg4 6. Ne6 fxe6 7. Nc3 Rd8 8. Nb5 Nf6 9. Nxc7+ Kf7 10. Nxe6 Bxe6 11. Bd3 Rd4 12. Be4 Rxe4+ 13. Kd1 Nd4 14. Re1 Rxe1+ 15. Kxe1 Nxc2+ 16. Kd1 Nxa1 17. Ke2 Bxa2 18. Kd3 h5 19. Kd4 a5 20. Ke5 b5 21. Kd4 g5 22. Ke5 a4 23. Kf5 e6+ 24. Kxg5 b4 25. Kf4 b3 26. Ke5 h4 27. Kd4 Nc2+ 28. Kc3 e5 29. Kc4 e4 30. Kc3 Ke6 31. Kc4 Rh5 32. Kc3 Rc5# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. Nf3 Nf6 2. c4 e6 3. Qa4 Bc5 4. Qxd7+ Qxd7 5. Ne5 Bxf2+ 6. Kxf2 Qd4+ 7. Ke1 Qxe5 8. Nc3 Nc6 9. Nb5 Qf5 10. Nxc7+ Ke7 11. Nxa8 Rd8 12. Nc7 Qf4 13. Nd5+ Nxd5 14. cxd5 Rxd5 15. d4 Qxd4 16. Be3 Qxe3 17. Rd1 Rxd1+ 18. Kxd1 a5 19. Kc2 f5 20. Kd1 g5 21. Kc2 b5 22. Kd1 h5 23. g4 fxg4 24. Kc2 a4 25. Kd1 b4 26. Kc2 e5 27. Kd1 e4 28. Kc2 h4 29. Kd1 Nd4 30. Ke1 Kd6 31. Kd1 Kc5 32. Ke1 Kc4 33. b3+ Kb5 34. Kd1 a3 35. Ke1 Ka5 36. Kd1 Qc3 37. Bg2 e3 38. Bd5 Qa1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. e4 c5 2. Nf3 d6 3. Ng5 Nc6 4. Nxf7 Kxf7 5. Qh5+ Kf6 6. Qd5 Bg4 7. Qxd6+ Qxd6 8. e5+ Nxe5 9. d4 Qxd4 10. Nc3 a5 11. b4 Qxc3+ 12. Bd2 Qxa1+ 13. Bc1 Qxc1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. d4 Nf6 2. c4 g6 3. Qa4 Bg7 4. Qxd7+ Nbxd7 5. Nc3 a5 6. Nd5 Ne4 7. Nxc7+ Qxc7 8. Be3 Qxc4 9. Nf3 Qc2 10. Ne5 Qxb2 11. Nc4 Qxa1+ 12. Bc1 Qxc1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. e4 e6 2. d4 d5 3. Qg4 dxe4 4. Qxe4 Nf6 5. Qxb7 Bxb7 6. Nc3 Qxd4 7. Nb5 Qb4+ 8. Kd1 Bc5 9. Nxc7+ Ke7 10. Nd5+ Bxd5 11. Nf3 Bxf2 12. Ng5 Qe1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nb5 Bb4 4. Nxc7+ Qxc7 5. Qa4 Qxc4 6. Qa6 bxa6 7. Nf3 Nc6 8. Nxe5 Nxe5 9. f4 Qxf4 10. e4 Qxe4+ 11. Kd1 Qg4+ 12. Kc2 Qf5+ 13. Kb3 Bb7 14. Kxb4 Qf4+ 15. Ka3 Bd5 16. Bxa6 Bxg2 17. Bb7 Bxb7 18. Re1 Qxh2 19. Re2 Qxe2 20. d4 Qd3+ 21. Ka4 Qc2+ 22. Ka3 Qc4 23. dxe5 Qc5+ 24. Ka4 Qc2+ 25. Ka3 Qc5+ 26. Ka4 Qc2+ 27. Ka3 Qc5+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. e4 c6 2. d4 d5 3. Qh5 Nf6 4. Qe5 dxe4 5. Qxe7+ Qxe7 6. Nc3 Qd6 7. Nxe4 Nxe4 8. Bc4 Qxd4 9. Bd5 cxd5 10. Nf3 Qxf2+ 11. Kd1 Qxg2 12. Ng5 Qxh1+ 13. Ke2 Qxh2+ 14. Kd1 Bg4+ 15. Ke1 Qe2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. d4 d5 2. Nf3 Nf6 3. Ng5 Bf5 4. Nxf7 Kxf7 5. e4 Bxe4 6. Qf3 Bxc2 7. Qxd5+ Qxd5 8. Bd3 Bxd3 9. Nc3 Qxd4 10. Nb5 Bxb5 11. Be3 Qxb2 12. Bd4 Qe2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Bc4 Nf6 3. Bd5 Bc5 4. Bxb7 Bxb7 5. Qg4 Nxg4 6. d4 Bxd4 7. Nf3 Nxf2 8. Be3 Nxh1 9. Bxd4 exd4 10. Nxd4 Bxe4 11. Nc6 Nxc6 12. Nc3 Bxc2 13. Nb5 Bd3 14. Nxc7+ Qxc7 15. Rd1 Qe5+ 16. Kd2 Qxb2+ 17. Kxd3 Qxg2 18. Rc1 Qxh2 19. Re1+ Kf8 20. Re8+ Rxe8 21. Kc4 Qxa2+ 22. Kb5 Re5# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. Nf3 d5 2. g3 Nf6 3. Ng5 Nc6 4. Nxf7 Kxf7 5. Nc3 Bg4 6. Nb5 Rc8 7. Nd6+ cxd6 8. Bg2 a5 9. Bxd5+ Nxd5 10. d4 b5 11. Qd3 Rc7 12. Qxb5 Ke6 13. Qb8 Nxb8 14. Be3 Rxc2 15. Rd1 Bxe2 16. Rd2 Rc1+ 17. Kxe2 Rxh1 18. a4 Rxh2 19. b4 axb4 20. Kd3 Nc3 21. Kc4 Nxa4 22. Kxb4 Nc6+ 23. Kxa4 Qa5+ 24. Kb3 Qb4+ 25. Ka2 Qa4+ 26. Kb1 Qb3+ 27. Ka1 Rh1+ 28. Rd1 Qxd1+ 29. Ka2 d5 30. Ka3 Qc2 31. f4 Ra1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 d6 2. d4 Nf6 3. Qg4 Bxg4 4. e5 dxe5 5. dxe5 Qd1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Nc6 4. Nb5 Nd5 5. Nxc7+ Nxc7 6. Bf4 a5 7. Bxc7 Qxc7 8. Rc1 Ra6 9. Qd3 Nxd4 10. Qxd4 Re6 11. Qxd7+ Qxd7 12. c4 Qd4 13. Nf3 Qxb2 14. Ng5 Qxc1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 e5 2. Nc3 Nf6 3. Nb5 Nxe4 4. Nxc7+ Qxc7 5. Qf3 Qxc2 6. Bd3 Qxd3 7. Qxd3 Bc5 8. Qxe4 Na6 9. Qxe5+ Kf8 10. Qxg7+ Kxg7 11. Nf3 Re8+ 12. Ne5 Rxe5+ 13. Kd1 Bxf2 14. a4 Nb4 15. Ra3 a5 16. Rf3 Bd4 17. Rf4 Nd3 18. Rxd4 Nf2+ 19. Kc2 Nxh1 20. Rd5 Rxd5 21. Kc3 f5 22. b3 h5 23. g4 fxg4 24. b4 d6 25. bxa5 Raxa5 26. Ba3 Rxa4 27. Bxd6 Rxd6 28. d3 b5 29. d4 Raxd4 30. h3 gxh3 31. Kb2 b4 32. Kb3 h4 33. Kb2 h2 34. Kb3 h3 35. Kb2 Be6 36. Kc2 b3+ 37. Kb1 Rd1+ 38. Kb2 Rc6 39. Ka3 Ra6+ 40. Kb4 b2 41. Kc3 b1=R 42. Kc2 Rc6# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. c4 c5 2. Nf3 Nc6 3. Qa4 Nf6 4. Qxc6 bxc6 5. Ne5 Ne4 6. Nxf7 Kxf7 7. a4 Ba6 8. Ra3 Bxc4 9. d3 Bxd3 10. exd3 d5 11. Nc3 Nxc3 12. bxc3 Qd6 13. Be3 a5 14. Bd4 cxd4 15. cxd4 Qxa3 16. Kd2 Qxa4 17. Kc3 h5 18. Be2 g5 19. Bf3 e6 20. Bd1 h4 21. Bxa4 g4 22. Bxc6 Bb4+ 23. Kc2 Ra6 24. Bb7 a4 25. Bxa6 Rh5 26. Bb5 Rf5 27. Bxa4 Rxf2+ 28. Kb1 Rxg2 29. Bb3 Bd6 30. Bxd5 exd5 31. Ka1 h3 32. Kb1 Ba3 33. Ka1 Ke6 34. Kb1 Bb2 35. Ka2 Bxd4+ 36. Ka3 Bc3 37. Kb3 d4 38. Kc4 Rb2 39. Kc5 Rb7 40. Kc4 Kd6 41. Ra1 Rb4# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. e4 g6 2. d4 Bg7 3. Qg4 Bxd4 4. Qxd7+ Nxd7 5. Bb5 Nf6 6. Bxd7+ Bxd7 7. Bf4 Nxe4 8. Be5 Bxe5 9. Nf3 Bxb2 10. Ne5 Bxa1 11. Nxf7 Kxf7 12. O-O Be5 13. c4 Be6 14. a4 Bxc4 15. Nd2 Qxd2 16. g4 Bxf1 17. Kxf1 Qxf2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. d4 e6 2. Nf3 c5 3. Ne5 cxd4 4. Qxd4 Qa5+ 5. Qb4 Qxb4+ 6. Nc3 Bd6 7. Nc6 bxc6 8. Be3 Qxb2 9. Bd4 Qxa1+ 10. Nb1 Qxb1+ 11. Kd2 Qb4+ 12. c3 Qc4 13. Bxg7 Qxa2+ 14. Ke1 Qb1+ 15. Kd2 Bc5 16. Bxh8 Bxf2 17. Bd4 Qe1+ 18. Kd3 Qb1+ 19. Kd2 Qe1+ 20. Kd3 Qb1+ 21. Kd2 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. e4 d5 2. exd5 Qxd5 3. Qf3 Qxf3 4. gxf3 Nc6 5. Bb5 Nf6 6. Bxc6+ bxc6 7. Nc3 Ba6 8. Nb5 Bxb5 9. b4 Rd8 10. Rb1 Rd5 11. c4 Bxc4 12. a4 Bd3 13. Rb3 Bc4 14. Re3 Kd7 15. Re4 Nxe4 16. fxe4 Rd4 17. Nf3 Rxe4+ 18. Kd1 Bb3# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. Nf3 Nf6 2. c4 e6 3. Qa4 Bc5 4. Qxd7+ Nbxd7 5. Ng5 O-O 6. Nxe6 fxe6 7. a4 Nb6 8. Nc3 Nxc4 9. Ne4 Nxe4 10. d3 Bxf2+ 11. Kd1 Qd4 12. Be3 Nxe3+ 13. Kc1 Qc5+ 14. Kb1 Nd2+ 15. Ka2 Bd7 16. Rd1 Nxd1 17. g4 Qd5+ 18. Ka1 Qxh1 19. Bg2 Qxg2 20. Ka2 Qxh2 21. Ka3 Qf4 22. Ka2 Qxa4# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 c5 2. Nf3 d6 3. Ng5 Nc6 4. Nxf7 Kxf7 5. Qh5+ g6 6. Qxh7+ Rxh7 7. Bc4+ Be6 8. Bd5 Nf6 9. e5 Bxd5 10. O-O Nxe5 11. d4 cxd4 12. Bf4 Qb6 13. Bxe5 dxe5 14. Nd2 Qxb2 15. Nc4 Bxc4 16. Rae1 Qxa2 17. Rxe5 Qxc2 18. Re2 Qxe2 19. f4 Qxf1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. d4 Nf6 2. c4 g6 3. Qa4 Bg7 4. Qxd7+ Nbxd7 5. Nc3 a5 6. Nd5 Ne4 7. Nxc7+ Qxc7 8. Be3 Qxc4 9. Rd1 Qxa2 10. Nf3 Qxb2 11. Ne5 Qb3 12. Nc6 bxc6 13. g4 Ndf6 14. h4 Bxg4 15. f3 Qxe3 16. fxe4 Qxe4 17. Rd2 Qxh1 18. Rd3 Qxh4+ 19. Rg3 Qxg3+ 20. Kd1 Qe3 21. Ke1 Qxd4 22. e4 Nxe4 23. Bb5 Qa1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 e6 2. d4 d5 3. Qg4 Nf6 4. Qxe6+ Bxe6 5. exd5 Qxd5 6. Nc3 Qxd4 7. Nb5 Bb4+ 8. Bd2 Qxd2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "deepseek/deepseek-v4-pro-0813"]
+[Black "openai/gpt-6.3-astra"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nb5 Bb4 4. Nxc7+ Qxc7 5. Qa4 Qxc4 6. Qa6 Qxa6 7. Nf3 Nc6 8. Ng5 Qc4 9. Nxf7 Qxf7 10. a4 O-O 11. Rb1 Qb3 12. Rg1 Qxa4 13. e3 Qc2 14. Bd3 Qxd3 15. h4 Qxb1 16. f3 Qxc1+ 17. Kf2 Qxd2+ 18. Kg3 Qxb2 19. Rd1 Qc2 20. Rd6 Bxd6 21. Kh2 Nd5 22. Kh3 Nxe3 23. Kg3 Qxg2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1/2-1/2"]
+[Termination "move_limit"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 c5 2. Nf3 d6 3. Bc4 Nc6 4. Nc3 Nf6 5. a4 Be6 6. Bxe6 fxe6 7. Ra2 a5 8. Ra3 Ra6 9. Rb3 h5 10. Rxb7 Rh6 11. Rf1 Nd4 12. Nxd4 cxd4 13. f4 dxc3 14. bxc3 Nxe4 15. Ba3 Nxc3 16. dxc3 Rc6 17. Bxd6 Rxd6 18. Rxe7+ Kxe7 19. Qxd6+ Kxd6 20. Kd2 Kd5 21. Rd1 Kc4+ 22. Kc1 Qxd1+ 23. Kxd1 Kxc3 24. g3 Ba3 25. h3 Bb2 26. g4 hxg4 27. hxg4 Ba3 28. g5 Bb2 29. gxh6 gxh6 30. f5 exf5 31. Ke1 Kxc2 32. Ke2 Ba1 33. Ke1 Bb2 34. Kf1 Kd2 35. Kf2 Ba1 36. Kf1 Bb2 37. Kg2 Ke2 38. Kg1 Ba1 39. Kg2 Bc3 40. Kg1 Ba1 41. Kh1 Kf2 42. Kh2 Bb2 43. Kh1 Ba1 44. Kh2 Bc3 45. Kh1 Bb2 46. Kh2 Ba1 47. Kh1 Bb2 48. Kh2 Ba3 49. Kh1 Bb4 50. Kh2 Ba3 51. Kh3 Bb2 52. Kh4 Ba1 53. Kh3 Bc3 54. Kh2 Ba1 55. Kh1 Bc3 56. Kh2 Bb2 57. Kh3 Ba1 58. Kh4 Bb2 59. Kh5 Kf3 60. Kxh6 Kg4 61. Kg6 Ba1 62. Kh6 Bb2 63. Kh7 Kg5 64. Kg8 Kf6 65. Kf8 Ba3+ 66. Kg8 Bb2 67. Kh8 Ba1 68. Kg8 Bc3 69. Kf8 Bb2 70. Ke8 Ba3 71. Kd7 Bb4 72. Kc7 Ke6 73. Kb7 Kd6 74. Kc8 Ba3 75. Kb8 Bb2 76. Ka8 Kc7 77. Ka7 Ba1 78. Ka8 Bb2 79. Ka7 Ba1 80. Ka6 Bc3 81. Ka7 Bb2 82. Ka8 Ba1 83. Ka7 Bb2 84. Ka6 Ba1 85. Kxa5 Bb2 86. Kb4 Kb6 87. a5+ Ka6 88. Ka4 Ba1 89. Kb4 Bd4 90. Ka4 Ba1 91. Ka3 Kxa5 92. Ka2 Ka4 93. Kxa1 Kb4 94. Ka2 Kc4 95. Ka1 Kd4 96. Ka2 Kd5 97. Ka3 Kd4 98. Ka4 Kd5 99. Ka5 Kd4 100. Kb5 Kd5 101. Ka4 Kd4 102. Ka3 Kd5 103. Ka2 Kd4 104. Ka1 Kd5 105. Kb1 Kd4 106. Kb2 Kd5 107. Kc3 Ke4 108. Kb3 Kd4 109. Kb4 Kd5 110. Kb3 Kd4 111. Kc2 Kd5 112. Kb2 Kd4 113. Kb1 Kd5 114. Ka1 Kd4 115. Ka2 Kd5 116. Ka1 Ke4 117. Ka2 Kd4 118. Kb3 Kd5 119. Kb4 Kd4 120. Ka5 Kd5 121. Ka6 Kd4 122. Ka7 Kd5 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Nc6 4. Be3 Bg7 5. Nf3 a5 6. Rc1 Ra6 7. a3 h5 8. a4 Rf8 9. b3 b5 10. cxb5 Nxd4 11. bxa6 Nxf3+ 12. gxf3 Bxa6 13. Bg2 Bxe2 14. Kxe2 c5 15. Bxc5 d5 16. Nxd5 Nxd5 17. Rc4 Nc3+ 18. Rxc3 Qxd1+ 19. Rxd1 Bxc3 20. h4 Be5 21. Ke3 Bd4+ 22. Bxd4 f5 23. f4 e5 24. Bxe5 Ke7 25. f3 Ke6 26. Rd2 Re8 27. Rd1 g5 28. fxg5 Kxe5 29. f4+ Ke6 30. g6 Kf6+ 31. Kf3 Kxg6 32. Rd7 Re4 33. Ra7 Rxa4 34. bxa4 Kf6 35. Rxa5 Ke6 36. Re5+ Kd6 37. Rxf5 Kc6 38. Rxh5 Kd6 39. a5 Ke6 40. f5+ Kd5 41. a6 Ke5 42. a7 Kd5 43. a8=Q+ Kc4 44. f6 Kd3 45. f7 Kc4 46. f8=Q Kd3 47. Qc5 Kd2 48. Qa1 Kd3 49. Qac3# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 e6 2. d4 d5 3. exd5 Qxd5 4. Nd2 Qxd4 5. Ngf3 Qxd2+ 6. Qxd2 Nc6 7. Bb5 Ne7 8. Bxc6+ bxc6 9. Qd4 Ba6 10. Be3 Bc4 11. Qxc4 Rd8 12. Bxa7 Rd4 13. Qxd4 f5 14. Bc5 Nd5 15. Bxf8 Kxf8 16. a4 Ke7 17. Qxg7+ Kd6 18. Qxh8 h5 19. Qxh5 c5 20. h4 c6 21. c4 f4 22. a5 Kd7 23. a6 Kd6 24. a7 Kd7 25. a8=Q Kd6 26. Qd8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. Rb1 Bd6 5. a4 a5 6. b3 Ra6 7. Bb2 h5 8. Rc1 Rf8 9. Rc2 Nd4 10. Nxd4 exd4 11. Rg1 Bxh2 12. Ba3 dxc3 13. Bxf8 Kxf8 14. dxc3 Bxg1 15. Qd4 Re6 16. Rd2 Bxf2+ 17. Qxf2 Ne4 18. Qd4 Nxd2 19. Kxd2 Ke7 20. Qxg7 Kd6 21. Qxf7 Kc5 22. Qxh5+ Qg5+ 23. Qxg5+ Kb6 24. g4 Rd6+ 25. Ke3 Re6+ 26. Kf2 Rxe2+ 27. Bxe2 c5 28. Qf6+ Ka7 29. g5 b5 30. axb5 Bb7 31. b6+ Ka6 32. g6 Be4 33. g7 d5 34. g8=Q Kb7 35. Ke3 dxc4 36. Kxe4 cxb3 37. Qxb3 Kc8 38. b7+ Kb8 39. c4 Ka7 40. b8=Q# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 c6 2. d4 d5 3. exd5 Qxd5 4. Nd2 Qxd4 5. Ngf3 Qxd2+ 6. Qxd2 Nd7 7. Bc4 Ne5 8. Nxe5 Bf5 9. Bxf7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. d4 d5 2. Nf3 Nf6 3. Nc3 Ng4 4. Bg5 Nxf2 5. Kxf2 Nc6 6. Rc1 Nb4 7. a4 Nd3+ 8. cxd3 Be6 9. b4 Qd6 10. h4 Qxb4 11. Bxe7 Kxe7 12. Rc2 Qb1 13. Nxb1 Rd8 14. Rxc7+ Kd6 15. Rxb7 Be7 16. Rxa7 Bf6 17. Nc3 Bxd4+ 18. Nxd4 Rhe8 19. Nxe6 Kxe6 20. Rc7 Rd6 21. Rc5 f5 22. Nxd5 Rxd5 23. a5 Rxc5 24. d4 Rxa5 25. e3 Kd5 26. g3 Ke4 27. Qf3# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 d5 4. exd5 Qxd5 5. Bxd5 Ne4 6. Bxe4 Nd7 7. Nf3 Bc5 8. a4 Bd4 9. Nxd4 exd4 10. Ra3 Nc5 11. Bxb7 Nxb7 12. Nd5 Be6 13. Nxc7+ Kd7 14. Nxa8 Rxa8 15. Rd3 Nc5 16. Rxd4+ Kc6 17. Rf1 Nb3 18. cxb3 Bxb3 19. Qxb3 Kc5 20. Qxf7 Kxd4 21. Qxg7+ Kc4 22. Qxh7 Kb3 23. f4 Kxa4 24. h4 Kb4 25. d4 Kc4 26. g4 Kxd4 27. b4 Kd5 28. f5 Kd4 29. f6 Kd5 30. f7 Kd4 31. g5 Kd5 32. g6 Kd4 33. g7 Kd5 34. h5 Kd4 35. h6 Kd5 36. b5 Kd4 37. Qf5 Kc4 38. h7 Kd4 39. Bd2 Kc4 40. Rf4+ Kb3 41. Qb1+ Ka3 42. Bc1# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. Nf3 d5 2. g3 Nf6 3. Nc3 Ng4 4. Bh3 Nxf2 5. Kxf2 Bxh3 6. a4 Bg2 7. Kxg2 Nc6 8. Ra3 Qd6 9. Nxd5 Qxd5 10. Re3 Qxd2 11. Qxd2 Nd4 12. Qxd4 Rd8 13. Rxe7+ Kxe7 14. Qxa7 Rd1 15. Rxd1 Ke6 16. Qxb7 Kf5 17. Qxc7 Kg4 18. Qxf7 Bc5 19. Ne5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 d6 2. d4 Nf6 3. Bf4 Nxe4 4. Bc4 Nxf2 5. Kxf2 e5 6. dxe5 Qh4+ 7. Kf1 Qxf4+ 8. Ke1 Qxc4 9. exd6 Qe2+ 10. Nxe2 Bxd6 11. Nbc3 Be5 12. Qd5 Bxc3+ 13. Nxc3 O-O 14. Rc1 a6 15. a4 Ra7 16. b4 b6 17. Ne4 Re8 18. c4 Re5 19. Qxe5 Nc6 20. Qe8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Ng4 4. Bg5 Nxf2 5. Kxf2 Nc6 6. Bg2 Nb4 7. Nf3 Nxc2 8. Qxc2 a5 9. Qxf5 Ra6 10. Bxe7 Kxe7 11. Qxf8+ Qxf8 12. Rad1 Qxf3+ 13. exf3 Rf6 14. a4 Rxf3+ 15. Kxf3 Kd6 16. h4 b5 17. axb5 a4 18. Nxa4 Kd5 19. b4 Kc4 20. d5 Kxb4 21. g4 Kxa4 22. g5 Kxb5 23. h5 Bb7 24. Rd4 Kc5 25. Ke3 Bxd5 26. Rxd5+ Kb6 27. Rxd7 Kc5 28. Rxc7+ Kb4 29. Rxg7 Kc3 30. h6 Kc2 31. Rb7 Kc3 32. Rc1# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 d5 4. exd5 Qxd5 5. Bxd5 Ne4 6. Bxe4 Be6 7. Bxb7 Bb3 8. Bxa8 Bd5 9. Nxd5 Bb4 10. Nxb4 O-O 11. Bd5 a5 12. Nf3 axb4 13. Nxe5 b3 14. Bxf7+ Rxf7 15. a4 Rf4 16. cxb3 Re4+ 17. Kf1 Rxe5 18. d4 Re1+ 19. Qxe1 Kf7 20. f4 Kf6 21. h4 g5 22. fxg5+ Kg7 23. g4 Kg6 24. a5 Nc6 25. a6 Nxd4 26. a7 Nxb3 27. a8=Q Nxa1 28. Qg8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. c4 c5 2. Nf3 Nc6 3. Nc3 Qa5 4. Nd5 Qxd2+ 5. Bxd2 Nb4 6. Bxb4 cxb4 7. Nxb4 a5 8. Rc1 axb4 9. Qd3 Rxa2 10. e4 Rxb2 11. Ne5 Rc2 12. Rxc2 d5 13. Qxd5 Nf6 14. Qxf7+ Kd8 15. Qxf6 exf6 16. Nf7+ Kc7 17. Nxh8 Kb6 18. h4 Ka5 19. f4 g5 20. h5 gxf4 21. Kd2 Ka4 22. Rb2 Ka3 23. Kc1 b3 24. Rd2 b2+ 25. Rxb2 b5 26. Rxb5 Ka2 27. Rb2+ Ka1 28. Rc2 Ba6 29. Rb2 Ba3 30. h6 Bxb2+ 31. Kc2 Bxc4 32. Bxc4+ Bc1 33. Rxc1# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 g6 2. d4 Bg7 3. Be3 Nc6 4. Bc4 Nxd4 5. Bxd4 Nf6 6. Nc3 Nxe4 7. Nxe4 Bxd4 8. Qxd4 a5 9. Qxh8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. d4 e6 2. Nf3 c5 3. dxc5 Bxc5 4. Nc3 Nc6 5. Bf4 Nge7 6. Rc1 a5 7. a4 Ra6 8. Qd3 h5 9. Ne4 Bb4+ 10. Kd1 f5 11. c4 fxe4 12. Qxe4 b5 13. axb5 Rf8 14. bxa6 Bxa6 15. Qh7 Rxf4 16. Qxh5+ Kf8 17. Qh8+ Kf7 18. Qh5+ Kf6 19. Qg5+ Kf7 20. Qxf4+ Ke8 21. e4 Bxc4 22. Rxc4 Nd4 23. Rxd4 Nd5 24. exd5 g5 25. dxe6 gxf4 26. Rxf4 d5 27. g4 Qd6 28. h4 Qxf4 29. Bb5+ Kd8 30. Bc6 Qxf3+ 31. Kc1 Qxh1+ 32. Kc2 Kc7 33. Kb3 Kxc6 34. Kc2 Qxh4 35. f3 Kb5 36. b3 Ba3 37. Kd2 Kb4 38. Ke2 Kxb3 39. f4 Qxg4+ 40. Ke1 Qxe6+ 41. Kd1 Bb4 42. Kc1 Qe1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 d5 2. exd5 Qxd5 3. Ne2 Qxd2+ 4. Nxd2 Nc6 5. Ne4 Be6 6. Bf4 Nf6 7. Nc5 Rd8 8. Qxd8+ Kxd8 9. Nxb7+ Kc8 10. Nc5 a5 11. a4 Nd5 12. O-O-O f5 13. Nxe6 Kd7 14. Rxd5+ Kxe6 15. Rc5 h5 16. Rxc6+ Kd5 17. Rxc7 e5 18. Bd2 Bc5 19. Rd7+ Kc4 20. b3# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. Nf3 Nf6 2. c4 e6 3. Nc3 Bc5 4. Ne5 Nc6 5. Nd3 Bxf2+ 6. Nxf2 Nd4 7. e3 Nc2+ 8. Qxc2 c5 9. Bd3 a5 10. O-O Ra6 11. Rb1 Rc6 12. a3 g5 13. Nh3 h5 14. Nxg5 Rf8 15. Rf3 d5 16. cxd5 Nxd5 17. Nxd5 Qxd5 18. Rh3 Qxg5 19. Qc3 Qxg2+ 20. Kxg2 Rg8+ 21. Kh1 Bd7 22. Rxh5 Rg4 23. Qxa5 b5 24. Qa8+ Ke7 25. Bxb5 Re4 26. Bxc6 Bxc6 27. Qxc6 f5 28. Qxc5+ Kd7 29. b3 e5 30. Rxf5 Ke6 31. Qc6+ Kxf5 32. d3 Rd4 33. h3 Rxd3 34. e4# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. e4 c5 2. Nf3 d6 3. Bc4 Qa5 4. O-O Qxa2 5. Rxa2 d5 6. Bxd5 Nf6 7. Nc3 Ng4 8. Ra4 Ne3 9. dxe3 Be6 10. Bxb7 Bb3 11. Bxa8 Bxc2 12. Qxc2 Nd7 13. Rxa7 f5 14. exf5 h5 15. Bd2 Rh6 16. Bd5 e6 17. Ra8+ Ke7 18. fxe6 Nb6 19. Rb8 Kd6 20. Rxb6+ Kc7 21. Rb7+ Kc8 22. Qe4 Rf6 23. Qh4 Rf5 24. Be4 Rf4 25. exf4 g5 26. Qxg5 Bd6 27. Qxh5 Be5 28. Qe8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Ng4 4. Bf4 Nxf2 5. Kxf2 e5 6. Bxe5 Qf6+ 7. Bxf6 Nc6 8. Bxh8 Bg7 9. Bxg7 f5 10. Nf3 Nxd4 11. Qxd4 c5 12. Qxc5 h5 13. Qf8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. e4 e6 2. d4 d5 3. exd5 Qxd5 4. Nd2 Qxd4 5. Ne2 Qxd2+ 6. Bxd2 Nc6 7. c4 Nf6 8. Rc1 Ne4 9. Bf4 Nxf2 10. Kxf2 Bd6 11. Qd3 Nb4 12. Qd4 Nxa2 13. Ra1 Be5 14. Rxa2 Bxd4+ 15. Nxd4 e5 16. Bxe5 Be6 17. Bxg7 Bxc4 18. Bxh8 Bxa2 19. h4 Kd7 20. b4 Rxh8 21. Bb5+ Kc8 22. Re1 c5 23. bxc5 Kc7 24. Re7+ Kb8 25. Ke3 Kc8 26. g4 Kd8 27. Rxb7 Kc8 28. Rxa7 Kd8 29. Rxa2 Ke7 30. c6 Kd6 31. g5 Kc5 32. c7 Kb6 33. c8=Q Rxc8 34. h5 Kc5 35. h6 Kd5 36. Ra6 Kc5 37. Ke4 Rc6 38. Rxc6+ Kb4 39. Rc4+ Ka3 40. Kd3 Kb2 41. Rc2+ Ka1 42. Nb3+ Kb1 43. Ba4 f5 44. Bb5 f4 45. Ba4 f3 46. Bb5 f2 47. Ba4 f1=Q+ 48. Kc3 Qd3+ 49. Kb4 Kxc2 50. Nc5+ Kb1 51. Nxd3 Ka2 52. Bc2 Ka1 53. Ka4 Ka2 54. Bb3+ Ka1 55. Ka3 Kb1 56. Ba4 Ka1 57. Kb3 Kb1 58. Bb5 Ka1 59. Ba6 Kb1 60. Bb7 Ka1 61. Ba8 Kb1 62. Bc6 Ka1 63. Bb5 Kb1 64. Ba4 Ka1 65. Bc6 Kb1 66. Ba8 Ka1 67. Bb7 Kb1 68. Ba6 Ka1 69. Bc4 Kb1 70. Kc3 Ka1 71. Bb3 Kb1 72. Bd5 Ka1 73. Kb3 Kb1 74. Bc4 Ka1 75. Be6 Kb1 76. Kc3 Ka1 77. Nb4 Kb1 78. Na2 Ka1 79. Kb3 Kb1 80. Bf5+ Ka1 81. Bc8 Kb1 82. Ba6 Ka1 83. Bb5 Kb1 84. Bd3+ Ka1 85. Ba6 Kb1 86. Bb5 Ka1 87. Ka3 Kb1 88. Bd3+ Ka1 89. Ba6 Kb1 90. Nb4 Kc1 91. Ka2 Kd2 92. Kb1 Ke3 93. Kc2 Kd4 94. Bd3 Ke5 95. Bxh7 Kd4 96. g6 Ke4 97. g7+ Kd4 98. g8=Q Ke5 99. Qd5+ Kf4 100. Kd3 Kg4 101. Ke3 Kg3 102. Qf3+ Kh2 103. Na2 Kg1 104. Qf2+ Kh1 105. Be4# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Ng4 4. Nd5 Nxf2 5. Kxf2 Qg5 6. Nxg5 Nc6 7. Nxc7+ Kd8 8. Nxa8 Bc5+ 9. Ke1 Be3 10. dxe3 Re8 11. Nxf7+ Ke7 12. Qd6+ Kxf7 13. Qd5+ Ke7 14. Qc5+ Kd8 15. Bd2 d5 16. Qxd5+ Ke7 17. Qc5+ Kd7 18. Qd5+ Ke7 19. Qc5+ Kd7 20. Qd5+ Ke7 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nc3 Qa5 5. Be3 Qxc3+ 6. bxc3 Nc6 7. Bd3 Nb4 8. cxb4 Be6 9. Ne2 O-O-O 10. O-O Kd7 11. Bb5+ Kc8 12. Qd3 Rd6 13. Qa3 Nf6 14. Qxa7 Ng4 15. Qc5+ Rc6 16. Bxc6 Nxe3 17. fxe3 bxc6 18. Qxc6+ Kd8 19. Qb6+ Ke8 20. Qc6+ Bd7 21. Qxd5 g6 22. Qxf7+ Kd8 23. Qd5 h6 24. Nf4 e5 25. Ne6+ Kc8 26. Qa8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. d4 d5 2. Nf3 Nf6 3. Nc3 Ng4 4. Bg5 Nxf2 5. Kxf2 Nc6 6. Rc1 Nb4 7. Ne5 Nd3+ 8. cxd3 f6 9. Qa4+ Bd7 10. Qb4 fxg5 11. Nxd5 c5 12. Qxc5 Qc7 13. Nxc7+ Kd8 14. Nxa8 a6 15. Nf7+ Ke8 16. Nxh8 Be6 17. Nc7+ Kd8 18. Nxe6+ Ke8 19. Qc8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nf3 Nxe4 4. Nxe5 Nxf2 5. Kxf2 Qf6+ 6. Kg3 Qxe5+ 7. Kf3 Qe2+ 8. Qxe2+ Be7 9. Na3 O-O 10. Qxe7 Nc6 11. Qc5 Ne5+ 12. Qxe5 Rb8 13. Qxc7 g5 14. Qxb8 a5 15. Qe5 b6 16. Qxg5+ Kh8 17. Qh6 f5 18. Qxf8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. Nf3 d5 2. g3 Nf6 3. Nc3 Ng4 4. Bh3 Nxf2 5. Kxf2 Bxh3 6. Ng5 Nc6 7. Nxh3 Nb4 8. a3 Na2 9. Rxa2 Qd6 10. Ke3 d4+ 11. Kd3 Qd5 12. Nxd5 O-O-O 13. Kxd4 Rd6 14. Qf1 Rd7 15. Qf5 e6 16. c4 exf5 17. Rd1 Bd6 18. a4 b5 19. axb5 c6 20. bxc6 Be5+ 21. Kxe5 Rxd5+ 22. cxd5 Kc7 23. Rxa7+ Kb8 24. Rxf7 Kc8 25. Kxf5 Rf8 26. Rxf8+ Kc7 27. d4 Kd6 28. e4 Ke7 29. b4 Kxf8 30. e5 Ke7 31. d6+ Kf8 32. c7 Kf7 33. c8=Q g5 34. Nxg5+ Kg7 35. h4 Kh6 36. d5 Kh5 37. d7 Kh6 38. d8=Q Kh5 39. d6 Kh6 40. d7 Kh5 41. e6 Kh6 42. e7 Kh5 43. e8=Q+ Kh6 44. Qf6# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1/2-1/2"]
+[Termination "insufficient_material"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 Nc6 4. Bf4 Nxe4 5. Nxe4 Be6 6. Bb5 Bxa2 7. Rxa2 f5 8. Ne2 fxe4 9. O-O Rc8 10. Rxa7 e5 11. dxe5 dxe5 12. Rxb7 exf4 13. Bxc6+ Ke7 14. Bxe4 Qxd1 15. Rxd1 g5 16. Rb5 Bh6 17. Rd4 Rhd8 18. Bxh7 Rxd4 19. Nxd4 c5 20. b3 cxd4 21. f3 Rxc2 22. Bxc2 Kd6 23. b4 Ke6 24. Rf5 Kd6 25. Ba4 Ke6 26. Kf2 Kxf5 27. Bd7+ Ke5 28. Ke2 Kd5 29. h3 Ke5 30. Bb5 Kd5 31. Ba4 Ke5 32. Bd7 Kd5 33. b5 Ke5 34. Bc6 Bf8 35. Be4 Bc5 36. Kd1 g4 37. hxg4 Bb4 38. g5 Bc5 39. Kc2 Bd6 40. b6 Bc5 41. b7 Bd6 42. b8=Q Bxb8 43. Kb3 Bc7 44. Ka4 Bd6 45. Ka5 Bc7+ 46. Ka6 Bd8 47. Ka7 Bxg5 48. Ka6 Be7 49. Kb7 Bc5 50. Kc8 Bb4 51. Kb7 Bc5 52. Ka6 Bb4 53. Kb5 Bd6 54. Ka4 Be7 55. Kb5 Bd6 56. Kb6 Bc7+ 57. Kxc7 Ke6 58. Kd8 Kd6 59. Kc8 Kc5 60. Kc7 Kc4 61. Kd6 Kb4 62. Bc2 Kc4 63. Bb1 Kb4 64. Kc6 Kc3 65. Kc5 Kb3 66. Kxd4 Kb4 67. Bd3 Ka5 68. Kc5 Ka4 69. Kc4 Ka3 70. Kc3 Ka4 71. Ba6 Ka3 72. Bc4 Ka4 73. Bd3 Ka3 74. Bb1 Ka4 75. Kc4 Ka5 76. Kc5 Ka4 77. Ba2 Ka3 78. Bc4 Kb2 79. Kd4 Ka3 80. Bd5 Kb4 81. Bc4 Ka4 82. Kc3 Ka5 83. Kb3 Kb6 84. Ka3 Kc5 85. Kb3 Kd4 86. Kb4 Ke3 87. Kc3 Kf2 88. Kd2 Kxg2 89. Be2 Kf2 90. Kd3 Ke1 91. Kc3 Kxe2 92. Kd4 Kxf3 93. Kd5 Ke3 94. Ke5 Kd2 95. Kxf4 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Nc6 4. Be3 a5 5. Bh3 Ra6 6. Bxf5 h5 7. Bg6# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. Nf3 Bc5 5. O-O Nxe4 6. Nxe4 Bxf2+ 7. Nxf2 a5 8. a4 h5 9. Ra2 Rf8 10. Ra3 f5 11. Rd3 Rf6 12. b3 b5 13. axb5 Ba6 14. bxa6 Rc8 15. Ba3 d5 16. Bc5 Nd4 17. Nxe5 dxc4 18. bxc4 Rxa6 19. Rg3 Nxc2 20. Qxc2 Re6 21. Qxf5 Rxe5 22. Qxe5+ Kd7 23. Qxg7+ Kc6 24. Qe5 Qxd2 25. Ne4 Qxg2+ 26. Kxg2 Rd8 27. Qxh5 Rd4 28. Bxd4 a4 29. Qb5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. c4 c5 2. Nf3 Nc6 3. Nc3 Nf6 4. Rb1 a5 5. a3 Ra6 6. a4 h5 7. b3 Rh6 8. Ba3 b5 9. Bxc5 bxa4 10. bxa4 Nd4 11. Bxd4 Rd6 12. Rb3 Ba6 13. h4 Bxc4 14. Be5 Bxb3 15. Qxb3 Nd5 16. Qc4 Nxc3 17. Bxc3 Rhe6 18. Qb5 Rxe2+ 19. Qxe2 f5 20. Ne5 g5 21. Qxh5+ Rg6 22. Qxg6# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 Bxd4 4. Qxd4 Nc6 5. Qxh8 Nb4 6. Qxg8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. d4 e6 2. Nf3 c5 3. dxc5 Bxc5 4. Bf4 Qa5+ 5. Nc3 Qb4 6. Be5 Qxb2 7. Bxg7 Qb1 8. Rxb1 Bd4 9. Qxd4 Nc6 10. Bxh8 Nb4 11. Rxb4 Nf6 12. Qxf6 d5 13. Rh4 Bd7 14. Rxh7 Rd8 15. Qxf7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qxd2+ 4. Bxd2 Nc6 5. Bc4 Nb4 6. Bf4 Nxc2+ 7. Qxc2 Nf6 8. Bxc7 Nd5 9. Bxd5 Be6 10. Bxb7 Bb3 11. Bc6# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. Nf3 Nf6 2. c4 e6 3. Nc3 Ng4 4. Ne4 Nxf2 5. Kxf2 Qh4+ 6. Nxh4 d5 7. cxd5 exd5 8. Qa4+ Kd8 9. Qd4 Nc6 10. Qxd5+ Ke7 11. a4 Be6 12. Qg5+ Kd7 13. d3 Bc5+ 14. Nxc5+ Kc8 15. Qxg7 Rd8 16. Qxh7 Rd4 17. Bd2 Rxa4 18. Rxa4 Bf5 19. Qxf5+ Kb8 20. Qxf7 Ne5 21. Qe8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 c5 2. Nf3 d6 3. Bc4 Qa5 4. O-O Qxa2 5. Rxa2 d5 6. Bxd5 Nf6 7. Nc3 Ng4 8. Ra4 Ne3 9. dxe3 Nd7 10. Bd2 Nb6 11. Ra5 Nc4 12. Bxc4 Bg4 13. Rxc5 Bxf3 14. Qxf3 Rd8 15. Qxf7+ Kd7 16. Bd5 Kd6 17. Bxb7 Kxc5 18. Qf5+ Kb6 19. Qb5+ Kc7 20. Qc6+ Kb8 21. b4 Rxd2 22. Qc8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Ng4 4. Bf4 Nxf2 5. Kxf2 e5 6. Bxe5 Qf6+ 7. Bxf6 Bc5 8. Bxh8 Bxd4+ 9. Qxd4 Nc6 10. Qe3+ Ne5 11. Qxe5+ Kd8 12. Bf6# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nc3 Qf6 5. Nxd5 Qe6+ 6. Be3 Qxd5 7. Ne2 Qxd4 8. Qxd4 Nc6 9. Qf4 Nb4 10. Qxc7 Nxc2+ 11. Qxc2 Be6 12. O-O-O Bxa2 13. Qc7 Bd6 14. Qxd6 Bb3 15. Rd3 Rc8+ 16. Kb1 Bc2+ 17. Ka1 Bxd3 18. Qxd3 Rc1+ 19. Nxc1 Nf6 20. Bxa7 Ng4 21. Be2 Nxf2 22. Bxf2 O-O 23. g3 b5 24. Qxb5 f5 25. b3 Kf7 26. Qxf5+ Kg8 27. g4 Rxf5 28. gxf5 Kf7 29. h4 Kf6 30. Nd3 Kxf5 31. Bf3 Ke6 32. Bc5 Kf5 33. b4 Ke6 34. h5 Kf5 35. Be7 Ke6 36. Be4 Kxe7 37. b5 Kd6 38. b6 Ke6 39. b7 Kd6 40. b8=Q+ Ke6 41. Qd8 g5 42. Qxg5 Kd6 43. h6 Ke6 44. Qd8 Kf7 45. Ka2 Ke6 46. Kb3 Kf7 47. Kc4 Ke6 48. Kc5 Kf7 49. Kc6 Ke6 50. Kc7 Kf7 51. Kc8 Ke6 52. Bxh7 Kf7 53. Kc7 Ke6 54. Qd6+ Kf7 55. Kc6 Ke8 56. Bg6# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6.3-astra"]
+[Black "deepseek/deepseek-v4-pro-0813"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Ng4 4. Ne4 Nxf2 5. Kxf2 Qh4+ 6. Nxh4 d5 7. cxd5 a5 8. Qc2 Ra6 9. Qxc7 Rc6 10. Qxb8 Rc4 11. d3 Rxc1 12. Rxc1 Be7 13. Qxc8+ Bd8 14. Qg4 Bg5 15. Nxg5 O-O 16. Qe4 b5 17. Qxh7# 1-0

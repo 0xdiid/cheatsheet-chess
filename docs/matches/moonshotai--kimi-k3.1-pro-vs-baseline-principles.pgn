@@ -1,0 +1,311 @@
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 c5 2. Nf3 d6 3. Bc4 Nc6 4. O-O Nf6 5. Nc3 Bd7 6. Rb1 a5 7. a3 Rc8 8. a4 h5 9. b3 Rh6 10. Ba3 b6 11. Rb2 Rc7 12. Qe2 g6 13. d3 Bg7 14. Qe3 Bg4 15. Rd1 Rd7 16. Rd2 Qc7 17. Nb5 Qd8 18. c3 Bf8 19. Rbc2 Bg7 20. Bb2 Bf8 21. Ba3 Qc8 22. Bb2 Bg7 23. Ba3 Qa6 24. Bb2 Qb7 25. Ba3 Qc8 26. Bb2 Qd8 27. Ba3 Bf8 28. Bb2 Qc8 29. Ba3 Qa6 30. Bb2 Bg7 31. Ba3 Qb7 32. Bb2 Kd8 33. Bxf7 Qa6 34. c4 Qb7 35. Bc3 Qa6 36. Re2 Qb7 37. Rcd2 Qa6 38. Qf4 Qb7 39. Re3 Qa6 40. Rde2 Qb7 41. Bd2 Qa6 42. h4 Qb7 43. Bc3 Qa6 44. Bd2 Qc8 45. Bc3 Qb7 46. Bd2 Qa6 47. Bc3 Qc8 48. Bd2 Bf8 49. Bc3 Qa6 50. Bd2 Qb7 51. Bc3 Qc8 52. Bd2 Qa6 53. Bc3 Qb7 54. Bd2 Qb8 55. Bc3 Bg7 56. Bd2 Qa8 57. Bc3 Bf8 58. Bd2 Kc8 59. Bc3 Bg7 60. Bd2 Qa6 61. Bc3 Qb7 62. Bd2 Bf8 63. Bc3 Qa6 64. Bd2 Kb7 65. Bc3 Bg7 66. Bd2 Kb8 67. Bc3 Kc8 68. Bd2 Qb7 69. Bc3 Bf8 70. Bd2 Qa6 71. Bc3 Kb7 72. Bd2 Bg7 73. Bc3 Kb8 74. Bd2 Qb7 75. Bc3 Qc8 76. Bd2 Kb7 77. Bc3 Qd8 78. Bd2 Ka6 79. Bc3 Bf8 80. Bd2 Kb7 81. Bc3 Kc8 82. Bd2 Bg7 83. Bc3 Kb8 84. Bd2 Kb7 85. Bc3 Ka6 86. Bd2 Bf8 87. Bc3 Kb7 88. Bd2 Kc8 89. Bc3 Bg7 90. Bd2 Kb8 91. Bc3 Bf8 92. Bd2 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Nc6 4. Bf4 Bg7 5. Nf3 O-O 6. Rc1 a5 7. a3 Ra6 8. a4 h5 9. b3 Rb6 10. Rc2 Rxb3 11. Qd3 Rb4 12. Rd2 b6 13. g3 Ba6 14. Bg2 e6 15. O-O Qe7 16. Bxc7 Re8 17. Bf4 Kf8 18. e3 Bb7 19. Rfd1 Ba6 20. Ne2 Rxa4 21. Re1 Rb4 22. Red1 a4 23. Re1 Bb7 24. Red1 Bc8 25. Re1 Ba6 26. Red1 Bb7 27. Re1 Bc8 28. Red1 Rd8 29. Re1 Ba6 30. Red1 Ke8 31. Re1 Bb7 32. Red1 Bc8 33. Re1 Ba6 34. Red1 Bb7 35. Re1 Bc8 36. Red1 Ng4 37. e4 Ba6 38. Kf1 Bf6 39. Re1 Bb7 40. Red1 Bc8 41. Re1 Ba6 42. Red1 Bb7 43. Re1 Bc8 44. Red1 Na5 45. Re1 Ba6 46. Red1 Bb7 47. Re1 Bc6 48. Red1 Nb7 49. Re1 Rc8 50. Red1 Na5 51. Re1 Kd8 52. Red1 Nb7 53. Re1 Qe8 54. Red1 Na5 55. Re1 Ke7 56. Red1 Rd8 57. Re1 Nb7 58. Red1 Rc8 59. Re1 Nd8 60. Red1 Qf8 61. Re1 Qg7 62. Red1 Nb7 63. Re1 Na5 64. h3 Rd8 65. Rc2 Re8 66. Rc3 Rd8 67. Rc2 Qf8 68. Rc3 Qe8 69. Rc2 Nb7 70. Rc3 Rc8 71. Rc2 Na5 72. Rc3 Qd8 73. Rc2 Nb7 74. Rc3 Qf8 75. Rc2 Na5 76. Rc3 Rd8 77. Rc2 Qe8 78. Rc3 Nb7 79. Rc2 Rc8 80. Rc3 Na5 81. Rc2 Qd8 82. Rc3 Nb7 83. Rc2 Qf8 84. Rc3 Na5 85. Rc2 Re8 86. Rc3 Qg7 87. Rc2 Rd8 88. Rc3 Nb7 89. Rc2 Re8 90. Rc3 Nd8 91. Rc2 Qf8 92. Rc3 Nb7 93. Rc2 Rd8 94. Rc3 Ke8 95. Rc2 Qe7 96. Rc3 Na5 97. Rc2 Rc8 98. Rc3 Kd8 99. Rc2 Nb7 100. Rc3 Ke8 101. Rc2 Nd8 102. Rc3 Kf8 103. Rc2 Kg7 104. Rc3 Nb7 105. Rd1 Na5 106. Rd2 Rd8 107. Rcc2 Re8 108. Rc1 Rd8 109. Rcc2 Kf8 110. Rc1 Ke8 111. Rcc2 Nb7 112. Rc1 Rc8 113. Rcc2 Na5 114. Rc1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 e6 2. d4 d5 3. Bb5+ Ke7 4. Bg5+ Kd6 5. e5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. Rb1 Bc5 5. a4 O-O 6. b3 a5 7. Bb2 Ra6 8. Rc1 h5 9. Rc2 Rb6 10. g3 Rxb3 11. Bg2 Rb4 12. Rf1 Rxc4 13. h3 b6 14. Ng5 Ba6 15. d3 Nd4 16. Rd2 d6 17. Qc1 Qd7 18. Qd1 Qf5 19. e3 Qxg5 20. Ba1 Rd8 21. Bb2 Rd7 22. Ba1 Qf5 23. Bb2 g5 24. Ba1 Kf8 25. Bb2 Ke7 26. Ba1 Ke6 27. Bb2 Bc8 28. dxc4 Ba6 29. Ba1 Bxc4 30. Rg1 Re7 31. Bb2 Rd7 32. Qc1 Re7 33. Qd1 Nd7 34. Qxh5 f6 35. Bb7 Bb4 36. Bg2 c5 37. Kd1 Bb3+ 38. Ke1 c4 39. Bd5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 Nc6 4. Bg5 a5 5. Bc4 Ra7 6. Nf3 h5 7. O-O b6 8. Rb1 Bb7 9. a3 d6 10. a4 Qd7 11. Ra1 Rh7 12. Ra2 Bc8 13. Ra1 Rb7 14. Ra2 Nb4 15. Ra1 c6 16. Ra3 Rc7 17. Ra1 Bb7 18. Ra3 Qg4 19. Ra1 Rd7 20. Ra3 Bc8 21. Ra1 Kd8 22. Bxf7 Ba6 23. Bxg8 Bb7 24. Bxh7 Qe6 25. Ra3 Ba6 26. Ra1 Bc4 27. Ra3 Kc7 28. Ra1 Bf8 29. Ra3 Kd8 30. Ra1 Ke8 31. Ra3 Bg7 32. Ra1 Kf7 33. Ra3 Bf8 34. Ra1 Rc7 35. Ra3 Bg7 36. Ra1 Ke8 37. Ra3 Kd7 38. Ra1 Bf8 39. Ra3 Rb7 40. Ra1 Bg7 41. Ra3 Ra7 42. Ra1 Rc7 43. Ra3 Bf8 44. Ra1 Rb7 45. Ra3 Bg7 46. Ra1 Ra7 47. Ra3 Ra6 48. Ra1 Bf8 49. Ra3 Ra7 50. Ra1 Ra8 51. Ra3 Bg7 52. Ra1 Rd8 53. Ra3 Re8 54. Ra1 Bf8 55. Ra3 Rd8 56. Ra1 Kc7 57. Ra3 Bg7 58. Ra1 Rd7 59. Ra3 Kd8 60. Ra1 Ke8 61. Ra3 Kf7 62. Ra1 Bf8 63. Ra3 Ke8 64. Ra1 Kd8 65. Ra3 Kc7 66. Ra1 Kb7 67. Ra3 Bg7 68. Ra1 Ka6 69. Ra3 Bf8 70. Ra1 Ka7 71. Ra3 Bg7 72. Ra1 Kb7 73. Ra3 Ka6 74. Ra1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. d4 e6 2. Nf3 c5 3. Nc3 Nc6 4. Bd2 Bd6 5. Rb1 Nge7 6. a3 O-O 7. a4 a5 8. Ra1 Ra6 9. Ra2 f5 10. Ra1 Rf6 11. Ra2 Kf7 12. Ng5+ Ke8 13. Nxh7 cxd4 14. Nb5 Ne5 15. Nxd4 Nd5 16. Ra1 Rb6 17. Bxa5 Rxb2 18. Bd2 Rb6 19. Ra2 Qe7 20. Qa1 g6 21. a5 Qxh7 22. Ra4 Qe7 23. Qa2 Bc5 24. Bh6 Rd6 25. Qb3 Kd8 26. Qa2 Kc7 27. Nb5+ Kc6 28. Qb3 Qd8 29. Rh4 Qxa5+ 30. Kd1 Bxf2 31. Kc1 Bxh4 32. Nd4+ Kc5 33. Kb1 Kxd4 34. Kc1 Qc5 35. Qb2+ Ke4 36. Qa1 b5 37. Qa2 Bb7 38. Qa1 Bc6 39. Qa2 Qd4 40. Qa3 Be1 41. Qxd6 Qa1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 d5 2. exd5 Qxd5 3. Ne2 Nc6 4. Nbc3 Be6 5. Rb1 O-O-O 6. a3 Nf6 7. a4 a5 8. Ra1 Ne5 9. Ra3 c5 10. Nb5 Kd7 11. Re3 g5 12. Na7 Bg7 13. Nb5 Rhe8 14. Na7 h5 15. Nb5 b6 16. Na7 Kd6 17. Nb5+ Kc6 18. Na7+ Kd7 19. Nb5 c4 20. Na7 Kd6 21. c3 Rd7 22. Qc2 Rxa7 23. Qb1 Rd7 24. Qa1 Kc5 25. Qa3+ Kc6 26. Ng1 Bf5 27. Be2 Qxg2 28. Rxe5 Qxh1 29. Rxf5 Qxg1+ 30. Bf1 Qxh2 31. Bxc4 Ne4 32. Bxf7 Qc7 33. Bxe8 e6 34. Bxh5 exf5 35. Qb3 Be5 36. Qe6+ Kc5 37. Qxf5 Qd6 38. Qxe4 Qe6 39. Qe3+ Kd5 40. Qxg5 Rd6 41. Qg2+ Kc4 42. Qe4+ Kc5 43. Qe3+ Kd5 44. Bf3+ Kc4 45. Qe2+ Kc5 46. Qb5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. Nf3 Nf6 2. c4 e6 3. Nc3 Nc6 4. Rb1 Bc5 5. a4 O-O 6. Ra1 a5 7. Ra2 Ra6 8. Ra1 h5 9. Ra2 Rb6 10. Qc2 Rb4 11. Ra1 Rxc4 12. Ra2 b6 13. Ra1 Ba6 14. Ra2 d6 15. Ra1 Qd7 16. Ra2 Rd8 17. Ra1 Kf8 18. Ra2 Ke7 19. Qb3 g6 20. Ra1 Bb7 21. Qxc4 Bc8 22. Ra2 Bb7 23. Nb5 Ba6 24. Ra1 Bb7 25. Rb1 Ba6 26. b3 Bb7 27. Bb2 Ba6 28. Ra1 Bb7 29. Ra2 Ba6 30. Ba1 Bb7 31. Bc3 Ba6 32. Ra1 Bb7 33. Rb1 Ba6 34. Rb2 Bb7 35. Rc2 Ba6 36. Ra2 Bb7 37. Ra1 Ba6 38. Rb1 Bb7 39. Rb2 Ba6 40. Rc2 Bb7 41. Rc1 Ba6 42. Rd1 Bb7 43. Ba1 Ba6 44. Bb2 Bb7 45. Bc3 Ba6 46. Ba1 Bb7 47. Bb2 Ba6 48. Bc1 Bb7 49. Bb2 Bc8 50. Ba1 Re8 51. Bb2 Ba6 52. Ba1 Bb7 53. Bb2 Bc8 54. Ba1 Ba6 55. Bb2 Bb7 56. Ba1 Nd8 57. Bb2 Bc6 58. Ba1 Nb7 59. Bb2 Rd8 60. Ba1 Qe8 61. Nxc7 Rd7 62. Bb2 Rxc7 63. Ba1 Nd8 64. Bb2 Rd7 65. Ba1 Nb7 66. Bb2 Qd8 67. Ba1 Qc7 68. Bb2 Nd8 69. Ba1 Qb7 70. Bb2 Qc8 71. Ba1 Qc7 72. Bb2 Qb7 73. Ba1 Qc8 74. Bb2 Qb8 75. Ba1 Qa7 76. Bb2 Qa8 77. Ba1 Qb8 78. Bb2 Qa7 79. Ba1 Qa8 80. Bb2 Rc7 81. Ba1 Qb7 82. Bb2 Qc8 83. Ba1 Qd7 84. Bb2 Rb7 85. Ba1 Ra7 86. Bb2 Rc7 87. Ba1 Rb7 88. Bb2 Ra7 89. Ba1 Ra8 90. Bb2 Rc8 91. Ba1 Rb8 92. Bb2 Ra8 93. Ba1 Rc8 94. Bb2 Rb8 95. Ba1 Qc7 96. Bb2 Rb7 97. Ba1 Bd7 98. Bb2 Qc6 99. Ba1 Rc7 100. Bb2 Rc8 101. Ba1 Qc7 102. Bb2 Nc6 103. Ba1 Rd8 104. Bb2 Re8 105. Ba1 Qd8 106. Bb2 Qc8 107. Ba1 Qc7 108. Bb2 Qd8 109. Ba1 Qc8 110. Bb2 Qb7 111. Ba1 Rd8 112. Bb2 Qc7 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 d6 2. d4 Nf6 3. Bb5+ Nc6 4. Nc3 Be6 5. Be3 a5 6. Nge2 Rc8 7. O-O h5 8. Rb1 b6 9. Bxc6+ Qd7 10. Bxd7+ Kxd7 11. Ra1 c6 12. Rb1 Rc7 13. Ra1 g6 14. Rb1 Bg7 15. Ra1 Rd8 16. Rb1 Re8 17. Ra1 Bc4 18. Rb1 Ke6 19. Nf4+ Kd7 20. Nxh5 Ke6 21. Nxg7+ Kd7 22. Nxe8 Kxe8 23. a3 Rd7 24. a4 e6 25. Ra1 Ke7 26. Ra3 Rc7 27. Ra1 Kd7 28. Ra3 Rb7 29. Ra1 Ke7 30. Ra3 Rd7 31. Ra1 Rc7 32. Ra3 Kd7 33. Ra1 Rb7 34. Ra3 Ke7 35. Ra1 Nd7 36. Bg5+ Ke8 37. Ra2 Rc7 38. Ra1 Rc8 39. Ra2 Rb8 40. Ra1 Ra8 41. Ra2 Ra6 42. Ra1 Ra7 43. Ra2 Rb7 44. Ra1 Rc7 45. Ra2 Rc8 46. Ra1 Rb8 47. Ra2 Ra8 48. Ra1 Ra6 49. Ra2 Ra7 50. Ra1 Kf8 51. Bh6+ Ke7 52. Bg5+ Ke8 53. Ra3 Rc7 54. Rb3 Rb7 55. Ra3 Ra7 56. Rb3 Rc7 57. Ra3 Rb7 58. Rb3 Ra7 59. Rb5 Rc7 60. b3 Rb7 61. bxc4 Rc7 62. Rb1 Rb7 63. Rb2 Rc7 64. Ra2 Rb7 65. Ra1 Rc7 66. Ra3 Rb7 67. Rb3 Rc7 68. Rb2 Rb7 69. Rb1 Rc7 70. Ra1 Rb7 71. Ra2 Rc7 72. Nb1 Rb7 73. Ra1 Rc7 74. Na3 Rb7 75. Rb1 Rc7 76. Rb2 Rb7 77. Nb1 Rc7 78. Nd2 Rb7 79. Rb1 Rc7 80. Ra1 Rb7 81. Rc1 Rc7 82. c3 Rb7 83. Rb1 Rc7 84. Ra1 Rb7 85. Ra2 Rc7 86. Ra3 Rb7 87. Rb3 Rc7 88. Rb1 Rb7 89. Rb2 Rc7 90. Ra2 Rb7 91. Ra1 Rc7 92. Qb1 Rb7 93. Ra2 Rc7 94. Ra3 Rb7 95. Ra1 Rc7 96. Ra2 Rb7 97. Ra3 Rc7 98. Rb3 Rb7 99. Qa1 Rc7 100. Qa3 Rb7 101. Qxd6 Ra7 102. Qe7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Nc6 4. Bf4 a5 5. Bg2 Ra6 6. Bxc6 bxc6 7. Nf3 Bb7 8. Rb1 h5 9. a3 Rb6 10. a4 Rb4 11. O-O Rc4 12. Ra1 e6 13. Ra2 Bb4 14. Bxc7 Qxc7 15. Ra1 O-O 16. Ra2 Qd6 17. Ra1 Kf7 18. Ng5+ Ke7 19. Nxe6 Kxe6 20. d5+ Ke5 21. f4+ Rxf4 22. gxf4# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bb5 Bc5 4. Nf3 O-O 5. Nxe5 a5 6. Bxd7 Na6 7. Bxc8 Rxc8 8. O-O Qd4 9. Nxf7 Kxf7 10. Rb1 Nb4 11. a3 Ke6 12. axb4 axb4 13. Ra1 g5 14. Ra2 b6 15. Ra1 c6 16. Ra2 Rc7 17. Ra1 Rd7 18. Ra2 Rd6 19. Ra1 Ke5 20. Ra4 Rfd8 21. Ra1 R8d7 22. Ra4 h6 23. Ra1 Re6 24. Ra4 Rdd6 25. Ra1 Nd7 26. Ra4 Qc4 27. d4+ Kf6 28. Bxg5+ Kxg5 29. Qc1+ Kf6 30. Qxh6+ Ke7 31. Qg5+ Ke8 32. Qg8+ Ke7 33. Qg5+ Kf7 34. Qf5+ Ke7 35. Qg5+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "moonshotai/kimi-k3.1-pro"]
+[Black "baseline:principles"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. c4 c5 2. Nf3 Nc6 3. a3 Nf6 4. Ra2 a5 5. Ra1 Ra6 6. Ra2 Ne4 7. Ra1 f5 8. Ra2 h5 9. Ra1 Rh6 10. Ra2 Rd6 11. Ra1 Rb6 12. Ra2 e6 13. Ra1 Be7 14. Ra2 g6 15. Ra1 Qc7 16. Ra2 Bf6 17. Ra1 Ke7 18. Ra2 Qd8 19. Ra1 Qe8 20. Ra2 Qf7 21. Ra1 f4 22. Ra2 Qe8 23. Ra1 Qd8 24. Ra2 Qc7 25. Ra1 Ra6 26. Ra2 b6 27. Ra1 Bb7 28. Ra2 Qd8 29. Ra1 Bc8 30. Ra2 Qe8 31. Ra1 Bb7 32. Ra2 Qf7 33. Ra1 Bc8 34. Ra2 Ra7 35. Ra1 Ba6 36. Nc3 Bxc4 37. Nxe4 Rc7 38. Nxd6 Kxd6 39. Rb1 b5 40. b3 Bd5 41. Bb2 Qe7 42. Be5+ Nxe5 43. a4 Rc6 44. axb5 Be4 45. Nxe5 Kxe5 46. d4+ Kd5 47. dxc5+ Kxc5 48. Qc1+ Kxb5 49. Qxf4 Bxb1 50. Qa4+ Kc5 51. Qxa5+ Kd4 52. Qa4+ Kd5 53. Qb5+ Kd4 54. Qa4+ Ke5 55. Qb5+ Ke4 56. Qa4+ Kf5 57. Qb5+ Kf4 58. Qa4+ Kg5 59. Qb5+ Kg4 60. Qa4+ Kf5 61. Qb5+ Ke4 62. Qa4+ Kd5 63. Qb5+ Kd6 64. Qb4+ Kd5 65. Qb5+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 c5 2. Nf3 d6 3. Nc3 Be6 4. Bd3 Nf6 5. O-O Nc6 6. a4 a5 7. Ra3 Ra7 8. h4 b6 9. Qe2 Rb7 10. Qe3 Rc7 11. Rd1 Rd7 12. Kf1 g6 13. Ke2 Nb4 14. g3 Bg7 15. Nb5 O-O 16. Rc3 Qe8 17. Re1 Ng4 18. Rd1 Bf6 19. Re1 Qd8 20. Rd1 Re8 21. Re1 Kg7 22. Rd1 Qc8 23. Re1 Qc6 24. Rd1 Rdd8 25. Re1 Rd7 26. Qf4 Rdd8 27. Rd1 Rd7 28. Rf1 Rdd8 29. Re1 Rd7 30. Rd1 Rdd8 31. Rf1 Rd7 32. Kd1 Rdd8 33. Re1 Nxf2+ 34. Ke2 Rd7 35. Kxf2 Rdd8 36. Re3 Rd7 37. Ke2 Rdd8 38. Kd1 Rd7 39. Ke1 Rdd8 40. Ke2 Rd7 41. Kd1 Rdd8 42. Ke1 Rd7 43. Kf2 Rdd8 44. Be2 Rd7 45. Ke1 Rdd8 46. Kd1 Rd7 47. Ne1 Rdd8 48. Bf3 Rc8 49. Ke2 Rcd8 50. Ng2 Rc8 51. Kd1 Rcd8 52. Ke1 Rc8 53. Ke2 Rcd8 54. Ne1 Rc8 55. Kd1 Rcd8 56. Be2 Rc8 57. Nf3 Rcd8 58. Ke1 Rd7 59. Kd1 Rdd8 60. Na3 Qxa4 61. Ke1 Qc6 62. Kd1 a4 63. Ke1 Rd7 64. Kd1 Red8 65. Ke1 Re8 66. Kf2 Red8 67. Nb1 Re8 68. Ke1 Red8 69. Kd1 Re8 70. Ne1 Bd4 71. Na3 Rc7 72. Nf3 Rd7 73. Ke1 Kf8 74. Kd1 Red8 75. Ke1 Re8 76. Kf2 Red8 77. Ng5 Re8 78. Nxe6+ Kg8 79. Nc4 fxe6 80. Kf3 b5 81. g4 Rc7 82. g5 Rd7 83. Kg4 Rc7 84. Bf3 Rd7 85. Re2 Rc7 86. Re1 Rd7 87. Rd1 Rc7 88. Be2 Rd7 89. Rf3 Nxc2 90. d3 b4 91. Bd2 Red8 92. Rc1 b3 93. Rd1 Re8 94. Rc1 Red8 95. Rcf1 Re8 96. Rd1 Red8 97. Rc1 Re8 98. Rcf1 Red8 99. Ba5 Rc8 100. Bd2 Rcc7 101. Qf8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Nc6 4. Be3 Bg7 5. Nf3 a5 6. Rc1 Ra6 7. a4 Rb6 8. Qd3 Rxb2 9. h4 h5 10. Rh3 Rf8 11. Rd1 b6 12. g3 Ba6 13. Bg2 d6 14. Bf4 Qd7 15. e3 Qe6 16. Ng5 Bb7 17. Bf3 Ba6 18. Bxc6+ Qd7 19. f3 Qxc6 20. Rc1 Bb7 21. Rd1 Rg2 22. Rc1 Rg1+ 23. Kd2 Rg2+ 24. Kd1 Rg1+ 25. Ke2 Rxc1 26. Kd2 Ba6 27. Kxc1 Bb7 28. Kd2 Ba6 29. Ne2 Qxa4 30. Kc3 Qb4+ 31. Kc2 Qa4+ 32. Kd2 Qa2+ 33. Kc3 Qa1+ 34. Kd2 Qa2+ 35. Kd1 Qa1+ 36. Kc2 Qa2+ 37. Kc1 Qa1+ 38. Kd2 Qb2+ 39. Kd1 c6 40. Ke1 Qa1+ 41. Kd2 Qa2+ 42. Kc3 Qa1+ 43. Kb3 a4+ 44. Kb4 Qb2+ 45. Kxa4 Qa2+ 46. Kb4 Qa5+ 47. Kb3 Bb7 48. Kc2 Qa2+ 49. Kc3 Qa5+ 50. Kb3 Ba6 51. Kc2 Qa2+ 52. Kc3 Qa5+ 53. Kb2 Qb4+ 54. Kc2 Qa4+ 55. Kc3 Qa5+ 56. Kb3 Bb7 57. Kb2 Qb4+ 58. Kc2 Qa4+ 59. Kc3 Qa5+ 60. Kb3 Ba6 61. Rh2 Bb7 62. Rf2 Ba6 63. Kc2 Qa2+ 64. Kc3 Qa5+ 65. Kb3 Bb7 66. Kc2 Qa2+ 67. Kc3 Qa5+ 68. Kb2 Qb4+ 69. Kc2 Qa4+ 70. Kc3 Qa5+ 71. Kb3 Ba6 72. Kb2 Qb4+ 73. Kc2 Qa4+ 74. Kc3 Qa5+ 75. Kb3 Bb7 76. Rf1 Ba6 77. Rd1 Bb7 78. Kc2 Qa2+ 79. Kc3 Qa5+ 80. Kb3 Ba6 81. Kc2 Qa2+ 82. Kc3 Qa5+ 83. Kb2 Qb4+ 84. Kc2 Qa4+ 85. Kc3 Qa5+ 86. Kb3 Bb7 87. Kb2 Qb4+ 88. Kc2 Qa4+ 89. Kc3 Qa5+ 90. Kb3 Ba6 91. Rc1 Bb7 92. Rc2 Ba6 93. Kb2 Qb4+ 94. Kc1 Qe1+ 95. Kb2 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nc6 4. Be3 Nf6 5. Bd3 Bb4 6. Ne2 O-O 7. O-O Qd6 8. Rc1 Bd7 9. a4 a5 10. h4 Rac8 11. b3 b6 12. Qd2 Rcd8 13. Rcd1 Rfe8 14. Rfe1 Re7 15. f3 Rde8 16. Kf2 Rd8 17. Nb5 Rde8 18. Rc1 Rd8 19. Red1 Rde8 20. Ke1 Rd8 21. Rb1 Rde8 22. Rb2 Rd8 23. Kf2 Rde8 24. Re1 Rd8 25. Ra2 Rde8 26. Rd1 Rd8 27. Ke1 Rde8 28. Raa1 Rd8 29. Rac1 Rde8 30. Kf2 Rd8 31. Re1 Rde8 32. Rcd1 Rd8 33. Rf1 Rde8 34. Rde1 Rd8 35. Qd1 Rde8 36. Qc1 Rd8 37. Qb2 Rde8 38. Rd1 Rd8 39. Qc1 Rde8 40. Qb1 Rd8 41. Qb2 Rde8 42. Qc1 Rd8 43. Qb1 Rde8 44. Qa2 Rd8 45. Qa1 Rde8 46. Rc1 Rd8 47. Qb2 Rde8 48. Rfd1 Rd8 49. Qa2 Rde8 50. Qb1 Rd8 51. Qb2 Rde8 52. Qa2 Rd8 53. Qb1 Rde8 54. Qa1 Rd8 55. Rb1 Rde8 56. Qb2 Rd8 57. Qc1 Rde8 58. Rb2 Rd8 59. Ra2 Rde8 60. Qb2 Rd8 61. Raa1 Rde8 62. Qc1 Rd8 63. Qb1 Rde8 64. Ra2 Rd8 65. Rb2 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Bc5 4. Nxe5 O-O 5. a4 Na6 6. f4 Nb4 7. Ra3 a5 8. h4 Ra6 9. Rh3 Re6 10. Rf3 b6 11. Rb3 Ba6 12. g3 d6 13. Bg2 Qe7 14. f5 dxe5 15. Bf1 Bxc4 16. Bg2 Qd6 17. Bf1 c6 18. Bg2 Qd4 19. Bf1 Rd8 20. Bg2 Qg1+ 21. Bf1 Rd4 22. Ra3 Bd6 23. Ra1 c5 24. Ra3 Nc6 25. Qc2 Nb4 26. Kd1 Kf8 27. Ke1 Nxc2+ 28. Kd1 Nb4 29. Ke1 Nc2+ 30. Kd1 Nb4 31. Ra1 Bb3+ 32. Ke1 Nc2+ 33. Kd1 Nxa1+ 34. Ke1 Nc2+ 35. Kd1 Ne3+ 36. Ke1 Ng2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 c6 2. d4 d5 3. Nc3 Nd7 4. Be3 Ngf6 5. Bd3 a5 6. Nge2 Ra7 7. O-O Ra8 8. Rc1 Ra7 9. a4 Ra8 10. f4 Ra7 11. Rf3 Ra8 12. Kf2 Ng4+ 13. Ke1 Nxh2 14. b3 Ra7 15. Qd2 Ra8 16. Rd1 Ra7 17. g3 Nxf3+ 18. Kf2 Nb6 19. Kxf3 Bh3 20. Re1 Nd7 21. Rd1 Nf6 22. Re1 Bg4+ 23. Kf2 Qb6 24. Rd1 Ra8 25. Re1 Rb8 26. Rd1 Qa7 27. Re1 Ra8 28. Rd1 Qb8 29. Re1 Ra7 30. Rd1 b6 31. Re1 Ra8 32. Rd1 Qc7 33. Re1 Ra7 34. Rd1 Rb7 35. Re1 Rb8 36. Rd1 Rc8 37. Re1 Qb8 38. Rd1 Qd6 39. Re1 Ra8 40. Rd1 Ra7 41. Re1 Rb7 42. Rd1 Rb8 43. Re1 Rc8 44. Rd1 Ra8 45. Re1 Ra7 46. Rd1 Rb7 47. Re1 Rb8 48. Rd1 Rd8 49. Re1 Qb4 50. Rd1 Ra8 51. Re1 Ra7 52. Rd1 Rb7 53. Re1 Rb8 54. Rd1 Rc8 55. Re1 Ra8 56. Rd1 Ra7 57. Re1 Rb7 58. Rd1 Rb8 59. Re1 Rc8 60. Rd1 Rc7 61. Re1 Qd6 62. Rd1 Rd7 63. Re1 Qb4 64. Rd1 Rd6 65. Re1 Re6 66. Rd1 Qa3 67. Re1 Qb2 68. Rd1 Nd7 69. Re1 Qa3 70. Rd1 Qb4 71. Re1 Qd6 72. Rd1 Qa3 73. Re1 Qb2 74. Rd1 Nf6 75. Re1 Qa3 76. Rd1 Qb4 77. Re1 Qd6 78. Rd1 Qb8 79. Re1 Qa7 80. Rd1 Qa8 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. d4 d5 2. Nf3 Nf6 3. Nc3 Nc6 4. Be3 Bd7 5. Rc1 a5 6. a4 Ra6 7. Qd3 Ra7 8. h4 Ra8 9. b3 Ra7 10. Rd1 Ra8 11. Rd2 Ra7 12. g3 Ra8 13. Bg2 Ra7 14. O-O Ra8 15. Rfd1 Ra7 16. Kf1 Ra8 17. Ke1 Ra7 18. Nb5 Ra6 19. c3 Ra8 20. Bf4 Ra6 21. e3 Ra8 22. Ke2 Ra6 23. Re1 Ra8 24. Ng5 Bg4+ 25. Kf1 Ra6 26. Rc2 Ra8 27. Rb2 Ra6 28. Rd2 Ra8 29. Rc2 Ra6 30. Rb2 Ra8 31. Ra2 Ra6 32. Ra3 Ra8 33. Qd2 Ra6 34. Ra2 Ra8 35. Rc2 Ra6 36. Rb2 Ra8 37. Ra2 Ra6 38. Rc2 Ra8 39. Rb2 Ra6 40. Rbb1 Ra8 41. Rbc1 Ra6 42. Qd3 Ra8 43. Rb1 Ra6 44. Ra1 Ra8 45. Ra3 Ra6 46. Ra2 Ra8 47. Raa1 Ra6 48. Rab1 Ra8 49. Rbc1 Ra6 50. Qd2 Ra8 51. Rb1 Ra6 52. Ra1 Ra8 53. Qc2 Ra6 54. Ra3 Ra8 55. Ra2 Ra6 56. Rb2 Ra8 57. Rbb1 Ra6 58. Rbc1 Ra8 59. Qb2 Ra6 60. Rc2 Ra8 61. Rd2 Ra6 62. Qc2 Ra8 63. Rd3 Ra6 64. Qd2 Ra8 65. Rc1 Ra6 66. Rc2 Ra8 67. Ke1 Ra6 68. Bf1 Ra8 69. Rb2 Ra6 70. Bg2 Ra8 71. Ra2 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Bc5 4. Nge2 O-O 5. O-O Nc6 6. a4 a5 7. h4 Ra7 8. Ra2 Ra8 9. b3 Ra7 10. Bb2 Ra8 11. d3 Ra7 12. Qd2 Ra8 13. Rd1 Ra7 14. Kf1 Ra8 15. Ke1 Ra7 16. f3 Ra8 17. g3 Ra7 18. Bc1 Ra8 19. Rb2 Ra7 20. Nb5 Ra6 21. c3 Ra8 22. Rc2 Ra6 23. Bb2 Ra8 24. Qg5 Ra6 25. Rcd2 Ra8 26. Qf5 Ra6 27. Bc1 Ra8 28. Rc2 Ra6 29. Bd2 Ra8 30. Bg5 Ra6 31. Rcd2 Ra8 32. Rc1 Ra6 33. Rcc2 Ra8 34. Kd1 Ra6 35. Rb2 Ra8 36. Kc2 Ra6 37. Ra2 Ra8 38. Kd1 Ra6 39. Rac2 Ra8 40. Ke1 Ra6 41. Rb2 Ra8 42. Kd1 Ra6 43. Kc2 Ra8 44. Ra2 Ra6 45. Kd1 Ra8 46. Ke1 Ra6 47. Ra1 Ra8 48. Rad1 Ra6 49. Rc1 Ra8 50. Kd1 Ra6 51. Kc2 Ra8 52. Rcd1 Ra6 53. Re1 Ra8 54. Kd1 Ra6 55. Kc1 Ra8 56. Kc2 Ra6 57. Kd1 Ra8 58. Kc1 Ra6 59. Kb2 Ra8 60. Red1 Ra6 61. Kc2 Ra8 62. Kc1 Ra6 63. Kb2 Ra8 64. Re1 Ra6 65. Ka2 Ra8 66. Kb1 Ra6 67. Red1 Ra8 68. Ka2 Ra6 69. Ka1 Ra8 70. Kb1 Ra6 71. Kc1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "1/2-1/2"]
+[Termination "fifty_moves"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. Nf3 d5 2. g3 Nf6 3. Nc3 Nc6 4. Bg2 Bd7 5. O-O a5 6. a4 Ra6 7. Ra3 Ra7 8. h4 Ra6 9. Rb3 Ra7 10. Rb5 Ra6 11. Rxb7 Ra8 12. Rb5 Ra6 13. b3 Ra7 14. Ba3 Ra6 15. Bc5 Ra8 16. d3 Ra6 17. Qd2 Ra8 18. Qe3 Ra6 19. Rd1 Ra8 20. Rd2 Ra6 21. Kf1 Ra8 22. Ke1 Ra6 23. Kd1 Ra8 24. Qf4 Be6 25. e3 Ra6 26. Ke2 Ra8 27. Ng5 Ra6 28. Bf3 Ra8 29. Nd1 Ra6 30. c3 Ra8 31. Nb2 Ra6 32. Rc2 Ra8 33. Nd1 Ra6 34. Kd2 Ra8 35. Be2 Ra6 36. f3 Ra8 37. Nf2 Ra6 38. Rb2 Ra8 39. Nd1 Ra6 40. Ra2 Ra8 41. Rc2 Ra6 42. Nf2 Ra8 43. Rb2 Ra6 44. Nd1 Ra8 45. Ra2 Ra6 46. Ra3 Ra8 47. Nf2 Ra6 48. Ra2 Ra8 49. Ra1 Ra6 50. Rd1 Ra8 51. Re1 Ra6 52. Nd1 Ra8 53. Nb2 Ra6 54. Rd1 Ra8 55. Rc1 Ra6 56. Nd1 Ra8 57. Nf2 Ra6 58. Re1 Ra8 59. Rd1 Ra6 60. Rc1 Ra8 61. Rf1 Ra6 62. Nd1 Ra8 63. Re1 Ra6 64. Nb2 Ra8 65. Rd1 Ra6 66. Rc1 Ra8 67. Nd1 Ra6 68. Rb1 Ra8 69. Nf2 Ra6 70. Rf1 Ra8 71. Nd1 Ra6 72. Rf2 Ra8 73. Nb2 Ra6 74. Kc2 Ra8 75. Nd1 Ra6 76. Kb2 Ra8 77. Ka3 Ra6 78. Ka2 Ra8 79. Kb2 Ra6 80. Kc2 Ra8 81. Kd2 Ra6 82. Nb2 Ra8 83. Kc2 Ra6 84. Kd1 Ra8 85. Ke1 Ra6 86. Nd1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 Nc6 4. Be3 Bd7 5. Bc4 a5 6. Nge2 a4 7. O-O a3 8. Rc1 axb2 9. Qd3 b1=Q 10. Nxb1 Nxd4 11. Nxd4 Nxe4 12. Qxe4 Ra4 13. Qxb7 Rxc4 14. Nd2 Ra4 15. Qd5 Ra3 16. c4 Rxa2 17. Rc3 Rxd2 18. Bxd2 c5 19. f4 Ba4 20. Rff3 cxd4 21. Qxd4 Bb3 22. Rxb3 Qa8 23. Rbd3 Qa2 24. Kf2 Qxd2+ 25. Rxd2 e5 26. Qa7 exf4 27. Rxf4 f5 28. Rxf5 Be7 29. Qc7 Bh4+ 30. Ke3 d5 31. cxd5 g5 32. Kd4 g4 33. Kc5 Be7+ 34. Kc6 Ba3 35. Qd7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Nc6 4. Be3 a5 5. Nf3 a4 6. Bg2 Ra5 7. O-O Ra6 8. Rc1 Ra5 9. Qd3 Ra6 10. Qxf5 a3 11. h4 axb2 12. Rcd1 b1=Q 13. Nxb1 Rxa2 14. Nc3 Nxd4 15. Nxa2 Nxf5 16. Nb4 Nxe3 17. fxe3 c5 18. c4 cxb4 19. Rd4 b6 20. Ne5 Ba6 21. Rff4 Bxc4 22. Nxc4 d5 23. Kf2 Ne4+ 24. Kf3 Nxg3 25. Kxg3 b5 26. Bf3 bxc4 27. Kg4 Qc8+ 28. Kg5 h6+ 29. Kg6 Qe6+ 30. Kh5 g6# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. Nge2 Bb4 5. O-O O-O 6. a4 a5 7. h4 Bxc3 8. bxc3 Nxe4 9. Ba3 Qxh4 10. Rc1 Nxc3 11. dxc3 Qxc4 12. Qd2 Qxa4 13. Bc5 Qa2 14. g4 Qxc2 15. Rxc2 a4 16. Qd5 Ra5 17. Rd2 a3 18. c4 a2 19. Rd3 a1=Q 20. f3 Rxc5 21. Rxa1 Rxd5 22. cxd5 b5 23. Rad1 Na5 24. Kf2 Nc4 25. Re1 b4 26. Red1 b3 27. Rxb3 c5 28. Rbd3 Ba6 29. Re1 Bb7 30. Red1 Ba8 31. Re1 Bxd5 32. Rxd5 d6 33. Kg3 g5 34. Rdd1 Ne3 35. Rxd6 Nxg4 36. Kxg4 f6 37. Rd7 c4 38. Kf5 Re8 39. Kxf6 Rf8+ 40. Kxe5 Rxf3 41. Ke6 Re3+ 42. Kf6 Rf3+ 43. Kxg5 h6+ 44. Kxh6 Rf5 45. Rd8+ Kf7 46. Nc1 c3 47. Na2 c2 48. Nb4 c1=Q+ 49. Rxc1 Ra5 50. Rc6 Rb5 51. Na2 Ra5 52. Nc1 Rb5 53. Nd3 Ra5 54. Rb6 Rb5 55. Rxb5 Ke7 56. Kg6 Kxd8 57. Rb7 Kc8 58. Nc5 Kd8 59. Kf7 Kc8 60. Ke6 Kd8 61. Rb8+ Kc7 62. Na6+ Kc6 63. Ke5 Kd7 64. Kd5 Ke7 65. Nc5 Kf6 66. Rb7 Kg6 67. Ke5 Kh5 68. Kf5 Kh6 69. Ra7 Kh5 70. Rh7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baseline:principles"]
+[Black "moonshotai/kimi-k3.1-pro"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. c4 c5 2. Nf3 Nc6 3. Nc3 a5 4. a4 Ra6 5. Ra3 Ra7 6. Nd5 Nh6 7. Rd3 Ra6 8. e4 Ra7 9. Be2 Ra6 10. O-O Ra7 11. h4 Ra6 12. b3 Ra7 13. Ba3 b5 14. axb5 Bb7 15. Bxc5 a4 16. Re1 Ra5 17. Kf1 axb3 18. Rxb3 Ra2 19. Rd3 Rxd2 20. Nxd2 Ba8 21. f4 Na5 22. Bd4 Nxc4 23. Nxc4 Bb7 24. Ne5 Ba8 25. Qd2 Bb7 26. Qe3 Ba8 27. Kf2 Bb7 28. Kf3 Ba8 29. g3 Bb7 30. Red1 Ba8 31. R1d2 Bb7 32. h5 Ba8 33. Rc2 Bb7 34. Rc4 Ba8 35. Rc5 Bb7 36. Rcc3 Ba8 37. Rc4 Bb7 38. Rc5 Ba8 39. Rcc3 Bb7 40. Rb3 Ba8 41. Rb4 Bb7 42. Ra4 Ba8 43. Raa3 Bb7 44. Ra2 Ba8 45. Rad2 Bb7 46. Rc2 Ba8 47. Rb2 Bb7 48. Rb4 Ba8 49. Ra4 Bb7 50. Raa3 Ba8 51. Rab3 Bb7 52. Rb2 Ba8 53. Ra2 Bb7 54. Ra7 Ba8 55. Ra6 Bb7 56. Rc3 Bxa6 57. bxa6 Qa5 58. Rc4 Qxa6 59. Bd3 Qxc4 60. Bxc4 e6 61. Bd3 exd5 62. exd5 Ba3 63. Ke4 f5+ 64. Kf3 Bb4 65. Bc4 Ba5 66. Bd3 O-O 67. Nxd7 Bb4 68. Ne5 Ba3 69. Bc4 Bb4 70. Qd3 Ba5 71. Ke3 Bb4 72. Bb5 Ng4+ 73. Ke2 Nxe5 74. fxe5 f4 75. e6 Ba5 76. Kf3 Be1 77. Ke4 Bxg3 78. Ke5 Rd8 79. Qa3 f3+ 80. Kf5 Rxd5+ 81. Ke4 Rxb5 82. Kxf3 Rxh5 83. Kxg3 Rg5+ 84. Kf4 h6 85. Qa8+ Kh7 86. Qe8 Rf5+ 87. Kxf5 h5 88. Qxh5+ Kg8 89. Bc5 g5 90. Kxg5 Kg7 91. Ba3 Kg8 92. Kh6 Kh8 93. Qe8# 1-0

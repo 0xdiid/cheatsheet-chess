@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cheat Sheet: which model writes the best chess notes?</title>
+<meta name="description" content="A benchmark where AI models write a one-page chess procedure and a fixed, limited player follows it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♞</text></svg>">
+<link rel="stylesheet" href="sheet.css">
+
+<nav class="crumbs"><a href="index.html">Cheat Sheet</a> <a href="#benchmark">Benchmark</a> <a href="#open">Tournament</a> <a href="games/index.html">Featured games</a></nav>
+<header class="top">
+  <div>
+    <h1>Cheat Sheet</h1>
+    <p class="lede">Notes at the board are against the rules of chess. We asked <span id="n-models"></span> AI models to write the notes anyway.</p>
+    <p>Each model writes a one-page procedure, at most 1,200 words. A fixed, deliberately limited player then follows it move by move. No engine and no model is in the loop once play starts, so the score measures how much chess the model managed to put on the page.</p>
+  </div>
+  <div class="exhibit">
+    <aside class="note" id="excerpt" aria-label="Excerpt from the top-scoring cheat sheet"></aside>
+    <a class="mate" id="hero-board"></a>
+  </div>
+</header>
+
+<main>
+  <section id="benchmark">
+    <h2>Benchmark</h2>
+    <p class="about">Every model writes three cheat sheets from scratch. Each one plays 152 games against four fixed opponents plus a set of tactics positions. The score is the mean of the three; the dots show each attempt, and each links to the sheet itself.</p>
+    <div class="scroll"><table id="board"></table></div>
+    <p class="key"><span class="tick"></span> A hand-written reference sheet scores <b id="ref"></b>.</p>
+  </section>
+
+  <section id="open">
+    <h2>The Cheat Sheet Open</h2>
+    <p class="about">Head to head. Every sheet plays every other model's sheets with both colours, <span id="n-games"></span> games in all. A win is 3 points and a draw is 1. A level match goes to the side with more wins, then to the side with more material left in the drawn games.</p>
+    <h3>The knockout</h3>
+    <p class="about">Seeded by benchmark score, 1 against 16 and so on. Each tie is the match those two models played in the round robin below, so the bracket needed no extra games. Select a tie to see its featured game.</p>
+    <div class="scroll"><div class="bracket" id="bracket"></div></div>
+    <h3>The full round robin</h3>
+    <p class="about">All 18 entrants, including two hand-written sheets, ranked by matches won.</p>
+    <div class="scroll"><table id="standings"></table></div>
+    <h3>Featured games</h3>
+    <p class="about">One game from each pairing, picked by a fixed rule that favours wins from behind, late sacrifices, swings in material and long fights. Material is counted in pawns: knight and bishop 3, rook 5, queen 9.</p>
+    <div class="scroll"><table class="games" id="featured"></table></div>
+    <p><a href="games/index.html">See the featured game from all <span id="n-matches"></span> pairings</a></p>
+    <h3>Every match</h3>
+    <p class="about">Rows are scored against columns: the number is the row's share of the points in that match. Select a cell to see the games.</p>
+    <div class="scroll"><table id="cross"></table></div>
+    <div id="match" hidden></div>
+  </section>
+
+  <section id="caveats">
+    <h2>Reading the numbers</h2>
+    <ul>
+      <li>The same model writes a different sheet each time. Where two models' dots overlap, the benchmark does not separate them.</li>
+      <li>The benchmark score and the tournament are separate. Tournament results depend on who else entered; the benchmark opponents never change.</li>
+      <li>The score is not an Elo rating, and it says nothing about how well a person could follow a sheet.</li>
+      <li>Two entrants are hand-written sheets, included as fixed reference points.</li>
+    </ul>
+    <p>Full data: <a href="results.json">results.json</a>. Protocol <span id="protocol"></span>. Code and method on <a href="https://github.com/0xdiid/cheatsheet-chess">GitHub</a>.</p>
+  </section>
+</main>
+
+<script>
+const D = /*DATA*/;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const short = (n) => n.replace("baseline:", "hand-written ").replace(/^[^/]+\//, "").replace(/:free$/, "");
+const pct = (x) => Math.round(100 * x) + "%";
+
+$("n-models").textContent = D.models.length;
+$("n-games").textContent = D.games.toLocaleString("en");
+$("ref").textContent = D.reference_score.toFixed(1);
+$("protocol").textContent = D.protocol;
+
+// Benchmark table: one strip per model with a dot per attempt on a 0 to 100 axis.
+$("board").innerHTML =
+  "<thead><tr><th></th><th>Model</th><th class=num>Score</th><th>Three attempts, 0 to 100</th><th class=num>Games</th><th class=num>Winning endgames</th><th class=num>Tactics</th></tr></thead><tbody>" +
+  D.models.map((m, i) => {
+    const dots = m.trials.map((t) => t.sheet
+      ? `<a class=dot style="left:${t.score}%" href="${t.sheet}" title="Attempt ${t.trial}: ${t.score.toFixed(1)}. Read this sheet"><span>${t.score.toFixed(0)}</span></a>`
+      : `<span class="dot void" style="left:0%" title="Attempt ${t.trial}: no valid sheet"></span>`).join("");
+    return `<tr><td class=num>${i + 1}</td><th scope=row>${esc(short(m.model))}<small>${esc(m.model.split("/")[0])}</small></th>
+      <td class="num big">${m.score.toFixed(1)}<small>&plusmn;${m.spread.toFixed(1)}</small></td>
+      <td><div class=strip><i class=tick style="left:${D.reference_score}%"></i>${dots}</div></td>
+      <td class=num>${pct(m.arena)}</td><td class=num>${pct(m.conversion)}</td><td class=num>${pct(m.tactics)}</td></tr>`;
+  }).join("") + "</tbody>";
+
+$("standings").innerHTML =
+  "<thead><tr><th></th><th>Entrant</th><th class=num>Matches won</th><th class=num>Lost</th><th class=num>Game points</th></tr></thead><tbody>" +
+  D.standings.map((r, i) => `<tr><td class=num>${i + 1}</td><th scope=row>${esc(short(r.name))}</th>
+    <td class="num big">${r.matches_won}${r.matches_drawn ? " <small>+" + r.matches_drawn + " drawn</small>" : ""}</td>
+    <td class=num>${r.matches_lost}</td><td class=num>${r.game_percent.toFixed(1)}%</td></tr>`).join("") + "</tbody>";
+
+// Knockout bracket: one column per round, ties spaced so each sits between the two that feed it.
+const roundNames = (n) => ["Final", "Semi-finals", "Quarter-finals"][n] || `Round of ${2 ** (n + 1)}`;
+const champion = D.knockout.length ? D.knockout.at(-1)[0].winner : null;
+$("bracket").innerHTML = D.knockout.map((ties, r) => `<div class=round><h4>${roundNames(D.knockout.length - 1 - r)}</h4><div class=ties>` +
+  ties.map((t) => `<a class=tie href="${t.page}">` + t.players.map((p) =>
+    `<span class="side ${p.name === t.winner ? "through" : "out"}"><small>${p.seed}</small><b>${esc(short(p.name))}</b><i>${p.points}</i></span>`).join("") + "</a>").join("") +
+  "</div></div>").join("") + (champion ? `<div class="round crown"><h4>Champion</h4><div class=ties><p><span aria-hidden=true>♚\ufe0e</span>${esc(short(champion))}</p></div></div>` : "");
+
+$("hero-board").href = D.hero.page;
+$("hero-board").innerHTML = D.hero.board + `<span>${esc(D.hero.caption)}. See the game</span>`;
+
+// Crosstable in standings order.
+const order = D.standings.map((r) => r.name);
+const find = (a, b) => D.matches.find((m) => m.players.includes(a) && m.players.includes(b));
+$("cross").innerHTML =
+  "<thead><tr><th></th>" + order.map((n, i) => `<th class=col title="${esc(n)}">${i + 1}</th>`).join("") + "</tr></thead><tbody>" +
+  order.map((a, i) => `<tr><th scope=row><span class=rank>${i + 1}</span> ${esc(short(a))}</th>` + order.map((b) => {
+    if (a === b) return "<td class=self></td>";
+    const m = find(a, b), mine = m.score[a].points, total = mine + m.score[b].points;
+    const state = m.winner === a ? "won" : m.winner === b ? "lost" : "level";
+    return `<td class=${state}><button data-a="${esc(a)}" data-b="${esc(b)}" aria-label="${esc(short(a))} against ${esc(short(b))}: ${state}, ${mine} of ${total} points">${Math.round(100 * mine / total)}</button></td>`;
+  }).join("") + "</tr>").join("") + "</tbody>";
+
+const reasons = { checkmate: "checkmate", threefold_repetition: "repetition", fifty_moves: "50-move rule", move_limit: "move limit", insufficient_material: "bare kings", stalemate: "stalemate", forfeit: "no playable move" };
+
+const lichess = (moves) => "https://lichess.org/analysis/pgn/" + encodeURIComponent(moves.replace(/\s+/g, " ").trim()).replace(/%20/g, "_");
+const outcome = (r) => r.replace("1/2-1/2", "&frac12;-&frac12;");
+const gameRow = (g) => `<tr><td><b class="tag ${g.tag.toLowerCase()}">${g.tag}</b></td>
+  <td>${esc(short(g.white))} <small>sheet ${g.white_sheet}</small></td><td>${esc(short(g.black))} <small>sheet ${g.black_sheet}</small></td>
+  <td class=num>${outcome(g.result)}</td><td>${g.result === "0-1" ? "Black" : g.result === "1-0" ? "White" : "Game"} ${esc(g.line)}</td>
+  <td><a href="${g.page}">See the key moves</a></td></tr>`;
+const picks = D.matches.map((m) => m.featured).sort((a, b) => b.interest - a.interest);
+const head = "<thead><tr><th></th><th>White</th><th>Black</th><th class=num>Result</th><th>What happened</th><th></th></tr></thead><tbody>";
+$("n-matches").textContent = picks.length;
+$("featured").innerHTML = head + picks.slice(0, 12).map(gameRow).join("") + "</tbody>";
+
+$("cross").addEventListener("click", async (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const m = find(b.dataset.a, b.dataset.b), [p, q] = [b.dataset.a, b.dataset.b], box = $("match");
+  const why = { points: "on points", wins: "on wins after a level score", drawn_material: "on material in the drawn games after a level score and equal wins", drawn: "" }[m.decided_by];
+  box.hidden = false;
+  box.innerHTML = `<h3>${esc(short(p))} ${m.score[p].points} : ${m.score[q].points} ${esc(short(q))}</h3>
+    <p class=about>${m.winner ? esc(short(m.winner)) + " won " + why + "." : "Drawn match."} ${m.games} games. <a href="${m.pgn}" download>Download the PGN</a></p>
+    <div class=scroll><table class=games><tbody>${gameRow(m.featured)}</tbody></table></div><p>Loading games.</p>`;
+  box.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+  try {
+    const text = await (await fetch(m.pgn)).text();
+    const rows = text.split(/\n\n(?=\[Event )/).map((g) => {
+      const tag = (k) => (g.match(new RegExp("\\[" + k + ' "([^"]*)"')) || [])[1] || "";
+      const moves = g.split("\n\n").pop().replace(/\s(1-0|0-1|1\/2-1\/2|\*)\s*$/, "");
+      const n = (moves.match(/\d+\./g) || []).length;
+      return `<tr><td>${esc(short(tag("White")))} <small>sheet ${tag("WhiteSheet")}</small></td><td>${esc(short(tag("Black")))} <small>sheet ${tag("BlackSheet")}</small></td>
+        <td class=num>${tag("Result").replace("1/2-1/2", "&frac12;-&frac12;")}</td><td>${reasons[tag("Termination")] || tag("Termination")}</td><td class=num>${n}</td>
+        <td><a href="${lichess(moves)}" target=_blank rel=noopener>Replay on Lichess</a></td></tr>`;
+    });
+    box.lastElementChild.outerHTML = `<div class=scroll><table class=games><thead><tr><th>White</th><th>Black</th><th class=num>Result</th><th>Ended by</th><th class=num>Moves</th><th></th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+  } catch (err) {
+    box.lastElementChild.textContent = "The games could not be loaded. Download the PGN above to view them.";
+  }
+});
+
+// Hero: the opening rules of the best single sheet, fetched so the page shows real output.
+(async () => {
+  const best = D.models.flatMap((m) => m.trials.filter((t) => t.sheet).map((t) => ({ ...t, model: m.model }))).sort((a, b) => b.score - a.score)[0];
+  try {
+    const doc = new DOMParser().parseFromString(await (await fetch(best.sheet)).text(), "text/html");
+    const rules = [...doc.querySelectorAll(".ladder .rule")].slice(0, 4);
+    $("excerpt").innerHTML = `<h2>${esc(doc.querySelector("h1").textContent)}</h2>` + rules.map((r, i) => `<p>${i + 1}. <b>${r.querySelector("h3").textContent}.</b> ${r.querySelector("p").innerHTML}</p>`).join("") +
+      `<p class=by>The opening rules of the best single sheet, by ${esc(short(best.model))} (${best.score.toFixed(1)}). <a href="${best.sheet}">Read all of it</a></p>`;
+  } catch (err) { $("excerpt").remove(); }
+})();
+</script>
+</html>
