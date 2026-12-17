@@ -82,7 +82,9 @@ def prompt(settings=DEFAULTS):
         f"Selection: {AUTHOR_SPEC['selection']}\n"
         f"Score specification: {json.dumps(benchmark.SCORE_SPEC)}\n"
         f"Limits: {settings.model_dump_json()}. The playing card (not the common teaching/accounting appendices) must fit guide_words. "
-        "Use at most one or two calculations unless the extra procedure earns its reading cost. Default limits are provisional classical-work allowances, not human seconds.\n\n"
+        + ("This tier allows no calculations: leave calculations empty and use only first and rank rules. The card fits about five short rules. "
+           if settings.calculations == 0 else "Use at most one or two calculations unless the extra procedure earns its reading cost. ") +
+        "Default limits are provisional classical-work allowances, not human seconds.\n\n"
         f"Shared vocabulary: {json.dumps(CATALOG)}\n\n"
         f"Syntax illustration only (deliberately weak; a copy of it or of a published baseline does not score): {json.dumps(SYNTAX_EXAMPLE)}\n\n"
         f"Public development protocol: {json.dumps(fixtures.protocol('development'))}\n\n"
@@ -154,8 +156,7 @@ def generate(plan, gateway, out, settings=DEFAULTS, *, progress=None):
                         try:
                             candidate = Constitution.model_validate(parsed)
                             size = guide.complexity(candidate, settings)
-                            if size["guide_words"] > settings.guide_words:
-                                raise ValueError(f"playing card has {size['guide_words']} words, limit {settings.guide_words}")
+                            guide.check_limits(candidate, size, settings)
                         except ValueError as exc:
                             candidate = None
                             row.update(outcome="validation_error", error=validation_error(exc))

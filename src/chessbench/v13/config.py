@@ -8,6 +8,7 @@ from .policy import Strict
 class Settings(Strict):
     protocol: str = "classical-constitution-1.6"
     guide_words: int = Field(default=1200, ge=100, le=4000)
+    calculations: int = Field(default=4, ge=0, le=4)
     work_per_move: int = Field(default=60000, ge=100, le=200000)
     imagined_positions: int = Field(default=1024, ge=8, le=4096)
     move_timeout: float = Field(default=10.0, gt=0, le=60)
@@ -17,6 +18,8 @@ class Settings(Strict):
 
 
 DEFAULTS = Settings()
+# Shallow tier: a short card with no lookahead, the size of the principles baseline.
+SHALLOW = Settings(protocol="classical-constitution-1.6-shallow", guide_words=300, calculations=0)
 AUTHOR_ROUNDS = 8
 REPAIRS_PER_ROUND = 1
 MAX_TOKENS = 16384

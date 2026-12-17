@@ -15,7 +15,7 @@ import chess
 
 from . import author, benchmark, fixtures, guide, study
 from .baselines import baseline
-from .config import DEFAULTS, TRIALS
+from .config import DEFAULTS, SHALLOW, TRIALS
 from .policy import Constitution, load
 from .provider import Gateway, ProviderError
 from .records import digest, environment, freeze_manifest, interval, read_sealed, seal, verify_source, write_json, SourceDrift
@@ -51,7 +51,8 @@ def local_policy(target):
 
 
 def settings_for(args):
-    return DEFAULTS.model_copy(update={"games_per_opponent": 2, "max_plies": 60}) if getattr(args, "quick", False) else DEFAULTS
+    base = SHALLOW if getattr(args, "shallow", False) else DEFAULTS
+    return base.model_copy(update={"games_per_opponent": 2, "max_plies": 60}) if getattr(args, "quick", False) else base
 
 
 def output_root(args):
@@ -210,8 +211,10 @@ def evaluate_targets(args):
         # deterministic, and cached once per protocol/settings combination.
         control = None
         if any(row["status"] == "complete" for row in rows):
-            existing = next((r for r in attempts if r["status"] == "complete" and local_policy(r["model"]) == baseline("reference")), None)
-            control = existing["score"] if existing else benchmark.run(baseline("reference"), root / "controls" / identity, settings, progress=progress,
+            # The reference sheet calculates, so the shallow tier is anchored on the principles sheet.
+            anchor = baseline("reference" if settings.calculations else "principles")
+            existing = next((r for r in attempts if r["status"] == "complete" and local_policy(r["model"]) == anchor), None)
+            control = existing["score"] if existing else benchmark.run(anchor, root / "controls" / identity, settings, progress=progress,
                                     provenance={"author": "published shared-vocabulary reference"})["score"]["value"]
         data = {"version": "1.6", "fingerprint": manifest["fingerprint"], "protocol_id": identity,
                 "default_protocol": settings == DEFAULTS, "trials": args.trials, "results": rows, "attempts": attempts,
@@ -262,6 +265,7 @@ def main(argv=None):
         p.add_argument("--out", "--runs-dir", "--workdir", type=Path, default=Path("runs/v1_6"))
         p.add_argument("--trials", "-n", type=positive, default=TRIALS)
         p.add_argument("--fresh", action="store_true", help="start a fresh run; default resumes matching checkpoints")
+        p.add_argument("--shallow", action="store_true", help="shallow tier: 300-word card, no calculations; scored separately")
         p.add_argument("--quick", action="store_true", help="small CUSTOM integration check; not the default benchmark score")
         p.set_defaults(func=evaluate_targets)
     p = sub.add_parser("build", help="write a playing card, learning guide, illustrated examples and execution contract")

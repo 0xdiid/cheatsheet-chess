@@ -54,7 +54,7 @@ def sheet_page(entry, policy, usage, games):
     others = [e for e in entry["siblings"] if e["sheet"] and e["trial"] != entry["trial"]]
     fine = "".join("<ul class=fine>" + "".join(f"<li>{inline(l[2:])}</li>" for l in b.splitlines()) + "</ul>" if b.startswith("- ")
                    else f"<p class=fine>{inline(b)}</p>" for b in rest)
-    body = (f"<p class=meta>Written by <b>{esc(entry['model'])}</b>, attempt {entry['trial']} of 3</p><h1>{esc(policy.name)}</h1>"
+    body = (f"<p class=meta>Written by <b>{esc(entry['model'])}</b>, attempt {entry['trial']} of 3{", shallow tier (300 words, no look-ahead)" if entry["tier"] else ""}</p><h1>{esc(policy.name)}</h1>"
             f"<dl class=facts><div><dt>Benchmark score</dt><dd>{entry['score']:.1f}</dd></div>"
             + "".join(f"<div><dt>{label}</dt><dd>{entry['components'][k]:.0%}</dd></div>" for k, label in
                       (("arena", "Games"), ("conversion", "Winning endgames"), ("tactics", "Tactics")))
@@ -185,29 +185,38 @@ def knockout(seeds, matches):
     return rounds
 
 
-def main(comparison, tournament, out="docs"):
+def main(comparison, tournament, out="docs", shallow=None):
     out, tournament = Path(out), Path(tournament)
     report = json.loads(Path(comparison).read_text())
     for folder in ("sheets", "matches", "games"):
         shutil.rmtree(out / folder, ignore_errors=True); (out / folder).mkdir(parents=True)
-    models, entries = [], []
+    entries = []
     sheets = {(f"baseline:{n}", 1): (baseline(n), None) for n in ("reference", "principles")}
-    for row in report["results"]:
-        trials = []
-        for path in map(Path, row["paths"]):
-            result = json.loads((path / "result.json").read_text())
-            card, link = path / "author/selected/guide.md", None
-            if result["score"] and card.exists():
-                link = f"sheets/{slug(row['model'])}-{result['trial']}.html"
-                policy = load(card.with_name("constitution.json"))
-                sheets[row["model"], result["trial"]] = (policy, link)
-                shutil.copy(card.with_name("constitution.json"), out / link.replace(".html", ".json"))
-                run = json.loads((path / "evaluation/report.json").read_text())
-                entries.append(({"model": row["model"], "trial": result["trial"], "score": result["score"], "sheet": link, "card": card.read_text(),
-                                 "components": result["components"], "siblings": trials}, policy, run["execution"]["rule_usage"]))
-            trials.append({"trial": result["trial"], "score": result["score"], "sheet": link})
-        models.append({"model": row["model"], "score": row["score"], "spread": row["spread"], "cost": row["known_cost"],
-                       "trials": trials, **{k: row["components"][k] for k in ("arena", "conversion", "tactics")}})
+
+    def gather(report, tier=""):
+        models = []
+        for row in report["results"]:
+            trials = []
+            for path in map(Path, row["paths"]):
+                result = json.loads((path / "result.json").read_text())
+                card, link = path / "author/selected/guide.md", None
+                if result["score"] and card.exists():
+                    link = f"sheets/{tier}{slug(row['model'])}-{result['trial']}.html"
+                    policy = load(card.with_name("constitution.json"))
+                    if not tier: sheets[row["model"], result["trial"]] = (policy, link)
+                    shutil.copy(card.with_name("constitution.json"), out / link.replace(".html", ".json"))
+                    run = json.loads((path / "evaluation/report.json").read_text())
+                    entries.append(({"model": row["model"], "trial": result["trial"], "score": result["score"], "sheet": link, "card": card.read_text(),
+                                     "components": result["components"], "siblings": trials, "tier": tier}, policy, run["execution"]["rule_usage"]))
+                trials.append({"trial": result["trial"], "score": result["score"], "sheet": link})
+            models.append({"model": row["model"], "score": row["score"], "spread": row["spread"], "cost": row["known_cost"],
+                           "trials": trials, **{k: row["components"][k] for k in ("arena", "conversion", "tactics")}})
+        return sorted(models, key=lambda m: -m["score"])
+
+    models = gather(report)
+    lite = gather(json.loads(Path(shallow).read_text()), "shallow-") if shallow else []
+    standard = {m["model"]: m["score"] for m in models}
+    for m in lite: m["standard"] = standard.get(m["model"])
     played, finals = json.loads((tournament / "tournament.json").read_text()), {}
     for match in played["matches"]:
         shutil.copy(tournament / match["pgn"], out / match["pgn"])
@@ -219,7 +228,7 @@ def main(comparison, tournament, out="docs"):
     picks = sorted((m["featured"] for m in played["matches"]), key=lambda g: -g["interest"])
     for entry, policy, usage in entries:
         me = (entry["model"], entry["trial"])
-        mine = [g for g in picks if me in ((g["white"], g["white_sheet"]), (g["black"], g["black_sheet"]))]
+        mine = [] if entry["tier"] else [g for g in picks if me in ((g["white"], g["white_sheet"]), (g["black"], g["black_sheet"]))]
         (out / entry["sheet"]).write_text(sheet_page(entry, policy, usage, mine[:8]))
     rows = "".join(f"<tr><td><b class='tag {g['tag'].lower()}'>{g['tag']}</b></td><td><a href=../{g['page']}>{esc(short(g['white']))} against {esc(short(g['black']))}</a></td>"
                    f"<td class=num>{g['result'].replace('1/2-1/2', '&frac12;-&frac12;')}</td><td>{'Black' if g['result'] == '0-1' else 'White' if g['result'] == '1-0' else 'Game'} {esc(g['line'])}</td></tr>" for g in picks)
@@ -233,6 +242,7 @@ def main(comparison, tournament, out="docs"):
     ranked = [m["model"] for m in sorted(models, key=lambda m: -m["score"])]
     data = {"hero": hero, "knockout": knockout(ranked[:1 << (len(ranked).bit_length() - 1)], played["matches"]), "protocol": report["version"], "reference_score": report["reference_score"],
             "models": sorted(models, key=lambda m: -m["score"]), "scoring": played["scoring"],
+            "shallow": lite, "shallow_reference": json.loads(Path(shallow).read_text())["reference_score"] if shallow else None,
             "standings": played["standings"], "matches": played["matches"], "games": len(played["games"])}
     (out / "results.json").write_text(json.dumps(data, indent=1))
     (out / "index.html").write_text((HERE / "site_template.html").read_text().replace("/*DATA*/", json.dumps(data).replace("</", "<\\/")))

@@ -794,6 +794,387 @@
   }
  ],
  "scoring": "Games: 3 win, 1 draw, 0 loss. A match goes to game points, then wins, then material left in drawn games. Standings: 1 per match won, 0.5 per drawn match, ties by share of game points.",
+ "shallow": [
+  {
+   "model": "openai/gpt-6.2-sol",
+   "score": 68.238,
+   "spread": 2.394569063526881,
+   "cost": 0.4334381,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 66.849,
+     "sheet": "sheets/shallow-openai-gpt-6.2-sol-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 71.003,
+     "sheet": "sheets/shallow-openai-gpt-6.2-sol-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 66.862,
+     "sheet": "sheets/shallow-openai-gpt-6.2-sol-3.html"
+    }
+   ],
+   "arena": 0.5859375,
+   "conversion": 0.8611111111111112,
+   "tactics": 1.0,
+   "standard": 66.586
+  },
+  {
+   "model": "google/gemini-4-argon",
+   "score": 65.482,
+   "spread": 3.2875192775100173,
+   "cost": 0.8053345999999999,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 62.201,
+     "sheet": "sheets/shallow-google-gemini-4-argon-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 65.469,
+     "sheet": "sheets/shallow-google-gemini-4-argon-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 68.776,
+     "sheet": "sheets/shallow-google-gemini-4-argon-3.html"
+    }
+   ],
+   "arena": 0.56640625,
+   "conversion": 0.8194444444444443,
+   "tactics": 0.9444444444444445,
+   "standard": 78.09466666666667
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "score": 65.48166666666667,
+   "spread": 2.696787780551765,
+   "cost": 1.7235471,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 68.49,
+     "sheet": "sheets/shallow-google-gemini-4-neon-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 63.281,
+     "sheet": "sheets/shallow-google-gemini-4-neon-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 64.674,
+     "sheet": "sheets/shallow-google-gemini-4-neon-3.html"
+    }
+   ],
+   "arena": 0.56640625,
+   "conversion": 0.7916666666666666,
+   "tactics": 1.0,
+   "standard": 76.80433333333333
+  },
+  {
+   "model": "openai/gpt-6.3-astra",
+   "score": 65.46033333333334,
+   "spread": 1.3865050787261284,
+   "cost": 1.3050036,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 65.456,
+     "sheet": "sheets/shallow-openai-gpt-6.3-astra-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 64.076,
+     "sheet": "sheets/shallow-openai-gpt-6.3-astra-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 66.849,
+     "sheet": "sheets/shallow-openai-gpt-6.3-astra-3.html"
+    }
+   ],
+   "arena": 0.5859375,
+   "conversion": 0.7222222222222222,
+   "tactics": 1.0,
+   "standard": 75.71633333333334
+  },
+  {
+   "model": "x-ai/grok-4.7",
+   "score": 61.90533333333334,
+   "spread": 10.482699143509429,
+   "cost": 0.869143,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 53.268,
+     "sheet": "sheets/shallow-x-ai-grok-4.7-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 73.568,
+     "sheet": "sheets/shallow-x-ai-grok-4.7-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 58.88,
+     "sheet": "sheets/shallow-x-ai-grok-4.7-3.html"
+    }
+   ],
+   "arena": 0.53515625,
+   "conversion": 0.7638888888888888,
+   "tactics": 0.9166666666666666,
+   "standard": 66.34333333333333
+  },
+  {
+   "model": "z-ai/glm-5.4",
+   "score": 61.654333333333334,
+   "spread": 1.5331697014138193,
+   "cost": 0.51328396,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 62.591,
+     "sheet": "sheets/shallow-z-ai-glm-5.4-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 59.885,
+     "sheet": "sheets/shallow-z-ai-glm-5.4-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 62.487,
+     "sheet": "sheets/shallow-z-ai-glm-5.4-3.html"
+    }
+   ],
+   "arena": 0.51953125,
+   "conversion": 0.8333333333333334,
+   "tactics": 0.875,
+   "standard": 49.031666666666666
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "score": 59.72133333333333,
+   "spread": 1.2433407953306004,
+   "cost": 0.036459945,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 58.997,
+     "sheet": "sheets/shallow-openai-gpt-6-luna-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 61.157,
+     "sheet": "sheets/shallow-openai-gpt-6-luna-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 59.01,
+     "sheet": "sheets/shallow-openai-gpt-6-luna-3.html"
+    }
+   ],
+   "arena": 0.5377604166666666,
+   "conversion": 0.625,
+   "tactics": 0.9583333333333334,
+   "standard": 48.59966666666667
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "score": 58.27700000000001,
+   "spread": 9.52318791161867,
+   "cost": 0.209303802,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 62.839,
+     "sheet": "sheets/shallow-deepseek-deepseek-v4.1-flash-1214-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 47.331,
+     "sheet": "sheets/shallow-deepseek-deepseek-v4.1-flash-1214-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 64.661,
+     "sheet": "sheets/shallow-deepseek-deepseek-v4.1-flash-1214-3.html"
+    }
+   ],
+   "arena": 0.5091145833333334,
+   "conversion": 0.6944444444444443,
+   "tactics": 0.875,
+   "standard": 61.440999999999995
+  },
+  {
+   "model": "minimax/minimax-m4",
+   "score": 57.977666666666664,
+   "spread": 4.024928487977559,
+   "cost": 0.48607670000000003,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 53.737,
+     "sheet": "sheets/shallow-minimax-minimax-m4-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 58.451,
+     "sheet": "sheets/shallow-minimax-minimax-m4-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 61.745,
+     "sheet": "sheets/shallow-minimax-minimax-m4-3.html"
+    }
+   ],
+   "arena": 0.5286458333333334,
+   "conversion": 0.5694444444444444,
+   "tactics": 0.9583333333333334,
+   "standard": 41.231
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "score": 57.135333333333335,
+   "spread": 7.068698064943312,
+   "cost": 0.0804687,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 61.745,
+     "sheet": "sheets/shallow-anthropic-claude-haiku-5.5-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 48.997,
+     "sheet": "sheets/shallow-anthropic-claude-haiku-5.5-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 60.664,
+     "sheet": "sheets/shallow-anthropic-claude-haiku-5.5-3.html"
+    }
+   ],
+   "arena": 0.4947916666666667,
+   "conversion": 0.6666666666666666,
+   "tactics": 0.9166666666666666,
+   "standard": 58.324666666666666
+  },
+  {
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "score": 55.464333333333336,
+   "spread": 2.1451839858933615,
+   "cost": 0,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 53.49,
+     "sheet": "sheets/shallow-nvidia-nemotron-3-ultra-550b-a55b-free-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 57.747,
+     "sheet": "sheets/shallow-nvidia-nemotron-3-ultra-550b-a55b-free-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 55.156,
+     "sheet": "sheets/shallow-nvidia-nemotron-3-ultra-550b-a55b-free-3.html"
+    }
+   ],
+   "arena": 0.5403645833333334,
+   "conversion": 0.4305555555555556,
+   "tactics": 0.9027777777777777,
+   "standard": 25.502333333333336
+  },
+  {
+   "model": "z-ai/glm-5.3-flash",
+   "score": 39.506,
+   "spread": 18.419652303993146,
+   "cost": 0.07384244,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 59.661,
+     "sheet": "sheets/shallow-z-ai-glm-5.3-flash-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 23.545,
+     "sheet": "sheets/shallow-z-ai-glm-5.3-flash-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 35.312,
+     "sheet": "sheets/shallow-z-ai-glm-5.3-flash-3.html"
+    }
+   ],
+   "arena": 0.3307291666666667,
+   "conversion": 0.4583333333333333,
+   "tactics": 0.7222222222222223,
+   "standard": 50.07866666666666
+  },
+  {
+   "model": "qwen/qwen4-max",
+   "score": 39.19266666666667,
+   "spread": 34.2950014044807,
+   "cost": 1.363524645,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 0,
+     "sheet": null
+    },
+    {
+     "trial": 2,
+     "score": 53.88,
+     "sheet": "sheets/shallow-qwen-qwen4-max-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 63.698,
+     "sheet": "sheets/shallow-qwen-qwen4-max-3.html"
+    }
+   ],
+   "arena": 0.52734375,
+   "conversion": 0.6458333333333333,
+   "tactics": 0.8958333333333334,
+   "standard": 72.41233333333334
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "score": 34.60966666666667,
+   "spread": 19.415144226436574,
+   "cost": 0.06910734,
+   "trials": [
+    {
+     "trial": 1,
+     "score": 12.227,
+     "sheet": "sheets/shallow-qwen-qwen4-35b-a3b-1.html"
+    },
+    {
+     "trial": 2,
+     "score": 46.901,
+     "sheet": "sheets/shallow-qwen-qwen4-35b-a3b-2.html"
+    },
+    {
+     "trial": 3,
+     "score": 44.701,
+     "sheet": "sheets/shallow-qwen-qwen4-35b-a3b-3.html"
+    }
+   ],
+   "arena": 0.3932291666666667,
+   "conversion": 0.027777777777777776,
+   "tactics": 0.6527777777777778,
+   "standard": 50.866666666666674
+  }
+ ],
+ "shallow_reference": 54.609,
  "standings": [
   {
    "name": "google/gemini-4-argon",

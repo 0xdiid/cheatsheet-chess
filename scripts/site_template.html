@@ -26,11 +26,16 @@
   <section id="benchmark">
     <h2>Benchmark</h2>
     <p class="about">Every model writes three cheat sheets from scratch. Each one plays 152 games against four fixed opponents plus a set of tactics positions. The score is the mean of the three; the dots show each attempt, and each links to the sheet itself. Select a column heading to sort.</p>
+    <div class="tabs" role="tablist" aria-label="Benchmark tier" id="tiers">
+      <button role="tab" data-tier="standard" aria-selected="true">Standard</button>
+      <button role="tab" id="shallow" data-tier="shallow" aria-selected="false">Shallow</button>
+    </div>
+    <p class="about" id="tier-note" hidden>The shallow tier: a 300-word sheet, about five rules, and no look-ahead at all. Same opponents and games as the standard tier. <span id="n-shallow"></span> models have run it so far; the last column is the same model's standard score.</p>
     <div class="scroll"><table id="board"></table></div>
-    <p class="key"><span class="tick"></span> A hand-written reference sheet scores <b id="ref"></b>.</p>
+    <p class="key"><span class="tick"></span> <span id="ref-label"></span> scores <b id="ref"></b>.</p>
     <p class="about">Setup: each model ran at the lowest reasoning setting it offers, with temperature 0.2 where the provider accepts one. Cost is what the three attempts cost through OpenRouter.</p>
     <h3>Score against cost</h3>
-    <p class="about">Up and to the left is better. The line joins the models that nothing cheaper beats. The cost axis is stretched so the cheap models are not squashed together.</p>
+    <p class="about">Standard tier. Up and to the left is better. The line joins the models that nothing cheaper beats. The cost axis is stretched so the cheap models are not squashed together.</p>
     <div class="scroll"><div id="value"></div></div>
   </section>
 
@@ -74,17 +79,22 @@ const pct = (x) => Math.round(100 * x) + "%";
 
 $("n-models").textContent = D.models.length;
 $("n-games").textContent = D.games.toLocaleString("en");
-$("ref").textContent = D.reference_score.toFixed(1);
 $("protocol").textContent = D.protocol;
 
 // Benchmark table: one strip per model with a dot per attempt on a 0 to 100 axis.
 const money = (c) => c ? "$" + c.toFixed(2) : "free";
-D.models.forEach((m, i) => { m.rank = i + 1; });
-const cols = [["model", "Model"], ["score", "Score"], [null, "Three attempts, 0 to 100"], ["arena", "Games"], ["conversion", "Winning endgames"], ["tactics", "Tactics"], ["cost", "Cost"]];
+for (const set of [D.models, D.shallow]) set.forEach((m, i) => { m.rank = i + 1; });
+let tier = "standard";
+const baseCols = [["model", "Model"], ["score", "Score"], [null, "Three attempts, 0 to 100"], ["arena", "Games"], ["conversion", "Winning endgames"], ["tactics", "Tactics"], ["cost", "Cost"]];
 let sort = { key: "score", down: true };
 const drawBoard = () => {
   const by = (m) => sort.key === "model" ? short(m.model).toLowerCase() : m[sort.key];
-  const rows = [...D.models].sort((a, b) => (by(a) < by(b) ? -1 : by(a) > by(b) ? 1 : 0) * (sort.down ? -1 : 1));
+  const shallow = tier === "shallow", ref = shallow ? D.shallow_reference : D.reference_score;
+  const cols = shallow ? [...baseCols, ["standard", "Standard"]] : baseCols;
+  $("ref").textContent = ref.toFixed(1);
+  $("ref-label").textContent = shallow ? "A hand-written five-rule sheet" : "A hand-written reference sheet";
+  $("tier-note").hidden = !shallow;
+  const rows = [...(shallow ? D.shallow : D.models)].sort((a, b) => (by(a) < by(b) ? -1 : by(a) > by(b) ? 1 : 0) * (sort.down ? -1 : 1));
   $("board").innerHTML = "<thead><tr><th></th>" + cols.map(([k, label]) => !k ? `<th>${label}</th>`
     : `<th class="${k === "model" ? "" : "num"}" aria-sort="${sort.key === k ? (sort.down ? "descending" : "ascending") : "none"}"><button data-key="${k}">${label}</button></th>`).join("") + "</tr></thead><tbody>" +
     rows.map((m) => {
@@ -93,11 +103,23 @@ const drawBoard = () => {
         : `<span class="dot void" style="left:0%" title="Attempt ${t.trial}: no valid sheet"></span>`).join("");
       return `<tr><td class=num>${m.rank}</td><th scope=row>${esc(short(m.model))}<small>${esc(m.model.split("/")[0])}</small></th>
         <td class="num big">${m.score.toFixed(1)}<small>&plusmn;${m.spread.toFixed(1)}</small></td>
-        <td><div class=strip><i class=tick style="left:${D.reference_score}%"></i>${dots}</div></td>
-        <td class=num>${pct(m.arena)}</td><td class=num>${pct(m.conversion)}</td><td class=num>${pct(m.tactics)}</td><td class=num>${money(m.cost)}</td></tr>`;
+        <td><div class=strip><i class=tick style="left:${ref}%"></i>${dots}</div></td>
+        <td class=num>${pct(m.arena)}</td><td class=num>${pct(m.conversion)}</td><td class=num>${pct(m.tactics)}</td><td class=num>${money(m.cost)}</td>${shallow ? `<td class=num>${m.standard == null ? "" : m.standard.toFixed(1)}</td>` : ""}</tr>`;
     }).join("") + "</tbody>";
 };
 drawBoard();
+$("n-shallow").textContent = D.shallow.length;
+$("tiers").hidden = !D.shallow.length;
+$("tiers").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  tier = b.dataset.tier;
+  if (sort.key === "standard" && tier !== "shallow") sort = { key: "score", down: true };
+  for (const t of $("tiers").children) t.setAttribute("aria-selected", t === b);
+  drawBoard();
+});
+// index.html#shallow opens the shallow tier directly.
+if (location.hash === "#shallow" && D.shallow.length) $("tiers").querySelector("[data-tier=shallow]").click();
 $("board").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-key]");
   if (!b) return;

@@ -151,7 +151,7 @@ def run(policy, out, settings=DEFAULTS, *, split="test", progress=None, provenan
     fixtures.validate_splits()
     out = Path(out)
     size = guide.complexity(policy, settings)
-    if size["guide_words"] > settings.guide_words: raise ValueError("playing card exceeds word limit")
+    guide.check_limits(policy, size, settings)
     manifest = freeze_manifest(out, {"kind": "constitution-evaluation-1.6", "environment": environment(),
         "policy": policy.model_dump(), "settings": settings.model_dump(), "fixtures": fixtures.protocol(split),
         "score_spec": SCORE_SPEC, "opponents": DESCRIPTIONS, "provenance": provenance or {"author": "local"}})

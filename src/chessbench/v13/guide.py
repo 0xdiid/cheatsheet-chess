@@ -157,6 +157,13 @@ def execution_spec(settings=DEFAULTS):
             "with first-use and practiced performance reported separately. This target is not simulated by the work budget.\n")
 
 
+def check_limits(policy, size, settings=DEFAULTS):
+    if size["guide_words"] > settings.guide_words:
+        raise ValueError(f"playing card has {size['guide_words']} words, limit {settings.guide_words}")
+    if len(policy.calculations) > settings.calculations:
+        raise ValueError(f"constitution has {len(policy.calculations)} calculations, limit {settings.calculations}")
+
+
 def complexity(policy, settings=DEFAULTS):
     card = playing_card(policy, settings)
     return {"guide_words": len(card.split()), "learning_words": len(learning_guide(policy).split()),

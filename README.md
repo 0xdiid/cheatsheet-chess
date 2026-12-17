@@ -41,6 +41,8 @@ V1.6 keeps the v1.3 rule format and changes the measurement: the authoring promp
 
 The v1.6 run of 20 models (three trials each, December 2026) ranged from 25.5 to 78.1. The top five, gemini-4-argon 78.1, gemini-4-neon 76.8, gpt-6.3-astra 75.7, claude-fable-5.2 74.0 and qwen4-max 72.4, are within the spread between their own trials, so the benchmark places them in one tier. Scores from earlier protocol versions are not comparable.
 
+A shallow tier, `uv run cheatsheet compare MODEL --shallow`, limits the sheet to 300 words and forbids calculation. It uses the same opponents and games, is scored separately, and is anchored on the hand-written principles sheet (54.6). Fourteen models have run it: without calculation the top three fall from 76 to 78 to 65.5, while several weaker models score higher than they do with it.
+
 ## The Cheat Sheet Open
 
 A separate round-robin plays the models' sheets against each other. Every sheet meets every other model's sheets over four openings with both colours. A win is 3 points and a draw is 1; a level match goes to the side with more wins, then to the side with more material left in its drawn games. The tournament depends on who entered, so it is a showcase and does not feed the benchmark score.
