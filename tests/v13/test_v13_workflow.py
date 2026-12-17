@@ -25,7 +25,7 @@ def response(raw=None, **extra):
 
 
 def fake_report(policy, completion=1, score=50):
-    return {"score": {"value": score}, "games": [], "tasks": [], "arena": {}, "conversion": {}, "tactics": {},
+    return {"score": {"value": score, "arena": .5, "conversion": .5, "tactics": .5, "completion": completion}, "games": [], "tasks": [], "arena": {}, "conversion": {}, "tactics": {},
             "execution": {"completion": completion, "rule_usage": {}}, "complexity": guide.complexity(policy),
             "policy_rules": [{"id": r.id} for r in policy.rules]}
 
@@ -51,6 +51,11 @@ def test_three_revisions_keep_feasible_incumbent_and_resume_without_post(tmp_pat
     assert session["accounting"] == "reported_within_limits"
     assert [c["max_tokens"] for c in calls] == [16384] * 3
     assert drafts[0].model_dump_json() == calls[2]["messages"][1]["content"]
+    # Revisions see every scored draft, and the full text of a latest draft that was discarded.
+    revision = calls[2]["messages"][2]["content"]
+    assert '"round": 2' in revision and '"is_incumbent": false' in revision
+    assert "Do not repeat it: " + drafts[1].model_dump_json(exclude_defaults=True) in revision
+    assert "Do not repeat it" not in calls[1]["messages"][2]["content"]
     assert author.generate(provider_plan(), gateway, tmp_path) == session
     assert len(calls) == len(candidates) == 3
 
@@ -196,3 +201,21 @@ def test_accounting_violation_retains_artifact_but_has_no_model_score(tmp_path, 
     session["constitution"]["rules"].pop()
     row = cli.model_trial("test/model", None, tmp_path / "own", DEFAULTS, 1, "test", provider_plan())
     assert row["score"] is None and row["artifact_score"] == 75 and row["status"] == "protocol_violation"
+
+
+def test_a_failed_trial_is_reported_without_erasing_the_scored_ones(tmp_path, monkeypatch, capsys):
+    class FakeGateway:
+        api_key = "test-secret"
+        def preflight(self, target): return provider_plan()
+        def close(self): pass
+    def trial(target, gateway, root, settings, number, identity, prepared=None):
+        if number == 2: return {"model": "test/model", "trial": 2, "path": "p", "status": "infrastructure_failure", "score": None, "error": "outage"}
+        return {"model": "test/model", "trial": number, "path": "p", "status": "complete", "score": 60 + number,
+                "components": benchmark.score_components(.5, .5, .5, 1, 700)}
+    monkeypatch.setattr(cli, "Gateway", FakeGateway)
+    monkeypatch.setattr(cli, "model_trial", trial)
+    monkeypatch.setattr(benchmark, "run", lambda *a, **k: {"score": {"value": 75}})
+    assert cli.main(["compare", "test/model", "--out", str(tmp_path), "--json"]) == 1
+    row = json.loads(capsys.readouterr().out)["results"][0]
+    assert row["status"] == "partial" and row["trials"] == 3 and row["scored_trials"] == 2
+    assert row["score"] == 62 and row["spread"] == pytest.approx(2 ** .5) and row["error"] == "outage"

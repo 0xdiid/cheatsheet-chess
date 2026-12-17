@@ -1,8 +1,8 @@
 # chessbench
 
-Can an AI write chess rules that an ordinary player can learn, follow, and win with?
+How much chess can a model put into a written procedure?
 
-**V1.5 turns a model ID into one constitution-quality score out of 100.** The model writes a reusable procedure. A deterministic interpreter plays its moves and produces the same rules as a human playing card. Shared chess concepts, ordered priorities, and bounded calculation replace generated code and arbitrary weighted formulas.
+**V1.6 turns a model ID into a score out of 100.** The model does not play chess and does not write code. It writes a constitution: ordered rules over a shared vocabulary of chess concepts, with bounded calculation. A fixed, deterministic interpreter then plays that procedure, exactly as written, against a ladder of opponents. The limits (a playing card of at most 1,200 words, calculation up to seven plies) are modelled on what a casual player could follow, but the score is about playing strength under those limits, not about people.
 
 ```sh
 uv sync
@@ -11,7 +11,7 @@ uv run chessbench evaluate openai/gpt-6-astra
 uv run chessbench compare openai/gpt-6-astra anthropic/claude-opus-5 x-ai/grok-4.6
 ```
 
-No configuration file, engine installation, dataset preparation, or opponent selection is required. Unique short IDs also work, for example `evaluate gpt-6-astra`. Output is pretty by default; add `--json` for scripts. Results and illustrated guides are saved under `runs/v1_5/`. Run the same command to resume; add `--fresh` to author again.
+No configuration file, engine installation, dataset preparation, or opponent selection is required. Unique short IDs also work, for example `evaluate gpt-6-astra`. Output is pretty by default; add `--json` for scripts. Results and illustrated guides are saved under `runs/v1_6/`. Run the same command to resume; add `--fresh` to author again.
 
 Try the entire evaluation locally, without an API key:
 
@@ -24,30 +24,22 @@ The defaults are deliberately fixed:
 
 | Choice | Default |
 | --- | --- |
-| Authoring | Eight iterative rounds, each draft scored on 76 public development games; retain the best feasible draft |
+| Authoring | Eight iterative rounds, each draft scored on 76 public development games; the model sees how every earlier draft scored; retain the best feasible draft |
 | Format repair | One separate repair per round |
 | Tokens | 16,384 per draft; 8,192 per repair |
 | Reasoning | Advertised low effort, or 2,048 tokens when supported |
-| Independent trials | One by default; use `--trials 3` or more to compare models, because single trials vary by several points |
+| Independent trials | Three per model; the score is their mean and the spread is reported. A failed trial is shown, not allowed to erase the others |
 | Evaluation | 128 paired-colour arena games (32 against each of four opponents), 24 conversions, 32 tactical checks |
-| Human procedure | Shared vocabulary, ordered priorities, selective calculation up to seven plies |
+| Procedure limits | Shared vocabulary, ordered priorities, selective calculation up to seven plies |
 | Output | Pretty table, a score out of 100, component scores, reference control and saved guides |
 
 The score combines **70% arena performance, 20% endgame conversion, and 10% tactical accuracy**, multiplied by procedure completion and a playing-card length factor. The bundled reference scores **75.7**, simple shared principles **54.6**, and first-legal play **8.5**. These are comparison anchors, not human ratings. A submission that duplicates a published procedure gets no score.
 
-V1.5 keeps the v1.3 rule format and changes the measurement: the authoring prompt no longer contains a playable example, the saturated random opponent is replaced by the shared-principles procedure, there are four times as many arena games and three times as many conversions, authoring has eight rounds instead of three, and every model is asked for plain JSON instead of provider-specific strict schemas. V1.3 scores are not comparable; that protocol is the `v1.3` git tag and its runs stay under `runs/v1_3/`.
+V1.6 keeps the v1.3 rule format and changes the measurement: the authoring prompt no longer contains a playable example, the saturated random opponent is replaced by the shared-principles procedure, there are four times as many arena games and three times as many conversions, authoring has eight rounds instead of three, and every model is asked for plain JSON instead of provider-specific strict schemas. V1.3 scores are not comparable; that protocol is the `v1.3` git tag and its runs stay under `runs/v1_3/`.
 
-**This is an automated proxy for the goal.** It does not establish that a typical person can execute the rules or win more games. Recognition work, arithmetic, depth, guide size, unfinished games, and task failures remain visible in the saved report. Actual learning and game benefit have a separate observed-data workflow:
+Under v1.5, with three trials each, claude-opus-5.5 averaged 69.4, deepseek-v4.1-flash 60.3, kimi-k3.1-pro 49.3 and gpt-6-luna 42.9. V1.6 scores are not comparable with those.
 
-```sh
-uv run chessbench build baseline:reference --out runs/v1_5/guide
-uv run chessbench trace baseline:reference
-uv run chessbench vocabulary fork
-uv run chessbench study prepare baseline:reference --out runs/v1_5/study
-uv run chessbench study analyse runs/v1_5/study path/to/observations.json
-```
-
-The study distinguishes first use, transfer after an hour of practice, and retention after at least seven days, with shared-principles and unaided controls. Synthetic data never count as human validation.
+The score says nothing about whether a person could execute a constitution. Tools for that separate question remain (`chessbench build`, `trace`, `vocabulary`, `study prepare`, `study analyse`), but no human observations have been collected and none feed the score.
 
 Read [the v1.3 protocol and commands](docs/v1_3.md) (the rule format is unchanged), [v1.3 release validation](docs/v1_3-validation.md), and [the reference playing card](examples/v1_3/reference/guide.md).
 

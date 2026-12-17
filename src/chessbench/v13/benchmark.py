@@ -17,7 +17,7 @@ from .records import (digest, environment, freeze_manifest, interval, percentile
 from .runtime import Interpreter
 
 SCORE_SPEC = {
-    "version": "constitution-score-1.5",
+    "version": "constitution-score-1.6",
     "scale": [0, 100],
     "weights": {"arena": .70, "conversion": .20, "tactics": .10},
     "formula": "100 * (0.70 * arena + 0.20 * conversion + 0.10 * tactics) * completion * guide_factor",
@@ -26,7 +26,7 @@ SCORE_SPEC = {
     "tactics": "Mean success rate across the equally weighted task categories.",
     "completion": "Fraction of game/task decisions completing their rule and, when used, a full comparison at the requested calculation depth.",
     "guide_factor": "1 through 800 playing-card words, then 800 / words; hard maximum 1200 by default. Shared teaching material is reported separately.",
-    "interpretation": "Automated constitution-quality proxy; neither Elo, win probability against people, nor measured human benefit.",
+    "interpretation": "Playing strength of a written procedure run by a fixed, deliberately limited executor. Not Elo, and not a measure of how well a person could follow it.",
 }
 
 
@@ -125,7 +125,7 @@ def score_components(arena, conversion, tactics, completion, words):
             "scale": 100, "kind": "automated_proxy", "chess_quality": chess_quality,
             "arena": arena, "conversion": conversion, "tactics": tactics,
             "completion": completion, "guide_factor": guide_factor,
-            "human_benefit": None, "spec": SCORE_SPEC["version"]}
+            "spec": SCORE_SPEC["version"]}
 
 
 def summarise(policy, settings, games, tasks):
@@ -143,9 +143,7 @@ def summarise(policy, settings, games, tasks):
             "arena": {**game_summary(arena_games), "opponents": by_opponent},
             "conversion": game_summary(conversion_games),
             "tactics": {"tasks": len(tasks), "passed": sum(t["success"] for t in tasks), "by_category": by_task},
-            "execution": executed, "complexity": size,
-            "usability": {"status": "not_measured", "target": "classical play after familiarization and practice",
-                          "note": "Score uses language constraints, procedure completion and guide size as proxies. Human learning and game benefit require observations."}}
+            "execution": executed, "complexity": size}
 
 
 def run(policy, out, settings=DEFAULTS, *, split="test", progress=None, provenance=None):
@@ -154,7 +152,7 @@ def run(policy, out, settings=DEFAULTS, *, split="test", progress=None, provenan
     out = Path(out)
     size = guide.complexity(policy, settings)
     if size["guide_words"] > settings.guide_words: raise ValueError("playing card exceeds word limit")
-    manifest = freeze_manifest(out, {"kind": "constitution-evaluation-1.5", "environment": environment(),
+    manifest = freeze_manifest(out, {"kind": "constitution-evaluation-1.6", "environment": environment(),
         "policy": policy.model_dump(), "settings": settings.model_dump(), "fixtures": fixtures.protocol(split),
         "score_spec": SCORE_SPEC, "opponents": DESCRIPTIONS, "provenance": provenance or {"author": "local"}})
     path = out / "report.json"
@@ -183,7 +181,7 @@ def run(policy, out, settings=DEFAULTS, *, split="test", progress=None, provenan
         for task in fixtures.tasks(split):
             decision = Interpreter(policy, settings).decide(chess.Board(task["fen"])).to_dict()
             tasks.append({**task, "decision": decision, "success": decision["move"] in task["acceptable"]})
-        report = {"status": "complete", "fingerprint": manifest["fingerprint"], "version": "1.5",
+        report = {"status": "complete", "fingerprint": manifest["fingerprint"], "version": "1.6",
                   "name": policy.name, "split": split, "policy_sha256": digest(policy.model_dump()),
                   "policy_rules": [{"id": r.id, "name": r.name} for r in policy.rules],
                   "settings": settings.model_dump(), "default_protocol": settings.model_dump(exclude={"seed"}) == DEFAULTS.model_dump(exclude={"seed"}),

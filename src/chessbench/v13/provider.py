@@ -185,7 +185,7 @@ class Gateway:
         for attempt in range(RATE_LIMIT_RETRIES + 1):
             try:
                 response = self.client.post(BASE_URL + "/chat/completions", json=request,
-                    headers={"Authorization": "Bearer " + self.api_key, "X-OpenRouter-Title": "chessbench 1.5"})
+                    headers={"Authorization": "Bearer " + self.api_key, "X-OpenRouter-Title": "chessbench 1.6"})
             except httpx.HTTPError as exc:
                 write_json(checkpoint, seal({**envelope, "status": "transport_error", "delivery_unknown": True,
                     "error": redact(str(exc), self.api_key)}))

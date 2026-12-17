@@ -20,7 +20,7 @@ from chessbench.v13.records import file_hash, read_sealed, seal, write_json
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--out', type=Path, default=Path('runs/v1_5-validation'))
+    parser.add_argument('--out', type=Path, default=Path('runs/v1_6-validation'))
     args = parser.parse_args()
     root = args.out
     exit_code = cli.main(['compare', 'baseline:first-legal', 'baseline:principles', 'baseline:reference', '--out', str(root / 'default')])
@@ -49,7 +49,7 @@ def main():
     reports = []
     for path in sorted(root.rglob('report.json')):
         report = read_sealed(path)
-        if report.get('version') != '1.5' or report.get('status') != 'complete': continue
+        if report.get('version') != '1.6' or report.get('status') != 'complete': continue
         for game in report['games']:
             board = chess.Board(game.get('fen', chess.STARTING_FEN))
             for uci in game.get('opening', []) + game['moves']:
@@ -65,7 +65,7 @@ def main():
     packet = study.prepare(baseline('reference'), root / 'study')
     empty = study.analyse(root / 'study', root / 'study' / 'observations.template.json')
     assert empty['human_validation'] == 'not_measured'
-    result = {'kind': 'release-validation-1.5', 'paid_requests': 0, 'real_model_quality_measured': False,
+    result = {'kind': 'release-validation-1.6', 'paid_requests': 0, 'real_model_quality_measured': False,
               'mock_provider_requests_this_invocation': len(posts), 'mock_resume_did_not_repeat_requests': True,
               'replayed_games': games, 'reports': reports, 'study': packet, 'human_validation': 'not_measured',
               'script_sha256': file_hash(Path(__file__))}

@@ -30,7 +30,7 @@ def prepare(policy, out, participants=18):
     bank = [t for t in fixtures.tasks("test") if t["id"].endswith("white") and chess.Board(t["fen"]).epd() not in taught]
     random.Random(1300).shuffle(bank)
     blocks = [bank[i::3] for i in range(3)]
-    manifest = freeze_manifest(out, {"kind": "learning-study-1.5", "environment": environment(),
+    manifest = freeze_manifest(out, {"kind": "learning-study-1.6", "environment": environment(),
         "policy": policy.model_dump(), "participants": participants, "seed": 1300,
         "conditions": CONDITIONS, "phases": PHASES, "assessment_blocks": [[t["id"] for t in b] for b in blocks],
         "training_minutes": 60, "retention_minimum_days": 7,

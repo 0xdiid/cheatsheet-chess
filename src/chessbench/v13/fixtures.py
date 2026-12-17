@@ -153,7 +153,7 @@ def conversions(split):
 
 
 def protocol(split):
-    data = {"version": "classical-tasks-1.5", "source_kind": "constructed", "split": split,
+    data = {"version": "classical-tasks-1.6", "source_kind": "constructed", "split": split,
             "openings": OPENINGS[split], "tasks": tasks(split), "conversions": conversions(split),
             "task_objectives": {"mate": "Play mate in one; all legal moves checked.",
                 "mate_two": "Force checkmate within three plies against EVERY legal defence; exact exhaustive verification.",

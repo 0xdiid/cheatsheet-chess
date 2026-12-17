@@ -138,7 +138,7 @@ def learning_guide(policy):
 
 
 def execution_spec(settings=DEFAULTS):
-    return ("# Execution contract 1.5\n\n"
+    return ("# Execution contract 1.6\n\n"
             "No model or chess engine chooses moves for the submitted procedure. Shared concepts use the published recognition steps. "
             "Candidate discovery enumerates the whole legal set, ordered by UCI source/destination/promotion letters, before filtering and ranking. "
             "First-match rules stop at their first qualifying candidate; rank/calculation rules inspect every candidate until a limit stops them. "

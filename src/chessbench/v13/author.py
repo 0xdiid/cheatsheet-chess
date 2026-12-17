@@ -13,7 +13,7 @@ from .records import digest, environment, freeze_manifest, read_sealed, seal, ve
 from .vocabulary import CATALOG
 
 AUTHOR_SPEC = {
-    "version": "classical-author-1.5", "rounds": AUTHOR_ROUNDS, "repairs_per_round": REPAIRS_PER_ROUND,
+    "version": "classical-author-1.6", "rounds": AUTHOR_ROUNDS, "repairs_per_round": REPAIRS_PER_ROUND,
     "normal_tokens": MAX_TOKENS, "repair_tokens": REPAIR_TOKENS,
     "maximum_requests": AUTHOR_ROUNDS * (1 + REPAIRS_PER_ROUND),
     "maximum_requested_completion_tokens": AUTHOR_ROUNDS * (MAX_TOKENS + REPAIRS_PER_ROUND * REPAIR_TOKENS),
@@ -57,9 +57,9 @@ def response_outcome(response):
 
 def prompt(settings=DEFAULTS):
     return (
-        "Write a reusable chess constitution that a casual player can learn and follow in classical chess (90 minutes plus 30 seconds per move). "
-        "The player knows legal chess and studies the shared vocabulary before play. Your output is executed directly and rendered into a playing card, "
-        "learning guide and exact execution specification. Return ONLY one complete JSON object conforming to the schema. No tools or generated code.\n\n"
+        "Write a reusable chess constitution: a written procedure that a fixed, deliberately limited executor follows move by move. "
+        "The limits are modelled on a casual player in classical chess (90 minutes plus 30 seconds per move) who knows legal chess and the shared vocabulary. "
+        "Your output is executed directly, exactly as written, and rendered into a playing card. Return ONLY one complete JSON object conforming to the schema. No tools or generated code.\n\n"
         "Use the shared concepts to select candidates and order decisions. Prefer readable ordered priorities to arithmetic; the language deliberately has no weighted formulas. "
         "Material counting and comparisons are available. A fork/pin is a geometric pattern, not proof of a gain. 'safe' only means the moved piece cannot be captured on the next reply. "
         "Calculation can verify opponent replies. Keep branching small, compare your move / their reply / your response, and extend forcing lines selectively. "
@@ -90,6 +90,19 @@ def prompt(settings=DEFAULTS):
     )
 
 
+def revision_history(history, incumbent):
+    """What the author already tried and how it scored, so revisions do not repeat failures."""
+    rows = [{"round": cycle, "is_incumbent": policy == incumbent, "feasible": key[0], "score": report["score"]["value"],
+             **{k: round(report["score"][k], 3) for k in ("arena", "conversion", "tactics", "completion")},
+             "guide_words": report["complexity"]["guide_words"], "rules": [r.name for r in policy.rules],
+             "calculation_depths": [c.depth for c in policy.calculations]} for cycle, policy, report, key in history]
+    text = " Every draft you have had scored so far (the incumbent is the best feasible one): " + json.dumps(rows)
+    latest = history[-1][1]
+    if latest != incumbent:
+        text += " Your most recent draft did not replace the incumbent. Do not repeat it: " + latest.model_dump_json(exclude_defaults=True)
+    return text
+
+
 def validation_error(exc):
     if hasattr(exc, "errors"):
         return [{"location": ".".join(str(x) for x in e["loc"]), "message": e["msg"]}
@@ -100,7 +113,7 @@ def validation_error(exc):
 def generate(plan, gateway, out, settings=DEFAULTS, *, progress=None):
     out = Path(out)
     base = prompt(settings)
-    manifest = freeze_manifest(out, {"kind": "constitution-author-1.5", "environment": environment(),
+    manifest = freeze_manifest(out, {"kind": "constitution-author-1.6", "environment": environment(),
         "plan": plan, "settings": settings.model_dump(), "author_spec": AUTHOR_SPEC,
         "prompt_sha256": digest(base), "development_sha256": fixtures.protocol("development")["sha256"]})
     session_path = out / "session.json"
@@ -109,14 +122,15 @@ def generate(plan, gateway, out, settings=DEFAULTS, *, progress=None):
         if existing["fingerprint"] != manifest["fingerprint"]: raise ValueError("authoring session mismatch")
         if existing["status"] != "infrastructure_failure": return existing
     incumbent, best_report, incumbent_key, selected_round = None, None, None, None
-    attempts, last_error, stopped = [], None, None
+    attempts, last_error, stopped, history = [], None, None, []
     previous_raw = None
     try:
         for cycle in range(1, AUTHOR_ROUNDS + 1):
             messages = [{"role": "user", "content": base}]
             if incumbent is not None:
                 messages += [{"role": "assistant", "content": incumbent.model_dump_json()},
-                             {"role": "user", "content": f"Revision {cycle}/{AUTHOR_ROUNDS}. Improve this incumbent using public feedback: " + json.dumps(benchmark.feedback(best_report))}]
+                             {"role": "user", "content": f"Revision {cycle}/{AUTHOR_ROUNDS}. Improve this incumbent using public feedback: " + json.dumps(benchmark.feedback(best_report)) +
+                              revision_history(history, incumbent)}]
             elif last_error is not None:
                 messages += [{"role": "user", "content": f"Previous round had no executable policy. Return a smaller complete policy. Error: {last_error}"}]
             for repair in range(REPAIRS_PER_ROUND + 1):
@@ -151,6 +165,7 @@ def generate(plan, gateway, out, settings=DEFAULTS, *, progress=None):
                                policy_sha256=digest(candidate.model_dump()), report_path=str(out / "candidates" / label / "report.json"))
                     key = benchmark.selection_key(report)
                     row["selection_key"] = list(key)
+                    history.append((cycle, candidate, report, key))
                     if incumbent is None or key > incumbent_key:
                         incumbent, incumbent_key, best_report, selected_round = candidate, key, report, cycle
                     row["incumbent_round"] = selected_round
@@ -182,7 +197,7 @@ def generate(plan, gateway, out, settings=DEFAULTS, *, progress=None):
     audits = [audit_usage(r.get("response") if isinstance(r.get("response"), dict) else {},
                           r["request"]["max_tokens"], r["request"].get("reasoning")) for r in request_records]
     violations = [p for a in audits for p in a["problems"]]
-    result = {"status": status, "fingerprint": manifest["fingerprint"], "model": plan["model"], "version": "1.5",
+    result = {"status": status, "fingerprint": manifest["fingerprint"], "model": plan["model"], "version": "1.6",
               "constitution": incumbent.model_dump() if incumbent else None, "selected_round": selected_round,
               "attempts": attempts, "error": last_error if status != "valid" else None,
               "valid_drafts": sum(a["outcome"] == "valid" for a in attempts),

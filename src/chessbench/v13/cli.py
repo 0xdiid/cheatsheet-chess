@@ -44,7 +44,7 @@ def local_policy(target):
     if path.is_file():
         try: return load(path)
         except ValueError as exc:
-            raise ValueError(f"Cannot load v1.5 constitution {path}. For old policies use --v1.2. {exc}") from exc
+            raise ValueError(f"Cannot load v1.6 constitution {path}. For old policies use --v1.2. {exc}") from exc
     if target.endswith(".json") or target.startswith(("./", "../", "/")):
         raise FileNotFoundError(f"constitution not found: {target}")
     return None
@@ -65,12 +65,14 @@ def value_text(value): return "N/A" if value is None else f"{value:.1f}"
 
 
 def render_summary(data):
-    heading = "Chessbench 1.5" + (" — CUSTOM QUICK CHECK" if not data.get("default_protocol", True) else "")
-    lines = [heading, "", f"{'Model / constitution':<42} {'Score /100':>10} {'Arena':>8} {'Convert':>8} {'Tactics':>8} {'Complete':>9}", "-" * 91]
+    heading = "Chessbench 1.6" + (" — CUSTOM QUICK CHECK" if not data.get("default_protocol", True) else "")
+    lines = [heading, "", f"{'Model / constitution':<42} {'Score /100':>10} {'Spread':>7} {'Trials':>7} {'Arena':>8} {'Convert':>8} {'Tactics':>8} {'Complete':>9}", "-" * 107]
     for row in data["results"]:
         details = row.get("components") or {}
         percent = lambda key: f"{100 * details[key]:.0f}%" if key in details else "—"
-        lines.append(f"{row['model']:<42} {value_text(row.get('score')):>10} {percent('arena'):>8} {percent('conversion'):>8} {percent('tactics'):>8} {percent('completion'):>9}")
+        spread = "—" if row.get("spread") is None else f"±{row['spread']:.1f}"
+        counted = f"{row.get('scored_trials', 1)}/{row.get('trials', 1)}"
+        lines.append(f"{row['model']:<42} {value_text(row.get('score')):>10} {spread:>7} {counted:>7} {percent('arena'):>8} {percent('conversion'):>8} {percent('tactics'):>8} {percent('completion'):>9}")
         if row["status"] != "complete": lines.append(f"  {row['status']}: {row.get('error') or 'See saved trial records.'}")
         if row.get("known_cost") is not None and row.get("authoring"):
             a = row["authoring"]
@@ -78,9 +80,9 @@ def render_summary(data):
                          (" (some request costs unknown)" if row.get("unknown_cost_responses") else ""))
         if row.get("guide"): lines.append(f"  Guide: {row['guide']}")
     control = data.get("reference_score")
-    if control is not None: lines += ["", f"Shared-vocabulary reference: {control:.1f}/100. Higher is better; this is an automated proxy, not Elo or measured human benefit."]
-    else: lines += ["", "Automated constitution-quality proxy. Human benefit: not measured."]
-    if data.get("trials", 1) == 1: lines.append("One authored artifact per model; no model-reliability estimate from a single trial.")
+    if control is not None: lines += ["", f"Shared-vocabulary reference: {control:.1f}/100. Higher is better. Score is the mean of the scored trials; spread is their standard deviation."]
+    else: lines += ["", "Strength of a written procedure run by a fixed, limited executor. Not Elo."]
+    if data.get("trials", 1) == 1: lines.append("One authored artifact per model; single trials vary by several points, so this is not a model ranking.")
     if data.get("path"): lines.append(f"Report: {data['path']}")
     return "\n".join(lines)
 
@@ -166,13 +168,14 @@ def evaluate_targets(args):
                                        for plan in plans.values() for trial in range(1, args.trials + 1)):
             raise ProviderError("Set OPENROUTER_API_KEY, then rerun the same command. No other configuration is required. Try evaluate baseline:reference locally.")
         comparison_dir = root / "comparisons" / digest([identity, targets, args.trials])[:16]
-        manifest = freeze_manifest(comparison_dir, {"kind": "constitution-comparison-1.5", "environment": environment(),
+        manifest = freeze_manifest(comparison_dir, {"kind": "constitution-comparison-1.6", "environment": environment(),
             "protocol_id": identity, "settings": settings.model_dump(), "targets": targets, "trials": args.trials,
             "author_spec": author.AUTHOR_SPEC, "score_spec": benchmark.SCORE_SPEC})
         rows, attempts = [], []
         for target, policy in zip(targets, policies):
             subset = []
-            for trial in range(1, args.trials + 1):
+            # Trials are independent authoring attempts; a fixed local constitution needs only one evaluation.
+            for trial in range(1, (args.trials if policy is None else 1) + 1):
                 verify_source(manifest["environment"])
                 if policy is not None:
                     out = root / "local" / slug(policy.name) / digest([identity, policy.model_dump(), trial])[:16]
@@ -187,13 +190,15 @@ def evaluate_targets(args):
                 subset.append(row); attempts.append(row)
             known = [r["score"] for r in subset if r["score"] is not None]
             complete = all(r["status"] == "complete" for r in subset)
-            row = {"model": target, "status": "complete" if complete else "incomplete", "trials": len(subset),
-                   "score": statistics.fmean(known) if len(known) == len(subset) else None,
+            # A failed trial (provider outage, protocol violation) is reported, not allowed to erase the others.
+            row = {"model": target, "status": "complete" if complete else "partial" if known else "incomplete", "trials": len(subset),
+                   "scored_trials": len(known), "score": statistics.fmean(known) if known else None,
+                   "spread": statistics.stdev(known) if len(known) > 1 else None,
                    "trial_interval": interval([(str(r["trial"]), r["score"]) for r in subset if r["score"] is not None]),
                    "error": next((r.get("error") or r["status"] for r in subset if r["status"] != "complete"), None),
                    "paths": [r["path"] for r in subset]}
             component_rows = [r["components"] for r in subset if "components" in r]
-            if complete and component_rows:
+            if component_rows:
                 row["components"] = {k: statistics.fmean(r[k] for r in component_rows) for k in ("arena", "conversion", "tactics", "completion", "guide_factor")}
             if len(subset) == 1:
                 row.update({k: subset[0][k] for k in ("guide", "authoring", "known_cost", "unknown_cost_responses", "accounting") if k in subset[0]})
@@ -205,14 +210,13 @@ def evaluate_targets(args):
         # deterministic, and cached once per protocol/settings combination.
         control = None
         if any(row["status"] == "complete" for row in rows):
-            existing = next((attempts[i * args.trials] for i, policy in enumerate(policies)
-                             if policy == baseline("reference") and attempts[i * args.trials]["status"] == "complete"), None)
+            existing = next((r for r in attempts if r["status"] == "complete" and local_policy(r["model"]) == baseline("reference")), None)
             control = existing["score"] if existing else benchmark.run(baseline("reference"), root / "controls" / identity, settings, progress=progress,
                                     provenance={"author": "published shared-vocabulary reference"})["score"]["value"]
-        data = {"version": "1.5", "fingerprint": manifest["fingerprint"], "protocol_id": identity,
+        data = {"version": "1.6", "fingerprint": manifest["fingerprint"], "protocol_id": identity,
                 "default_protocol": settings == DEFAULTS, "trials": args.trials, "results": rows, "attempts": attempts,
                 "reference_score": control, "score_spec": benchmark.SCORE_SPEC,
-                "path": str(comparison_dir / "comparison.json"), "human_benefit": None}
+                "path": str(comparison_dir / "comparison.json")}
         verify_source(manifest["environment"])
         write_json(comparison_dir / "comparison.json", seal(data))
         (comparison_dir / "summary.txt").write_text(render_summary(data) + "\n")
@@ -247,7 +251,7 @@ def require_policy(target):
 def main(argv=None):
     parser = Parser(prog="chessbench", description=__doc__)
     parser.set_defaults(output_format="pretty")
-    parser.add_argument("--version", action="version", version="chessbench protocol 1.5")
+    parser.add_argument("--version", action="version", version="chessbench protocol 1.6")
     sub = parser.add_subparsers(dest="command", required=True)
     for command in ("evaluate", "score", "compare"):
         p = sub.add_parser(command, help="author and evaluate model IDs, or evaluate a local constitution")
@@ -255,13 +259,13 @@ def main(argv=None):
             p.add_argument("targets", nargs="*")
             p.add_argument("--models", nargs="+")
         else: p.add_argument("target", help="provider/model, unique short model ID, constitution.json, or baseline:reference")
-        p.add_argument("--out", "--runs-dir", "--workdir", type=Path, default=Path("runs/v1_5"))
+        p.add_argument("--out", "--runs-dir", "--workdir", type=Path, default=Path("runs/v1_6"))
         p.add_argument("--trials", "-n", type=positive, default=TRIALS)
         p.add_argument("--fresh", action="store_true", help="start a fresh run; default resumes matching checkpoints")
         p.add_argument("--quick", action="store_true", help="small CUSTOM integration check; not the default benchmark score")
         p.set_defaults(func=evaluate_targets)
     p = sub.add_parser("build", help="write a playing card, learning guide, illustrated examples and execution contract")
-    p.add_argument("target"); p.add_argument("--out", "--workspace", type=Path, default=Path("runs/v1_5/guide"))
+    p.add_argument("target"); p.add_argument("--out", "--workspace", type=Path, default=Path("runs/v1_6/guide"))
     p.set_defaults(func=lambda a: print(json.dumps(guide.build(require_policy(a.target), a.out), indent=2)))
     p = sub.add_parser("validate", help="validate the typed procedure and playing-card length")
     p.add_argument("target")
@@ -270,7 +274,7 @@ def main(argv=None):
         if size["guide_words"] > DEFAULTS.guide_words: raise ValueError("playing card exceeds word limit")
         print(json.dumps({"valid": True, **size}, indent=2))
     p.set_defaults(func=validate)
-    p = sub.add_parser("schema", help="emit the v1.5 constitution schema")
+    p = sub.add_parser("schema", help="emit the v1.6 constitution schema")
     p.add_argument("--out", type=Path)
     p.set_defaults(func=lambda a: write_json(a.out, Constitution.model_json_schema()) if a.out else print(json.dumps(Constitution.model_json_schema(), indent=2)))
     p = sub.add_parser("trace", help="show the chosen rule, calculation and work on one position")
@@ -315,7 +319,7 @@ def main(argv=None):
                     plan = gateway.preflight(target)
                     rows.append({k: plan[k] for k in ("model", "provider_tag", "reasoning", "repair_reasoning", "temperature", "send_seed", "output_mode")})
                 except ProviderError as exc: rows.append({"model": target, "error": str(exc)})
-            print(json.dumps({"version": "1.5", "api_key_configured": bool(gateway.api_key), "local_protocol": "valid",
+            print(json.dumps({"version": "1.6", "api_key_configured": bool(gateway.api_key), "local_protocol": "valid",
                               "external_engine_required": False, "providers": rows}, indent=2))
             return int(any("error" in r for r in rows))
         finally: gateway.close()
@@ -325,7 +329,7 @@ def main(argv=None):
     prepare = study_commands.add_parser("prepare")
     prepare.add_argument("target")
     prepare.add_argument("--participants", type=int, default=18)
-    prepare.add_argument("--out", type=Path, default=Path("runs/v1_5/study"))
+    prepare.add_argument("--out", type=Path, default=Path("runs/v1_6/study"))
     prepare.set_defaults(func=lambda a: print(json.dumps(study.prepare(require_policy(a.target), a.out, a.participants), indent=2)))
     analyse = study_commands.add_parser("analyse", aliases=["analyze"])
     analyse.add_argument("directory", type=Path)
@@ -337,13 +341,13 @@ def main(argv=None):
         print(json.dumps(report, indent=2))
     analyse.set_defaults(func=analyse_study)
     p = sub.add_parser("leaderboard", help="read saved comparisons, separated by protocol")
-    p.add_argument("--out", "--runs-dir", type=Path, default=Path("runs/v1_5"))
+    p.add_argument("--out", "--runs-dir", type=Path, default=Path("runs/v1_6"))
     def leaderboard(a):
         reports = [read_sealed(p) for p in sorted(a.out.rglob("comparison.json"))]
-        reports = [r for r in reports if r.get("version") == "1.5"]
+        reports = [r for r in reports if r.get("version") == "1.6"]
         if a.output_format == "json": print(json.dumps(reports, indent=2))
         else:
-            if not reports: print("No v1.5 comparisons found.")
+            if not reports: print("No v1.6 comparisons found.")
             for report in reports: print(render_summary(report) + "\n")
     p.set_defaults(func=leaderboard)
     args = parser.parse_args(argv)
