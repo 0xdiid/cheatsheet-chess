@@ -25,19 +25,23 @@
 <main>
   <section id="benchmark">
     <h2>Benchmark</h2>
-    <p class="about">Every model writes three cheat sheets from scratch. Each one plays 152 games against four fixed opponents plus a set of tactics positions. The score is the mean of the three; the dots show each attempt, and each links to the sheet itself.</p>
+    <p class="about">Every model writes three cheat sheets from scratch. Each one plays 152 games against four fixed opponents plus a set of tactics positions. The score is the mean of the three; the dots show each attempt, and each links to the sheet itself. Select a column heading to sort.</p>
     <div class="scroll"><table id="board"></table></div>
     <p class="key"><span class="tick"></span> A hand-written reference sheet scores <b id="ref"></b>.</p>
+    <p class="about">Setup: each model ran at the lowest reasoning setting it offers, with temperature 0.2 where the provider accepts one. Cost is what the three attempts cost through OpenRouter.</p>
+    <h3>Score against cost</h3>
+    <p class="about">Up and to the left is better. The line joins the models that nothing cheaper beats. The cost axis is stretched so the cheap models are not squashed together.</p>
+    <div class="scroll"><div id="value"></div></div>
   </section>
 
   <section id="open">
     <h2>The Cheat Sheet Open</h2>
     <p class="about">Head to head. Every sheet plays every other model's sheets with both colours, <span id="n-games"></span> games in all. A win is 3 points and a draw is 1. A level match goes to the side with more wins, then to the side with more material left in the drawn games.</p>
     <h3>The knockout</h3>
-    <p class="about">Seeded by benchmark score, 1 against 16 and so on. Each tie is the match those two models played in the round robin below, so the bracket needed no extra games. Select a tie to see its featured game.</p>
+    <p class="about">The top <span id="n-seeds"></span> models by benchmark score, seeded so the first meets the last. Each tie is the match those two models played in the round robin below, so the bracket needed no extra games. Select a tie to see its featured game.</p>
     <div class="scroll"><div class="bracket" id="bracket"></div></div>
     <h3>The full round robin</h3>
-    <p class="about">All 18 entrants, including two hand-written sheets, ranked by matches won.</p>
+    <p class="about">All <span id="n-entrants"></span> entrants, including two hand-written sheets, ranked by matches won.</p>
     <div class="scroll"><table id="standings"></table></div>
     <h3>Featured games</h3>
     <p class="about">One game from each pairing, picked by a fixed rule that favours wins from behind, late sacrifices, swings in material and long fights. Material is counted in pawns: knight and bishop 3, rook 5, queen 9.</p>
@@ -74,17 +78,61 @@ $("ref").textContent = D.reference_score.toFixed(1);
 $("protocol").textContent = D.protocol;
 
 // Benchmark table: one strip per model with a dot per attempt on a 0 to 100 axis.
-$("board").innerHTML =
-  "<thead><tr><th></th><th>Model</th><th class=num>Score</th><th>Three attempts, 0 to 100</th><th class=num>Games</th><th class=num>Winning endgames</th><th class=num>Tactics</th></tr></thead><tbody>" +
-  D.models.map((m, i) => {
-    const dots = m.trials.map((t) => t.sheet
-      ? `<a class=dot style="left:${t.score}%" href="${t.sheet}" title="Attempt ${t.trial}: ${t.score.toFixed(1)}. Read this sheet"><span>${t.score.toFixed(0)}</span></a>`
-      : `<span class="dot void" style="left:0%" title="Attempt ${t.trial}: no valid sheet"></span>`).join("");
-    return `<tr><td class=num>${i + 1}</td><th scope=row>${esc(short(m.model))}<small>${esc(m.model.split("/")[0])}</small></th>
-      <td class="num big">${m.score.toFixed(1)}<small>&plusmn;${m.spread.toFixed(1)}</small></td>
-      <td><div class=strip><i class=tick style="left:${D.reference_score}%"></i>${dots}</div></td>
-      <td class=num>${pct(m.arena)}</td><td class=num>${pct(m.conversion)}</td><td class=num>${pct(m.tactics)}</td></tr>`;
-  }).join("") + "</tbody>";
+const money = (c) => c ? "$" + c.toFixed(2) : "free";
+D.models.forEach((m, i) => { m.rank = i + 1; });
+const cols = [["model", "Model"], ["score", "Score"], [null, "Three attempts, 0 to 100"], ["arena", "Games"], ["conversion", "Winning endgames"], ["tactics", "Tactics"], ["cost", "Cost"]];
+let sort = { key: "score", down: true };
+const drawBoard = () => {
+  const by = (m) => sort.key === "model" ? short(m.model).toLowerCase() : m[sort.key];
+  const rows = [...D.models].sort((a, b) => (by(a) < by(b) ? -1 : by(a) > by(b) ? 1 : 0) * (sort.down ? -1 : 1));
+  $("board").innerHTML = "<thead><tr><th></th>" + cols.map(([k, label]) => !k ? `<th>${label}</th>`
+    : `<th class="${k === "model" ? "" : "num"}" aria-sort="${sort.key === k ? (sort.down ? "descending" : "ascending") : "none"}"><button data-key="${k}">${label}</button></th>`).join("") + "</tr></thead><tbody>" +
+    rows.map((m) => {
+      const dots = m.trials.map((t) => t.sheet
+        ? `<a class=dot style="left:${t.score}%" href="${t.sheet}" title="Attempt ${t.trial}: ${t.score.toFixed(1)}. Read this sheet"><span>${t.score.toFixed(0)}</span></a>`
+        : `<span class="dot void" style="left:0%" title="Attempt ${t.trial}: no valid sheet"></span>`).join("");
+      return `<tr><td class=num>${m.rank}</td><th scope=row>${esc(short(m.model))}<small>${esc(m.model.split("/")[0])}</small></th>
+        <td class="num big">${m.score.toFixed(1)}<small>&plusmn;${m.spread.toFixed(1)}</small></td>
+        <td><div class=strip><i class=tick style="left:${D.reference_score}%"></i>${dots}</div></td>
+        <td class=num>${pct(m.arena)}</td><td class=num>${pct(m.conversion)}</td><td class=num>${pct(m.tactics)}</td><td class=num>${money(m.cost)}</td></tr>`;
+    }).join("") + "</tbody>";
+};
+drawBoard();
+$("board").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-key]");
+  if (!b) return;
+  sort = { key: b.dataset.key, down: sort.key === b.dataset.key ? !sort.down : b.dataset.key !== "model" };
+  drawBoard();
+  $("board").querySelector(`button[data-key="${sort.key}"]`).focus();
+});
+
+// Score against cost. Log cost axis; free models sit at the left edge.
+(() => {
+  const W = 720, H = 400, L = 44, R = 16, T = 16, B = 44, lo = 0.02, hi = 10, y0 = 20, y1 = 85;
+  const x = (c) => L + (W - L - R) * Math.log(Math.max(c, lo) / lo) / Math.log(hi / lo);
+  const y = (s) => T + (H - T - B) * (y1 - s) / (y1 - y0);
+  let best = -1;
+  const front = [...D.models].sort((a, b) => a.cost - b.cost || b.score - a.score).filter((m) => m.score > best && ((best = m.score), true));
+  const grid = [20, 40, 60, 80].map((v) => `<line class=grid x1=${L} x2=${W - R} y1=${y(v)} y2=${y(v)} /><text class=axis x=${L - 8} y=${y(v) + 4} text-anchor=end>${v}</text>`).join("") +
+    [[lo, "free"], [0.1, "$0.10"], [0.5, "$0.50"], [2, "$2"], [10, "$10"]].map(([c, t]) => `<text class=axis x=${x(c)} y=${H - B + 18} text-anchor=middle>${t}</text>`).join("");
+  $("value").innerHTML = `<svg width=${W} height=${H} viewBox="0 0 ${W} ${H}" role=img aria-label="Benchmark score against the cost of three attempts. The same numbers are in the table above.">${grid}
+    <text class=axis x=${(L + W - R) / 2} y=${H - 6} text-anchor=middle>Cost of three attempts</text>
+    <line class=ref x1=${L} x2=${W - R} y1=${y(D.reference_score)} y2=${y(D.reference_score)} /><text class=axis x=${W - R} y=${y(D.reference_score) - 6} text-anchor=end>hand-written reference</text>
+    <polyline class=front points="${front.map((m) => x(m.cost) + "," + y(m.score)).join(" ")}" />
+    ${D.models.map((m) => `<circle class="pt${front.includes(m) ? " on" : ""}" tabindex=0 cx=${x(m.cost)} cy=${y(m.score)} r=6 data-tip="${esc(short(m.model))}: ${m.score.toFixed(1)}, ${money(m.cost)}" aria-label="${esc(short(m.model))}: score ${m.score.toFixed(1)}, cost ${money(m.cost)}" />`).join("")}
+    ${front.map((m) => `<text class=name ${x(m.cost) < L + 90 ? `x=${x(m.cost) + 12} y=${y(m.score) + 16} text-anchor=start` : `x=${x(m.cost) - 10} y=${y(m.score) - 8} text-anchor=end`}>${esc(short(m.model))}</text>`).join("")}
+  </svg><p id=tip hidden></p>`;
+  const tip = $("tip"), show = (e) => {
+    const c = e.target.closest("circle");
+    tip.hidden = !c;
+    if (c) { tip.textContent = c.dataset.tip; tip.style.left = c.getAttribute("cx") + "px"; tip.style.top = c.getAttribute("cy") + "px"; }
+  };
+  for (const ev of ["mouseover", "focusin"]) $("value").addEventListener(ev, show);
+  for (const ev of ["mouseleave", "focusout"]) $("value").addEventListener(ev, () => { tip.hidden = true; });
+})();
+
+$("n-seeds").textContent = D.knockout.length ? D.knockout[0].length * 2 : 0;
+$("n-entrants").textContent = D.standings.length;
 
 $("standings").innerHTML =
   "<thead><tr><th></th><th>Entrant</th><th class=num>Matches won</th><th class=num>Lost</th><th class=num>Game points</th></tr></thead><tbody>" +

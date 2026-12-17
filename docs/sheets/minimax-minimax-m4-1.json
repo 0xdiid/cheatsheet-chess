@@ -1,0 +1,286 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        },
+        {
+          "concept": "development_balance",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [],
+      "id": "middlegame_calculation",
+      "max_depth": 3,
+      "name": "Compact middlegame calculation",
+      "positions": 32,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "recapture",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 1,
+      "width": 2
+    },
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_stalemate",
+            "direction": "lower"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_confinement",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_proximity",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [],
+      "id": "endgame_calculation",
+      "max_depth": 3,
+      "name": "Compact endgame calculation",
+      "positions": 32,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "recapture",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 1,
+      "width": 2
+    }
+  ],
+  "definitions": [],
+  "format_version": "1.3",
+  "name": "Measured Classical Constitution",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "immediate_mate",
+      "name": "Take immediate checkmate",
+      "when": null
+    },
+    {
+      "calculation": "endgame_calculation",
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_stalemate",
+            "direction": "lower"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "endgame",
+      "name": "Calculate the sparse ending",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "endgame",
+        "value": null
+      }
+    },
+    {
+      "calculation": "middlegame_calculation",
+      "candidates": {
+        "order": [
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "middlegame",
+      "name": "Calculate the middlegame",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "false",
+        "concept": "endgame",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "repeats",
+            "direction": "lower"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "rank",
+      "id": "fallback",
+      "name": "Choose a sound fallback move",
+      "when": null
+    }
+  ]
+}

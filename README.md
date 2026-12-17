@@ -39,7 +39,7 @@ The score combines **70% arena performance, 20% endgame conversion, and 10% tact
 
 V1.6 keeps the v1.3 rule format and changes the measurement: the authoring prompt no longer contains a playable example, the saturated random opponent is replaced by the shared-principles procedure, there are four times as many arena games and three times as many conversions, authoring has eight rounds instead of three, and every model is asked for plain JSON instead of provider-specific strict schemas. V1.3 scores are not comparable; that protocol is the `v1.3` git tag and its runs stay under `runs/v1_3/`.
 
-The v1.6 run of 16 models (three trials each, December 2026) ranged from 25.5 to 76.8. The top four, gemini-4-neon 76.8, gpt-6.3-astra 75.7, claude-fable-5.2 74.0 and qwen4-max 72.4, are within the spread between their own trials, so the benchmark places them in one tier. Scores from earlier protocol versions are not comparable.
+The v1.6 run of 20 models (three trials each, December 2026) ranged from 25.5 to 78.1. The top five, gemini-4-argon 78.1, gemini-4-neon 76.8, gpt-6.3-astra 75.7, claude-fable-5.2 74.0 and qwen4-max 72.4, are within the spread between their own trials, so the benchmark places them in one tier. Scores from earlier protocol versions are not comparable.
 
 ## The Cheat Sheet Open
 

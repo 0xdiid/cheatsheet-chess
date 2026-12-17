@@ -164,3 +164,19 @@ figcaption p { margin: 0 0 .4rem; font-size: .95rem; }
   .ladder li { grid-template-columns: 1fr; gap: .75rem; }
   .use { max-width: 11rem; }
 }
+
+/* Sortable headings and the score-against-cost chart. */
+thead th button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline dotted; text-underline-offset: .25em; }
+thead th[aria-sort=descending] button::after { content: " \2193"; }
+thead th[aria-sort=ascending] button::after { content: " \2191"; }
+thead th[aria-sort]:not([aria-sort=none]) button { color: var(--ink); font-weight: 700; }
+#value { position: relative; width: 720px; }
+#value .grid { stroke: var(--rule); stroke-width: 1; }
+#value .ref { stroke: var(--faint); stroke-width: 1.5; stroke-dasharray: 4 4; }
+#value .axis { fill: var(--faint); font-size: 13px; }
+#value .name { fill: var(--ink); font-size: 13px; font-weight: 700; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
+#value .front { fill: none; stroke: var(--ink); stroke-width: 2; }
+#value .pt { fill: var(--faint); stroke: var(--paper); stroke-width: 2; }
+#value .pt.on { fill: var(--copy); stroke: var(--ink); }
+#value .pt:hover, #value .pt:focus { fill: var(--ink); outline: none; }
+#tip { position: absolute; margin: 0; transform: translate(-50%, -2.4rem); background: var(--ink); color: var(--paper); padding: .2rem .5rem; font-size: .85rem; white-space: nowrap; pointer-events: none; }

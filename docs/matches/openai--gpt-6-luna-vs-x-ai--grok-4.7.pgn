@@ -1,0 +1,935 @@
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 c5 2. Nf3 d6 3. Ng5 Nf6 4. Bb5+ Nc6 5. Bxc6+ bxc6 6. a3 Bd7 7. Ra2 Qa5 8. Ra1 O-O-O 9. Nxf7 Nxe4 10. Qh5 Kb7 11. Qh4 Qb5 12. Qxe4 Kb6 13. Qe3 Bg4 14. Qe4 a5 15. Qe3 h5 16. Qg5 Qe2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. d4 Nf6 2. c4 g6 3. Qa4 Bg7 4. Qa3 O-O 5. Qc5 Na6 6. Qb5 Ne4 7. Qd5 Nb4 8. Qa5 Bxd4 9. Qa4 Bxf2+ 10. Kd1 c5 11. Qb5 e5 12. Qa4 d6 13. Qb5 Bf5 14. Qxb7 Bg4 15. Qxe4 a5 16. Qb7 Qf6 17. Qe4 Rad8 18. Qb7 Qf5 19. Qe7 Qc2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 e6 2. d4 d5 3. Qh5 dxe4 4. Qe5 Nc6 5. Qxe4 Nf6 6. Qf3 Nxd4 7. Qf4 Nxc2+ 8. Ke2 Nxa1 9. Qe5 Bb4 10. Qb5+ Ke7 11. Qc4 Bd7 12. Qd4 Kf8 13. Qf4 Bc6 14. Qc4 Kg8 15. Qf4 Nc2 16. Qc4 Be1 17. Qc5 Rc8 18. Qc4 Qd6 19. Qb3 Nd4+ 20. Kxe1 Ne4 21. Qc4 a5 22. Qd3 Ba4 23. Qc4 b6 24. Qd3 c5 25. Qc4 Rc6 26. Qxa4 Qd5 27. Qa3 Nc2+ 28. Ke2 b5 29. Qf3 Qxa2 30. Qxe4 Qxb1 31. Qxc6 Qxc1 32. Qa8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nb5 Nc6 4. Rb1 Bc5 5. a3 O-O 6. a4 Ne4 7. a5 Bxf2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 c6 2. d4 d5 3. Qh5 dxe4 4. Qe5 Nd7 5. Qf5 Qb6 6. Qxe4 Ngf6 7. Qf5 Qxd4 8. Qf3 e5 9. Qf5 Bc5 10. Qg5 Qxf2+ 11. Kd1 Qxf1+ 12. Kd2 Ne4# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. d4 d5 2. Nf3 Nf6 3. Ng5 Nc6 4. a3 Bf5 5. Ra2 a5 6. Ra1 Ra6 7. Ra2 b5 8. Nc3 Qd6 9. Nxb5 h5 10. Nxd6+ cxd6 11. Ra1 Rh6 12. Nxf7 Kxf7 13. Bg5 Ke6 14. Bd2 Nxd4 15. Be3 Ke5 16. Bg5 Ne4 17. Qd3 Nxg5 18. Qd2 Re6 19. Qe3+ Kf6 20. Qf4 Nxc2+ 21. Kd2 Nxa1 22. Qd4+ Kf7 23. Qxd5 Nc2 24. Qxf5+ Ke8 25. Qb5+ Kd8 26. Qc4 Re5 27. Qc3 Ne4+ 28. Kd3 Nxf2+ 29. Kxc2 Nxh1 30. Qd2 Kd7 31. Qf4 Kc6 32. Qc4+ Kd7 33. Qf4 Ke6 34. Qc4+ Kf5 35. Qc8+ Ke4 36. Qb7+ Kd4 37. Qc8 Rb6 38. Qd8 Nf2 39. Qxb6+ Kd5 40. Qd8 Kd4 41. Qb6+ Kd5 42. Qd8 Ke4 43. Qa8+ Kd4 44. Qf3 Rb5 45. Qf7 e5 46. Qe8 d5 47. Qf7 Ne4 48. Qe8 Bc5 49. Qc6 g5 50. Qc7 a4 51. Qc6 g4 52. Qd7 h4 53. Qc6 Rb3 54. Qxa4+ Ke3 55. Qxb3+ Kd4 56. Qd3# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 e5 2. Bc4 Nf6 3. Ke2 Nxe4 4. Bd5 Bd6 5. Bxe4 Na6 6. Bd3 O-O 7. Bb5 Nc5 8. a3 a5 9. Ra2 f5 10. Bc4+ Kh8 11. Ra1 c6 12. Ra2 Rf6 13. Ra1 g5 14. Nf3 h5 15. Nxg5 Kg7 16. Ra2 Kg6 17. Ke3 Kxg5 18. Qf3 Ra7 19. Qg3+ Kh6 20. Qf3 b6 21. Qh3 Bb7 22. Qf3 Kg5 23. Qg3+ Kh6 24. Qf3 Qe7 25. Qh3 Kg5 26. Qf3 a4 27. Qg3+ Kh6 28. Qf3 Ra5 29. Qh3 Kg5 30. Qf3 h4 31. Qh3 Ne4 32. Qf3 Rc5 33. Qh3 Rxc4 34. d3 Rxc2 35. Qf3 Rc5 36. Qh3 Rd5 37. Qf3 b5 38. Qh3 c5 39. Qf3 Bc6 40. Qh3 Qe6 41. Qf3 Rd4 42. Qh3 Qxa2 43. Qf3 Qxb1 44. Qh3 Qxd3# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. Nf3 d5 2. g3 Nf6 3. Ng5 Nc6 4. a3 Bf5 5. Ra2 a5 6. Ra1 Ra6 7. Ra2 b5 8. Nc3 Qd6 9. Nxb5 h5 10. Ra1 Rh6 11. Ra2 e5 12. Ra1 Be7 13. Ra2 Rb6 14. Nxd6+ cxd6 15. Ra1 Nd4 16. Ra2 Rb5 17. Ra1 Rc5 18. Ra2 Kd7 19. Nxf7 Ne4 20. Ra1 Re6 21. Ra2 g6 22. Ra1 Kc6 23. Ra2 a4 24. Ra1 Rc4 25. d3 Kc5 26. dxc4 Kxc4 27. Qd3+ Kc5 28. Qe3 Bf6 29. Qd3 Kc6 30. Qe3 Nxc2+ 31. Kd1 Nxa1 32. Qf3 Kc5 33. Qe3+ Kc4 34. Qd3+ Kc5 35. Qf3 Kd4 36. Qd3+ Kc5 37. Qf3 d4 38. Qd3 Nxf2+ 39. Kd2 Nxh1 40. Qf3 Nc2 41. Qa8 Nf2 42. Qc8+ Kd5 43. Qd7 Ne3 44. Qa7 Nxf1+ 45. Ke1 Nxh2 46. Qd7 Be4 47. Qb5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 d6 2. d4 Nf6 3. Bb5+ c6 4. Bxc6+ Nxc6 5. Kd2 Nxd4 6. Ke3 Be6 7. Qxd4 Ng4+ 8. Kd3 a5 9. Qa4+ b5 10. Qa3 Nxf2+ 11. Ke3 Nxh1 12. Qc3 Ra6 13. Qa3 Rc6 14. Qd3 g5 15. Qxb5 Bg7 16. Qxg5 Rxc2 17. Qxg7 Rxc1 18. Qd4 Rxg1 19. Qg7 Re1+ 20. Kd3 Rd1+ 21. Kc2 Re1 22. Qc3 Rxe4 23. Qc6+ Kf8 24. Qa6 Nf2 25. Qa7 f5 26. Qa6 h5 27. Qa7 Rh6 28. Qa6 Rf6 29. Qa7 d5 30. Qc5 Qb8 31. Nc3 Qxh2 32. Qb6 Qxg2 33. Qc5 Qf3 34. Qb6 Qd3+ 35. Kc1 Qc4 36. Qd8+ Kg7 37. Qxe7+ Kh8 38. Qd8+ Bg8 39. Qa8 Nd3+ 40. Kc2 Nb4+ 41. Kc1 Nd3+ 42. Kc2 Nb4+ 43. Kc1 Nd3+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. d4 f5 2. g3 Nf6 3. a3 Ne4 4. Nd2 Nc6 5. Ra2 Nxd4 6. Nxe4 fxe4 7. Qxd4 a5 8. Qe5 Ra6 9. Qf5 Rd6 10. Qf4 b5 11. Qe5 Ba6 12. Qf4 c5 13. Qe5 g6 14. Qf4 Bg7 15. Qg4 Bd4 16. Qxe4 O-O 17. Qd3 Bxf2+ 18. Kd2 Rf5 19. Qxd6 exd6 20. Ra1 Qg5+ 21. Kd1 Bd4 22. Bxg5 Rxf1+ 23. Kd2 Rxa1 24. a4 bxa4 25. c4 Bxc4 26. e3 Bxb2 27. Nf3 Rxh1 28. Kc2 a3 29. e4 Kg7 30. e5 a4 31. exd6 Ba1 32. Kd2 Bb2 33. Kc2 Bd4 34. Kd2 a2 35. Nxd4 a1=Q 36. Bf6+ Kxf6 37. Nb3 axb3 38. Ke3 Rxh2 39. Kf3 Qd1+ 40. Ke4 Qxd6 41. Kf3 Qe5 42. Kg4 Be2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Nc3 Nf6 3. Nb5 Nxe4 4. Qg4 Nc6 5. Qf5 Nb4 6. Qxe5+ Be7 7. Qd4 Nxc2+ 8. Kd1 Nxa1 9. Qe5 Nxf2+ 10. Ke2 Nxh1 11. Qd4 O-O 12. Qd5 Nc2 13. Qe4 a5 14. Qf5 Ra6 15. Qe4 Rf6 16. Qe5 Rf2+ 17. Kd1 Rxf1+ 18. Kxc2 Rxg1 19. Qe3 Rxg2 20. Qe4 Rxh2 21. Qe5 Nf2 22. Qf4 c5 23. Qe5 Rh4 24. Qe3 Rb4 25. Qe1 Rxb5 26. Qe2 d5 27. Qe3 Bf5+ 28. d3 Qd6 29. Qe1 Nxd3 30. Qe3 Nxb2+ 31. Kd2 Nc4+ 32. Kc3 h5 33. Qe2 b6 34. Qf1 Qe5# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. c4 c5 2. Nf3 Nc6 3. Qa4 Nf6 4. Qb5 Ne4 5. Qa4 f5 6. Qb5 Nd6 7. Qxc5 Ne4 8. Qd5 Nb4 9. Qxf5 Nc2+ 10. Kd1 Nxa1 11. Qf4 Nxf2+ 12. Ke1 Nxh1 13. Qd4 Nc2+ 14. Kd1 Qa5 15. Qe4 Qxa2 16. Qf5 Qxb1 17. Qe4 Nf2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 g6 2. d4 Bg7 3. Qg4 Bxd4 4. Qf4 Nc6 5. Qg3 Nf6 6. Qa3 Nxe4 7. Qa4 Bxf2+ 8. Kd1 O-O 9. Qc4 a5 10. Qa4 d5 11. Qa3 Be6 12. Qa4 Rc8 13. Qa3 Nd4 14. Qd3 Qd6 15. Bh6 c5 16. Qa3 Rc6 17. Qa4 b6 18. Qa3 Rd8 19. Qa4 Rd7 20. Qa3 Qe5 21. Qa4 Qh5+ 22. Nf3 Qxh6 23. Ne5 Qh5+ 24. Kc1 Qxe5 25. Qa3 Kg7 26. Qa4 Bg4 27. Qa3 Kf6 28. Qa4 h5 29. Qa3 Rcd6 30. Qa4 e6 31. Qa3 g5 32. Qa4 Re7 33. Qa3 Be1 34. Qd3 Nf2 35. Qa3 Nxh1 36. Qa4 Qxh2 37. Qa3 Qf4+ 38. Nd2 Bxd2+ 39. Kb1 Qxf1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. d4 e6 2. Nf3 c5 3. Ne5 Bd6 4. dxc5 Bxe5 5. Qd3 Nc6 6. Qe4 Nf6 7. Qf3 O-O 8. Qb3 Ne4 9. Qa4 Nxc5 10. Qb5 Ne4 11. Qa4 d5 12. Qa3 Bd7 13. Qa4 Rc8 14. Qa3 Nd4 15. Qb4 Nxc2+ 16. Kd1 Nxb4 17. a4 Nxf2+ 18. Ke1 Nxh1 19. Na3 Bxa4 20. Rb1 Bxh2 21. Ra1 Ng3 22. Rb1 Qf6 23. Nc4 dxc4 24. Be3 Nxf1 25. Bxa7 Be5 26. Bb6 Nd5 27. Ra1 Nxb6 28. Ra3 Bxb2 29. Ra2 Bd4 30. Rxa4 Nxa4 31. e4 Nc3 32. e5 Qf2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 d5 2. exd5 Qxd5 3. a3 Be6 4. a4 Nc6 5. Ra3 O-O-O 6. Ra1 Nf6 7. Ra3 Ne4 8. Qf3 Nd4 9. Qd3 Kb8 10. Qe3 Nxc2+ 11. Kd1 Qc6 12. Qf3 Nd4 13. Qd3 Nxf2+ 14. Ke1 Nxh1 15. Qe3 Qxc1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. Nf3 Nf6 2. c4 e6 3. Qa4 Bc5 4. Qa5 O-O 5. Qa4 Ne4 6. Qa5 Bxf2+ 7. Kd1 Nc6 8. Qa3 Rb8 9. Qa4 b6 10. Qa3 Bb7 11. Qa4 Rc8 12. Qa3 Qf6 13. Qa4 Qf4 14. Qa3 Rcd8 15. Qa4 d6 16. Qa3 Rd7 17. Qa4 Rfd8 18. Qa3 Bc8 19. Qa4 Bb7 20. Qa3 Ne7 21. Qa4 c5 22. Qa3 Bc6 23. Qa6 Nf5 24. Qa3 Re7 25. Qa6 Rdd7 26. Qc8+ Rd8 27. Qxd8+ Be8 28. Qa8 Rd7 29. Qxe8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. e4 c5 2. Nf3 d6 3. Ng5 Nf6 4. Bb5+ Nc6 5. Bxc6+ bxc6 6. a3 Bd7 7. Ra2 a5 8. Ra1 Ra6 9. Ra2 e5 10. Ra1 Be7 11. Ra2 O-O 12. Ra1 Rb6 13. Ra2 Rb5 14. a4 Re8 15. axb5 cxb5 16. Nxf7 Kxf7 17. Ra1 Nxe4 18. Qf3+ Ke6 19. Qg4+ Kd5 20. Qe2 Be6 21. Qd3+ Kc6 22. Qxe4+ Kd7 23. Qb7+ Qc7 24. Qxb5+ Kd8 25. Qa4 d5 26. Qa2 Qd6 27. Qxa5+ Kd7 28. Qa7+ Kc6 29. Ra6+ Kb5 30. Qb7+ Kc4 31. Ra4# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. d4 Nf6 2. c4 g6 3. Qa4 Bg7 4. Qa3 Nc6 5. Qf3 Nxd4 6. Qf4 Nc2+ 7. Kd1 Nxa1 8. Qd4 O-O 9. Qc5 Ne4 10. Qa3 Nxf2+ 11. Ke1 Nxh1 12. Qa4 f5 13. Qa3 Nc2+ 14. Kd1 c6 15. Qa4 Bd4 16. Qb3 Bxg1 17. Qa4 Bxh2 18. Qb3 Bd6 19. Qd3 Nf2+ 20. Kxc2 e5 21. Be3 a5 22. Qc3 Ne4 23. Qd3 Ra6 24. Bh6 Rf6 25. Qf3 Kf7 26. Qd3 Ke6 27. Qf3 Rb6 28. Qd3 Rb4 29. Qa3 Rxc4+ 30. Kd3 b5 31. Qb3 Nc5+ 32. Kd2 Ba6 33. Na3 Qe7 34. Qe3 Kd5 35. Qf3+ Kd4 36. e3# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. e4 e6 2. d4 d5 3. Qg4 Nc6 4. Qf4 Nxd4 5. Qe5 Nxc2+ 6. Ke2 Nxa1 7. Qc3 dxe4 8. Qa5 Qd3+ 9. Ke1 Nc2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nb5 Nc6 4. Rb1 Bc5 5. a3 O-O 6. Ra1 a5 7. Ra2 Ra6 8. Ra1 g5 9. Nf3 h5 10. Nxg5 Rb6 11. Ra2 Qe7 12. Nxc7 Nd4 13. Qa4 Rd6 14. Qxa5 Nb3 15. Qb5 Nxc1 16. Qxc5 Nxa2 17. Qb5 Nc1 18. Qb4 Rd4 19. Qb6 Rxc4 20. Qb5 Rxc7 21. Qb6 Rc4 22. Qb5 Rd4 23. Qb6 d5 24. Qa7 Bf5 25. Qb6 Re8 26. Qa7 b5 27. Qb6 Kf8 28. Qc6 Nb3 29. Qxb5 Nxd2 30. Qb6 Nc4 31. Qa6 Nxb2 32. Qb5 Rd1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. e4 c6 2. d4 d5 3. Qh5 dxe4 4. Qc5 Nd7 5. Qa3 Qb6 6. Qa4 Ngf6 7. Qa3 Qxd4 8. Qb3 Qc5 9. Qa4 Qb6 10. Qa3 Qd4 11. Qb3 Qc5 12. Qa4 Qb6 13. Qa3 Qd4 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. d4 d5 2. Nf3 Nf6 3. Ng5 Ng4 4. a3 Qd6 5. Ra2 Qa6 6. Ra1 Qa5+ 7. b4 Qa4 8. Nc3 Qa6 9. Nxd5 Qa4 10. Nxc7+ Kd8 11. Nxf7+ Kxc7 12. Nxh8 Qa6 13. Nf7 Qa4 14. d5 Qa6 15. Qd4 Qa4 16. Qc4+ Kb6 17. Qc5+ Ka6 18. Qc4+ b5 19. Qxc8+ Kb6 20. Qd8+ Ka6 21. Qc8+ Kb6 22. Qd8+ Ka6 23. Qc8+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Bc4 Nf6 3. a3 Nxe4 4. Bd5 Qg5 5. Qf3 Bc5 6. Qxf7+ Kd8 7. Bxe4 Bd4 8. Nf3 Qxg2 9. Bf5 Qxh1+ 10. Ke2 Qxc1 11. Be4 Bxb2 12. Bf5 Bxa1 13. Be4 Qxb1 14. Bf5 Qb2 15. Be4 Qxa3 16. Bf5 Qc1 17. Be4 Qh1 18. Bf5 Qc1 19. Be4 Qh1 20. Bf5 Qc1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. Nf3 d5 2. g3 Nf6 3. Ng5 Ng4 4. a3 Qd6 5. Ra2 Qa6 6. Ra1 Qa4 7. Nc3 Qa5 8. Nxd5 Qxd5 9. Nxf7 Qxh1 10. Nxh8 Nxh2 11. Ra2 Qxf1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 d6 2. d4 Nf6 3. Bb5+ c6 4. Bxc6+ bxc6 5. Nc3 Nbd7 6. Be3 Ba6 7. Nf3 Ng4 8. Ng5 Qa5 9. Qxg4 O-O-O 10. Nxf7 Kb7 11. Nxh8 Bc4 12. Qf4 Qh5 13. Qg3 a6 14. Qf4 e6 15. Qg3 Be7 16. Qxg7 Bh4 17. Qxd7+ Rxd7 18. d5 Bf6 19. dxc6+ Kxc6 20. a4 Bxh8 21. Ra3 Kc7 22. Bb6+ Kxb6 23. a5+ Ka7 24. Nb5+ axb5 25. Re3 Bxb2 26. f4 Bc1 27. c3 Bxe3 28. g3 Qe2# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Nc6 4. Nb5 Ne4 5. Nxa7 Nxa7 6. Be3 Nc6 7. Nf3 Ra5 8. Bg2 Rd5 9. O-O b5 10. Qd3 Ba6 11. Qa3 h5 12. Qxa6 g6 13. Qb7 Bg7 14. Qa6 O-O 15. Qb7 Kf7 16. Qa6 Ke6 17. Qb7 Rf6 18. Qa6 d6 19. Qxc6 Kf7 20. Qxd5+ Ke8 21. Qxb5+ Kf7 22. Qd5+ Ke8 23. Qc6+ Kf7 24. Qd5+ Ke8 25. Qc6+ Kf7 26. Qd5+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 e5 2. Nc3 Nf6 3. Nb5 Nxe4 4. Qf3 Nc6 5. Qxe4 Bc5 6. Qd5 O-O 7. Qxc5 Qf6 8. Nxc7 Qf4 9. Nxa8 Rd8 10. Qb5 Nd4 11. Qc4 a5 12. Qc3 d5 13. Qxa5 Nxc2+ 14. Ke2 Nxa1 15. Qxd8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. c4 c5 2. Nf3 Nc6 3. Qa4 Nf6 4. Qa3 Ne4 5. Qa4 h5 6. Qa3 Rh6 7. Qe3 Rd6 8. Qxe4 a5 9. Qe3 Ra6 10. Qxc5 g6 11. Qb5 Bg7 12. Qc5 Bf6 13. Qb5 Re6 14. Qd5 Qb6 15. Qd3 Qc5 16. Qxg6 fxg6 17. a4 Qxc4 18. Na3 Qxa4 19. Ra2 Qb3 20. g3 Qxa2 21. Bg2 Qa1 22. O-O Rxe2 23. Nc4 Qa4 24. Nxa5 Nxa5 25. d3 Qc6 26. Bf4 Bxb2 27. h4 Bc3 28. Rd1 Qa4 29. Kf1 Qxd1+ 30. Ne1 Qxe1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. e4 g6 2. d4 Bg7 3. Qg4 Bxd4 4. Qf4 Nc6 5. Qg3 Nf6 6. Qa3 Nxe4 7. Qa4 Bxf2+ 8. Kd1 O-O 9. Qxe4 a5 10. Qf3 e6 11. Qxf2 d5 12. Qc5 Bd7 13. Qa3 Rc8 14. Qc5 f5 15. Qa3 Rf6 16. Qc3 Kf7 17. Qb3 h5 18. Qxb7 Qe7 19. Qa6 Qc5 20. Qb7 Qf2 21. Qa6 Qd4+ 22. Nd2 Qf2 23. Qb7 Qd4 24. Qa6 Qf2 25. Qb7 Qd4 26. Qa6 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. d4 e6 2. Nf3 c5 3. Ne5 Bd6 4. Nxd7 Kxd7 5. dxc5 Nc6 6. cxd6 Nf6 7. Nc3 Re8 8. Rb1 a5 9. a4 Ra6 10. Qd3 h5 11. Qb5 Kxd6 12. Qd3+ Ke5 13. f4# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. e4 d5 2. exd5 Qxd5 3. Bb5+ Qxb5 4. Qf3 Nd7 5. Qa3 Ngf6 6. Qc3 Qd5 7. Qxc7 Qxg2 8. Qc3 Qxh1 9. Qc7 Qxg1+ 10. Ke2 Qxc1 11. Qc3 b5 12. Qc6 Qxb2 13. Qxa8 Qxa1 14. Qxc8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. Nf3 Nf6 2. c4 e6 3. Qa4 Bc5 4. Qa5 Nc6 5. Qxc5 a6 6. Qg5 O-O 7. Qc5 Rb8 8. Qa3 h5 9. Qc5 Re8 10. Qg5 b6 11. Qe3 Bb7 12. Qf4 a5 13. Ng5 Kf8 14. Qf3 Ke7 15. Qa3+ d6 16. Qf3 Rc8 17. Qa3 Qd7 18. Qf3 Rcd8 19. Qa3 g6 20. Qf3 e5 21. Qa3 Qf5 22. Qa4 Qxg5 23. Qa3 Nd4 24. Qa4 Be4 25. Qa3 Nc2+ 26. Kd1 Nxa1 27. Qa4 Bxb1 28. Qa3 Be4 29. Qa4 c5 30. Qa3 Nc2 31. Qa4 Nd4 32. Qa3 Rd7 33. Qa4 Ke6 34. Qa3 Ree7 35. Qh3+ Qf5 36. Qe3 a4 37. Qa3 Qxf2 38. Qxa4 Qf4 39. Qxd7+ Rxd7 40. a4 g5 41. Rg1 Qxh2 42. e3 Qxg1 43. exd4 Qxf1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 c5 2. Nf3 d6 3. Ng5 Qa5 4. Qh5 Qa4 5. Nxf7 Qxc2 6. Nxh8+ g6 7. Qxh7 Qxc1+ 8. Ke2 Qxb2 9. Qxg8 Qxa1 10. Qxg6+ Kd8 11. Nf7+ Ke8 12. Nxd6+ Kd8 13. Qe8+ Kc7 14. Nxc8 Qxb1 15. Qxf8 Qxa2 16. Nxe7 Qc4+ 17. Kf3 Qb4 18. Nd5+ Kc6 19. Qc8+ Kd6 20. Qc7+ Ke6 21. Qe7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. d4 Nf6 2. c4 g6 3. Qa4 Ng4 4. Qa3 Nc6 5. Qf3 Nxd4 6. Qxg4 Nc2+ 7. Kd1 Nxa1 8. Qd4 a5 9. Qxh8 Ra6 10. Qxh7 Rd6+ 11. Nd2 Rd4 12. Qh8 Rf4 13. Qe5 Rxf2 14. Qxa5 Rf4 15. Qa8 Rd4 16. Qa7 Rf4 17. Qa8 Rd4 18. Qa7 Rf4 19. Qa8 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 e6 2. d4 d5 3. Qg4 Qf6 4. Qg3 dxe4 5. Qxc7 Qxd4 6. Qxc8+ Ke7 7. Qxb7+ Kf6 8. Qxa8 Qb4+ 9. Kd1 Qd4+ 10. Ke1 Qb4+ 11. Kd1 Qd4+ 12. Ke1 Qb4+ 13. Nc3 Qa5 14. Qxb8 Qc5 15. Nxe4+ Kg6 16. Qa8 Qxc2 17. Qxf8 Qxe4+ 18. Kd2 Qd4+ 19. Ke1 Qe4+ 20. Kd2 Qd4+ 21. Ke1 Qe4+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "openai/gpt-6-luna"]
+[Black "x-ai/grok-4.7"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nb5 Ne4 4. Nxa7 Rxa7 5. Nf3 Nc6 6. Nxe5 Nxe5 7. d4 Nxc4 8. Qc2 Qf6 9. Qxc4 Nxf2 10. Qxc7 Nxh1 11. Qxc8+ Ke7 12. Qc5+ d6 13. Qxa7 Qf2+ 14. Kd2 Qxf1 15. Qxb7+ Ke8 16. Qb8+ Ke7 17. Qc7+ Ke8 18. Qb8+ Ke7 19. Qc7+ Ke8 20. Qb8+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 c5 2. Nf3 d6 3. Nc3 Qa5 4. Bc4 Qb4 5. O-O Qxc4 6. Ng5 Qd4 7. Rb1 Qc4 8. a3 Qd4 9. b3 Qe5 10. Bb2 Qf6 11. Nd5 Qxg5 12. Nc7+ Kd7 13. Nxa8 Qf4 14. Bc3 Qh4 15. Ba5 Qf4 16. Nc7 Qh4 17. Nd5 Qxe4 18. Bc7 Kc6 19. Bxb8 Qd4 20. Bxa7 Qxd5 21. Qe2 Qd4 22. Rbd1 Qb2 23. Qd3 Qa2 24. c4 Qb2 25. Rfe1 Qa2 26. Re4 Qb2 27. a4 Qa2 28. Rde1 Qa3 29. R1e3 Qb4 30. Re2 Qa5 31. R2e3 Qb4 32. Rf3 Qa5 33. Rxf7 Qb4 34. Rxf8 Qa5 35. Rxc8+ Kd7 36. Qd5 Nf6 37. Qe6# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Ng4 4. Bf4 a5 5. Nf3 a4 6. Nd5 Ra5 7. Ng5 a3 8. Rc1 axb2 9. Rc3 b1=Q 10. Qxb1 Ra4 11. Qb5 Rxa2 12. h4 Nxf2 13. Kxf2 Ra1 14. Ke3 Rd1 15. Kf3 Rxd4 16. Be5 Rd1 17. Bxh8 Rd2 18. Nxh7 Rd1 19. Be5 Rd2 20. Kg3 Rd1 21. Rf3 Rc1 22. e4 Rd1 23. Be2 Rd2 24. Re1 Rc2 25. Rf4 Rd2 26. c5 Rc2 27. Rd1 Rxe2 28. Qxe2 Nc6 29. Qg4 Nxe5 30. Kh3 Nxg4 31. Kxg4 b5 32. Kf3 c6 33. Rd4 e5 34. g4 Qxh4 35. Ke3 Qg3+ 36. Kd2 Qh2+ 37. Kc1 Qg1+ 38. Kb2 Qh2+ 39. Ka1 Qg1+ 40. Ka2 Qh2+ 41. Ka1 Qg1+ 42. Ka2 Qh2+ 43. Ka1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Qh4 4. Be3 Qf6 5. Bd3 Qh4 6. Nge2 Qg4 7. O-O Qh4 8. Rc1 Qg4 9. a4 Qh4 10. b3 Qg4 11. Qd2 Qh4 12. Rcd1 Qg4 13. Rfe1 Qh4 14. Kf1 Qg4 15. Kg1 Qh4 16. Kf1 Qg4 17. Kg1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "1"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Ng4 4. Nd5 a5 5. Qa4 Nxf2 6. Kxf2 Ra6 7. Nxe5 Qg5 8. Nxc7+ Kd8 9. Nxf7+ Kxc7 10. Nxg5 Rf6+ 11. Ke1 Rf5 12. Kd1 Rf2 13. Qxa5+ b6 14. Qa7+ Bb7 15. Kc2 Rf5 16. Kd3 Rf2 17. Ne4 Rf4 18. a4 Rxe4 19. Kc2 Rxc4+ 20. Kb1 Rb4 21. Ra3 Rc4 22. Rd3 Rb4 23. Kc2 Rc4+ 24. Kb1 Rb4 25. Kc2 Rc4+ 26. Kb1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 c6 2. d4 d5 3. Nc3 Qa5 4. Be3 Qb4 5. Bd3 Qxb2 6. Nge2 Qa3 7. O-O Qb2 8. Bg5 Qa3 9. Rb1 Qa5 10. Rb3 dxe4 11. Nxe4 Qd5 12. a4 Qe6 13. Nc5 Qd5 14. Rb4 Qa2 15. Be4 Qa3 16. c4 Qa2 17. Qd3 Qxe2 18. Qxe2 a5 19. Qf3 axb4 20. Rd1 Ra5 21. Rd3 Ra7 22. Qf4 Ra5 23. Qxb8 Rxa4 24. Qxc8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. d4 d5 2. Nf3 Nf6 3. Nc3 Ng4 4. Bf4 a5 5. Ng5 a4 6. Rc1 Ra5 7. Qd3 a3 8. Kd1 Nxf2+ 9. Kd2 Nxh1 10. Qe3 axb2 11. h4 b1=Q 12. Nxb1 Ra4 13. Nc3 Ra3 14. Kd1 Nf2+ 15. Qxf2 Rxc3 16. a4 Rc4 17. Qe3 Rb4 18. Qe5 Rc4 19. g3 Nc6 20. Bg2 Rb4 21. Bf3 Rc4 22. Ke1 Rb4 23. Kd2 Rc4 24. Kd1 Rb4 25. Kd2 Rc4 26. Kd1 Rb4 27. Kd2 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nf3 Nxe4 4. Nxe5 Qf6 5. O-O Qb6 6. Bxf7+ Kd8 7. a4 Qf6 8. d4 Qe7 9. Be3 Qf6 10. Qd3 Qe7 11. Qxe4 Qf6 12. Nc3 Qe7 13. Nd5 Qd6 14. Rad1 Qa6 15. b3 Qe2 16. Kh1 Qa6 17. f4 Qe2 18. c3 Qa2 19. Rd3 Qe2 20. c4 Qxf1+ 21. Bg1 Qb1 22. a5 Qf1 23. Re3 Qc1 24. f5 Qa1 25. Bh5 Qc1 26. Nf7# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "2"]
+
+1. Nf3 d5 2. g3 Nf6 3. Nc3 Ng4 4. Bg2 a5 5. O-O a4 6. Ng5 Ra5 7. d4 Ra6 8. Bf4 Ra5 9. Rc1 Ra6 10. Qd3 Ra5 11. Bf3 a3 12. Kg2 axb2 13. Rcd1 b1=Q 14. Nxb1 Ra4 15. Qb5+ Bd7 16. Bxd5 Bxb5 17. Bxf7+ Kd7 18. Nc3 Ra3 19. Nxb5 Ra4 20. Be6+ Kc6 21. Bxg4 Qd5+ 22. Kg1 Ra5 23. Nxc7 Ra3 24. Rb1 Qa5 25. c4 Ra4 26. Kg2 Ra3 27. Kg1 Ra4 28. Kg2 Ra3 29. Kg1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 Nxe4 4. Nxe4 Nc6 5. Bc4 Nb4 6. Be3 Nxa2 7. Bxa2 Bf5 8. Ne2 Bxe4 9. O-O Bxc2 10. Qxc2 a5 11. Qe4 Ra6 12. Qxb7 h5 13. Qxa6 f5 14. Qxa5 Kd7 15. Qxf5+ Kc6 16. Qf3+ Kd7 17. Qf5+ Kc6 18. Qf3+ Kd7 19. Qf5+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Ng4 4. Bf4 Nxh2 5. Rxh2 Nc6 6. Nf3 Nb4 7. Bg2 Nxa2 8. Nxa2 a5 9. Ne5 Ra6 10. Bg5 Rd6 11. Nc3 Rxd4 12. Qxd4 Rg8 13. Rxa5 e6 14. Rxh7 Qxg5 15. Kf1 Qc1+ 16. Nd1 Qxc2 17. Qh4 Qxd1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Nc3 Nf6 3. Nf3 Ng4 4. Bc4 Nxh2 5. Nxh2 Qg5 6. O-O Qf4 7. a4 Qg5 8. Nf3 Qf4 9. Nd5 Qxe4 10. Nxc7+ Ke7 11. Nxa8 Qxc4 12. Nxe5 Qa6 13. Nc7 Qa5 14. Qf3 Qxc7 15. Nxf7 Qxc2 16. Nxh8 Qc4 17. Qf5 Qa6 18. Qxh7 Qc4 19. Ng6+ Kd8 20. Nxf8 Qc5 21. Qxg7 Qc4 22. Qe5 Qa6 23. Qxb8 Qc4 24. Qxa7 Qb3 25. Qc5 Qd3 26. Re1 Qb3 27. Re5 Qd1+ 28. Kh2 Qb3 29. Kg1 Qd1+ 30. Kh2 Qb3 31. Kg1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "1"]
+[BlackSheet "3"]
+
+1. c4 c5 2. Nf3 Nc6 3. Nc3 Qa5 4. Ng5 Qa6 5. Nd5 Qxc4 6. Nc7+ Kd8 7. Nxa8 Qa6 8. Nxf7+ Ke8 9. Nxh8 Qa5 10. g4 Qa6 11. Nc7+ Kd8 12. Bg2 Kxc7 13. Bd5 Qa5 14. Bxg8 Qa6 15. Bxh7 Qa5 16. O-O Qa6 17. Nf7 Qc4 18. Bf5 Qxf7 19. Qa4 Qd5 20. Qb5 Nd4 21. a4 Qe5 22. Ra3 Qf4 23. Qxc5+ Kb8 24. Qc3 Nxe2+ 25. Kg2 Qd6 26. Qc4 Qb6 27. Qxe2 Qc6+ 28. Kg1 Qc5 29. Qe4 Qa5 30. Qc4 Qb6 31. Be4 Qa5 32. Rd3 Qb6 33. Rd1 Qa5 34. b3 Qb6 35. Bb2 Qa5 36. Bd4 Qg5 37. b4 Qxg4+ 38. Kf1 Qxd1+ 39. Kg2 Qxa4 40. f3 Qd1 41. Kg3 Qe1+ 42. Kf4 Qe2 43. Kg4 Qxh2 44. Kf5 d5+ 45. Kg5 Qh6# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 a5 4. Be3 a4 5. Bc4 Ra5 6. Nge2 Ra7 7. O-O Ra5 8. Rc1 Ra7 9. Qd3 Ra5 10. f4 Ra7 11. Nd5 Ra5 12. Rf3 a3 13. b4 Nc6 14. Kf2 Nxd4 15. bxa5 b5 16. Qxa3 bxc4 17. Nec3 Nxf3 18. Kxf3 Bxc3 19. Nxc3 c6 20. Qc5 Qc7 21. Qxc4 Qxa5 22. g4 Qa3 23. h4 Qb2 24. a4 Qa3 25. Rd1 Qb2 26. Rd4 Qxc2 27. a5 Qh2 28. Qc5 Qh3+ 29. Ke2 Qg3 30. Kd3 Qe1 31. Qe5 Qg3 32. Qxh8 Qe1 33. Qxg8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. d4 e6 2. Nf3 c5 3. Nc3 Qa5 4. Be3 Qb4 5. Ne5 Qxb2 6. a4 Qxc3+ 7. Qd2 Qxa1+ 8. Qd1 Qc3+ 9. Qd2 Qa1+ 10. Qd1 Qc3+ 11. Qd2 Qa1+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe5+ 4. Nge2 Qa5 5. d4 Qb4 6. Be3 Qxb2 7. a4 Qb4 8. Rc1 Qc4 9. h4 Qb4 10. Qd3 Qa3 11. f4 Qb2 12. Qe4 Qa3 13. Rd1 Qb4 14. Rd3 Qc4 15. g3 Qb4 16. Bg2 Qc4 17. O-O Qb4 18. Kf2 Qc4 19. Bf3 Qb4 20. Nd5 Qc4 21. Rfd1 Qxc2 22. a5 Qa2 23. Nxc7+ Kd7 24. Nxa8 Qc2 25. g4 Qa4 26. R1d2 Qb4 27. Kg3 Qa4 28. Qe5 Qb4 29. Qxb8 Qa4 30. Qxa7 Qb4 31. Qb8 Qxa5 32. Kf2 Qa6 33. Qc7+ Ke6 34. Qxc8+ Kd6 35. Qxf8 Qa5 36. Bxb7 Qa7 37. Qxf7 Qa5 38. Qxg7 Qa7 39. Qxh8 Qa5 40. Qxg8 Qa7 41. Qd5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "1"]
+
+1. Nf3 Nf6 2. c4 e6 3. Nc3 Ng4 4. a4 Qf6 5. e4 Qf4 6. Bd3 Qf6 7. O-O Qf4 8. h4 Qf6 9. Ra2 Qf4 10. b3 Qf6 11. Bb2 Qf4 12. Qe2 Qf6 13. Rd1 Qf4 14. Kf1 Qf6 15. Ke1 Qf4 16. a5 Qf6 17. Ra4 Qf4 18. Nb5 Qh6 19. Nxc7+ Ke7 20. Nxa8 Qf4 21. Bd4 Nc6 22. c5 Qh6 23. Nc7 Qf4 24. Rc4 Nxa5 25. b4 Nb3 26. Nb5 Qh6 27. Nxa7 Qf4 28. Nxc8+ Kd8 29. Nb6 Qc7 30. b5 Qf4 31. h5 Qc7 32. Ng5 Qf4 33. Na4 Qxg5 34. Nc3 Qf4 35. b6 Qg5 36. g3 Qh6 37. Qxg4 Nxd4 38. Rxd4 Bxc5 39. Nb5 Qf6 40. Ke2 Qe5 41. f3 Qf6 42. Ke3 Qe5 43. Nc3 Qxd4+ 44. Kf4 Qd6+ 45. Kg5 Qe5+ 46. Kh4 Qd4 47. Qg5+ Ke8 48. Nb5 Qa4 49. Qxc5 Qb3 50. Kg5 Qa4 51. f4 Qb3 52. g4 Qa4 53. Qd6 Qb3 54. Nd4 Qa4 55. Re1 Qa5+ 56. Kh4 Qxd2 57. Kg5 Qa5+ 58. Kh4 Qc3 59. Kg5 Qa5+ 60. Kh4 Qc3 61. Re3 Qd2 62. Kg5 Qxe3 63. Bc4 Qc3 64. e5 Qe3 65. Bb5 Qe4 66. Bxd7+ Kd8 67. Bxe6+ Ke8 68. Bc4 Qe3 69. Bb5# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. e4 c5 2. Nf3 d6 3. Nc3 Qa5 4. Bc4 Qb4 5. O-O Qxc4 6. h4 Qa6 7. Rb1 Qc4 8. a3 Qa6 9. b3 Qa5 10. Bb2 Qa6 11. Rc1 Qa5 12. Qe2 Qa6 13. Nd5 Qxe2 14. Nc7+ Kd7 15. Nxa8 Qa6 16. Rce1 Qa5 17. c4 Qa6 18. Bc3 Qxa3 19. Re3 Qa2 20. g4 Qxb3 21. d3 Qa2 22. Rd1 Qb3 23. Rd2 Qb1+ 24. Kg2 Qc1 25. Kg3 Qxc3 26. Kf4 Qf6+ 27. Kg3 Qc3 28. Rde2 Qb3 29. Kf4 Qc3 30. g5 Qb3 31. Rd2 Qb4 32. Rde2 Qb3 33. h5 Qc3 34. Kf5 Qb3 35. Rd2 Qb4 36. Kf4 Qb3 37. Kg4 Qb4 38. Kf5 Qb3 39. Kf4 Qb4 40. Rde2 Qb3 41. Kf5 Qc3 42. Kf4 Qb3 43. Kg4 Qc3 44. Kh4 Qb3 45. Rd2 Qb4 46. Kg4 Qb3 47. Ree2 Qb4 48. Kf4 Qb3 49. Ke3 Qb4 50. Rc2 Qa4 51. Rc3 Qb4 52. Rd2 Qxc3 53. Kf4 Qb3 54. Re2 Qxd3 55. Kf5 Qxf3# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Ng4 4. Bf4 a5 5. Nf3 a4 6. Rc1 Ra5 7. Qd3 a3 8. b4 Nc6 9. Ne4 Nxb4 10. Rc3 Nxa2 11. h4 Nb4 12. Rh3 Nxd3+ 13. Rxd3 a2 14. Nfd2 a1=Q+ 15. Nb1 Qxb1+ 16. Kd2 Qa2+ 17. Kc3 Qa1+ 18. Kb4 Qb1+ 19. Kxa5 Qa1+ 20. Kb4 Qb1+ 21. Kc5 e5+ 22. Kd5 c6# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Qf6 4. Be3 Qg6 5. Bd3 Qxg2 6. Nge2 Qf3 7. O-O Qg4+ 8. Kh1 Qf3+ 9. Kg1 Qg4+ 10. Kh1 Qf3+ 11. Kg1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "2"]
+[BlackSheet "2"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Ng4 4. a4 a5 5. e4 Ra6 6. Bd3 Ra7 7. O-O Ra6 8. Nd5 Ra7 9. Ra2 Ra6 10. b3 Ra7 11. Bb2 Ra6 12. Bc3 Ra7 13. Rc2 Ra6 14. Qe2 Ra7 15. Rd1 Ra6 16. Kf1 Ra7 17. Ke1 Ra6 18. g3 Ra7 19. h3 Nxf2 20. Kxf2 Bc5+ 21. Ke1 Ra6 22. Bxe5 Ra7 23. Bxg7 Bf2+ 24. Kxf2 b5 25. Bxh8 bxa4 26. bxa4 Ra6 27. Bd4 Ra8 28. Ke3 Ra6 29. Ne5 Qg5+ 30. Kf3 Qh5+ 31. Ke3 Qg5+ 32. Kf3 Qh5+ 33. Ke3 Qg5+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "0-1"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. e4 c6 2. d4 d5 3. Nc3 Qa5 4. Be3 dxe4 5. Bc4 Qb4 6. Ne2 Qxc4 7. Nxe4 Qb4+ 8. Kf1 Qxb2 9. Qd3 Qxa1+ 10. Qd1 Qxd1# 0-1
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. d4 d5 2. Nf3 Nf6 3. Nc3 Ng4 4. Bf4 Nxh2 5. Nxh2 Nc6 6. Nf3 Nb4 7. Rh4 Nxa2 8. Nxa2 Be6 9. Nc3 Rc8 10. Rxa7 f5 11. Rxb7 Qd7 12. Ne5 Rd8 13. b4 Qd6 14. Rb5 Qxe5 15. dxe5 c6 16. Qd3 cxb5 17. Nxb5 Rd7 18. c3 g6 19. Qd4 Bg7 20. Kd2 Bxe5 21. Bxe5 O-O 22. f4 Kf7 23. Rxh7+ Ke8 24. Rh4 Rf7 25. e3 Kd8 26. Qb6+ Ke8 27. Qxe6 Kd8 28. Qxf7 Kc8 29. Qxg6 Kd8 30. Qg8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nf3 Nxe4 4. Nxe5 Qf6 5. O-O Qxe5 6. Qg4 Qa5 7. Qxe4+ Be7 8. d3 Qa4 9. Nc3 Qxc2 10. Be3 Qxb2 11. Rad1 Qxc3 12. a4 Qc2 13. g4 Qxa4 14. f4 Qc2 15. Rf3 Qxd1+ 16. Kf2 Qc2+ 17. Ke1 Qxh2 18. Bd5 Qh1+ 19. Kd2 Qg2+ 20. Kc3 Qxg4 21. Kd4 Qh5 22. Kc4 Qg4 23. d4 Qh5 24. Kd3 Qg4 25. Qe5 Qxf3 26. Bxf3 d5 27. Bxd5 Bf5+ 28. Qxf5 Bb4 29. Bxb7 Kf8 30. Bxa8 Na6 31. Qc8+ Ke7 32. Qxh8 Nc5+ 33. Kc4 Ne6 34. Kxb4 c5+ 35. Kc4 cxd4 36. Qxh7 dxe3 37. Kd5 Nxf4+ 38. Kd4 Ne2+ 39. Kxe3 a5 40. Kxe2 g5 41. Qh6 f5 42. Qxg5+ Ke6 43. Qg7 a4 44. Kd3 Kd6 45. Kc4 Ke6 46. Kc5 f4 47. Be4 a3 48. Kc6 a2 49. Kc5 a1=Q 50. Qxa1 Kd7 51. Qe5 Kd8 52. Qxf4 Kd7 53. Qd6+ Kc8 54. Bf5+ Kb7 55. Qb6+ Ka8 56. Be4# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "2"]
+[BlackSheet "3"]
+
+1. Nf3 d5 2. g3 Nf6 3. Nc3 Ng4 4. Bg2 Nxh2 5. Nxh2 Nc6 6. O-O Nb4 7. Nf3 Nxa2 8. Nxa2 Be6 9. Nc3 Rc8 10. Rxa7 c5 11. Rxb7 Rc6 12. Rb5 Qd6 13. b3 Qxg3 14. fxg3 h5 15. Ba3 Rh6 16. Kf2 Rf6 17. Ke3 d4+ 18. Ke4 dxc3 19. dxc3 Bf5+ 20. Kd5 Rcd6+ 21. Kxc5 Be4 22. Rb4 Rf5+ 23. Kc4 Rxf3 24. Rb5 Rxg3 25. Bxe4 Re3 26. Rxh5 Rxe4+ 27. Kc5 Re3 28. Rf4 Rxd1 29. Kc6 Rxc3+ 30. Kb5 Rxc2 31. Rh8 Rxe2 32. Kc6 Re6+ 33. Kc5 Re5+ 34. Kc4 Rc5+ 35. Bxc5 Rc1+ 36. Kd4 e5+ 37. Kxe5 Rxc5+ 38. Kd4 Rd5+ 39. Kxd5 g5 40. Kc6 gxf4 41. Kc7 f5 42. Rh7 Bd6+ 43. Kxd6 Kd8 44. Rh8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 a6 4. Bc4 Kd7 5. Bxf7 a5 6. Nb5 Nxe4 7. Qg4+ Kc6 8. Qxe4+ Kxb5 9. Qd3+ Kb6 10. Qa3 Ra7 11. Qc3 a4 12. Qb4+ Kc6 13. Qc4+ Kb6 14. Qb4+ Kc6 15. Qc4+ Kb6 16. Qb4+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. d4 f5 2. g3 Nf6 3. Nc3 Ng4 4. Nb5 Kf7 5. Bf4 Kf6 6. Nf3 a5 7. Bg2 a4 8. O-O a3 9. Qd3 axb2 10. Qc3 bxa1=Q 11. Rxa1 Ra4 12. Qc5 Ra5 13. Qb4 Nc6 14. Qc3 Ra4 15. Qc5 Ra5 16. Qc3 Ra4 17. Qc5 Ra5 18. Qc3 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. e4 e5 2. Nc3 Nf6 3. Nb5 Nxe4 4. Qf3 Qg5 5. Qxe4 Qh6 6. Nxc7+ Ke7 7. Nxa8 Qg5 8. Qb4+ Kf6 9. Qa4 Qf5 10. Qxa7 Qxc2 11. Qxb8 Qa4 12. Qxc8 Qa5 13. Qxb7 Qa4 14. Nb6 Qd4 15. Qb8 Qc5 16. Nxd7+ Kg6 17. Qe8 Qc6 18. Nxe5+ Kf5 19. Nxc6 Kg5 20. Qxf7 Kg4 21. Qf3+ Kg5 22. Qf7 Kg4 23. Qf3+ Kg5 24. Qf7 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "1"]
+
+1. c4 c5 2. Nf3 Nc6 3. Qa4 a5 4. Qa3 a4 5. Qxc5 Ra5 6. Qa3 Qb6 7. Qc3 Qc5 8. Qc2 Qb4 9. Qd3 Qb6 10. Qa3 Ra6 11. Qd3 Qb4 12. Qc2 Qb6 13. Qd3 Qb4 14. Qc2 Qb6 15. Qd3 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. e4 g6 2. d4 Bg7 3. Qg4 Bxd4 4. Qf4 Bxf2+ 5. Kxf2 a5 6. Qd2 Ra7 7. Qd4 Ra6 8. Qxh8 Rf6+ 9. Ke1 Rxf1+ 10. Kxf1 a4 11. Qxg8# 1-0
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. d4 e6 2. Nf3 c5 3. Ne5 Qa5+ 4. b4 Qxb4+ 5. c3 Qa5 6. Qb3 Qa6 7. Nd2 Qa5 8. Qb1 Qxc3 9. Qb5 Qc2 10. Qa5 Qf5 11. Qc7 Qc2 12. Qxc8+ Ke7 13. Qxb7 Qc3 14. Qxa8 Qc2 15. Qxb8 Qc3 16. Qxa7 Qc2 17. Nxd7 Qc3 18. Nxc5+ Kf6 19. Ne4+ Kg6 20. Nxc3 f5 21. Qd7 e5 22. dxe5 Bc5 23. Qc6+ Bd6 24. exd6 Kg5 25. Qc8 Kf6 26. Qd8+ Ke6 27. Qc8+ Kxd6 28. Qxf5 Ke7 29. Qe4+ Kd7 30. Qd5+ Ke8 31. Qe6+ Ne7 32. Qe4 Kd7 33. Qd3+ Kc8 34. Qh3+ Kd8 35. Qd3+ Ke8 36. Qe4 Kd7 37. Qd3+ Kc8 38. Qh3+ Kd8 39. Qd3+ Kc8 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe5+ 4. Ne4 Qxe4+ 5. Be2 Qxg2 6. a4 Qe4 7. Ra3 Qg2 8. Rd3 Qe4 9. b3 Qg2 10. Ba3 Qe4 11. Bc5 Qc6 12. Bd4 Qe4 13. Bc5 Qc6 14. Bd4 Qe4 15. Bc5 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "2"]
+
+1. Nf3 Nf6 2. c4 e6 3. Qa4 Ne4 4. Qa5 Qf6 5. Qxc7 Qh6 6. Qxc8+ Ke7 7. Qxb7 Nd6 8. Qxa8 Nxc4 9. Qxb8 Qf6 10. Qxa7 Qf5 11. Qa4 Qe4 12. Qb4+ d6 13. Qb8 Qc2 14. Qc7+ Ke8 15. Qc6+ Ke7 16. Qc7+ Ke8 17. Qc6+ Ke7 18. Qc7+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 c5 2. Nf3 d6 3. Ng5 Qa5 4. Qh5 Qa4 5. Nxf7 Qxc2 6. Nxh8+ g6 7. Qxh7 Qxc1+ 8. Ke2 Qxb2 9. Qxg8 Qxa1 10. Nxg6 Qxb1 11. Nxf8 Qxe4+ 12. Kd1 Qa4+ 13. Ke1 Qe4+ 14. Kd1 Qa4+ 15. Ke1 Qe4+ 16. Kd1 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. d4 Nf6 2. c4 g6 3. Qa4 Ng4 4. Qa3 Nxh2 5. Rxh2 Nc6 6. Qa4 Nxd4 7. Qa3 Nc2+ 8. Kd1 Nxa1 9. Qa4 b6 10. Qa3 c6 11. Qa4 c5 12. Qa3 Bb7 13. Qa4 Be4 14. Qa3 Bxb1 15. Qa4 Bc2+ 16. Qxc2 Nxc2 17. Kxc2 a5 18. Be3 Bg7 19. Nf3 Bxb2 20. Kxb2 Rb8 21. Ne5 a4 22. Rh6 a3+ 23. Kxa3 Ra8+ 24. Kb2 Ra4 25. Kc3 Rxa2 26. f4 Ra3+ 27. Kd2 Ra2+ 28. Kc1 Ra1+ 29. Kd2 Rxf1 30. Kc3 Rxf4 31. Bxf4 Qb8 32. Nxg6 Qxf4 33. Nxf4 O-O 34. Rxb6 e5 35. Nd3 f5 36. Nxc5 h5 37. Nxd7 Kf7 38. Nxe5+ Kg7 39. Rg6+ Kh7 40. Rg5 Rf6 41. Rxh5+ Kg8 42. Rg5+ Kh7 43. Rh5+ Kg8 44. Rg5+ Kh7 45. Rh5+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. e4 e6 2. d4 d5 3. Qg4 Qf6 4. Qg3 dxe4 5. Qxc7 Qxd4 6. Qxc8+ Ke7 7. Qxb7+ Kf6 8. Qxa8 Qb4+ 9. Kd1 Qd4+ 10. Ke1 Qb4+ 11. Kd1 Qd4+ 12. Ke1 Qb4+ 13. Ke2 Qb5+ 14. Kd1 Qxf1+ 15. Kd2 Qxf2+ 16. Kd1 Qxg2 17. Qxb8 Qxh1 18. Qxf8 Qxg1+ 19. Kd2 Qxh2+ 20. Kc3 Qc7+ 21. Kb3 Qb6+ 22. Ka3 Qa5+ 23. Kb3 Qb6+ 24. Ka3 Qa6+ 25. Kb3 Qb5+ 26. Ka3 Qc4 27. Qd8+ Ke5 28. Qb8+ Kd5 29. Qxa7 Qxc2 30. Qxf7 Qxc1 31. Qxg7 Qc2 32. Qxh8 Qd3+ 33. Kb4 Qc4+ 34. Ka3 Qd3+ 35. Kb4 Qc4+ 36. Ka3 Qd3+ 1/2-1/2
+
+[Event "Cheat Sheet Open"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "x-ai/grok-4.7"]
+[Black "openai/gpt-6-luna"]
+[Result "1-0"]
+[Termination "checkmate"]
+[WhiteSheet "3"]
+[BlackSheet "3"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nb5 Ne4 4. Nf3 Nxd2 5. Kxd2 Bb4+ 6. Kc2 Nc6 7. Qd3 Nd4+ 8. Nbxd4 exd4 9. Nxd4 Qf6 10. Qe4+ Kd8 11. Nb5 Qxf2 12. Qd3 Qe1 13. Qd4 Qxf1 14. Rxf1 Re8 15. Rxf7 Rxe2+ 16. Kb1 Rxg2 17. Qh4+ Ke8 18. Nxc7+ Kxf7 19. Nxa8 Re2 20. Qxh7 Rf2 21. Be3 Re2 22. Bxa7 Rd2 23. Qf5+ Kg8 24. Nb6 Rxh2 25. Nxc8 Rh1+ 26. Bg1 Rxg1+ 27. Kc2 Rxa1 28. Qxd7 Rxa2 29. Qxb7 Rxb2+ 30. Kxb2 Ba3+ 31. Kxa3 g5 32. Qd5+ Kg7 33. Qxg5+ Kh7 34. Kb2 Kh8 35. Kc2 Kh7 36. Kc3 Kh8 37. Kd3 Kh7 38. Ke4 Kh8 39. c5 Kh7 40. Kf5 Kh8 41. Kf6 Kh7 42. Qg7# 1-0

@@ -231,7 +231,7 @@ def main(comparison, tournament, out="docs"):
     hero = {"board": board_html(finals[top["page"]].board(), finals[top["page"]].move), "page": top["page"],
             "caption": f"{short(top['black'] if top['result'] == '0-1' else top['white'])} mates {short(top['white'] if top['result'] == '0-1' else top['black'])} on move {top['moves']}"}
     ranked = [m["model"] for m in sorted(models, key=lambda m: -m["score"])]
-    data = {"hero": hero, "knockout": knockout(ranked, played["matches"]), "protocol": report["version"], "reference_score": report["reference_score"],
+    data = {"hero": hero, "knockout": knockout(ranked[:1 << (len(ranked).bit_length() - 1)], played["matches"]), "protocol": report["version"], "reference_score": report["reference_score"],
             "models": sorted(models, key=lambda m: -m["score"]), "scoring": played["scoring"],
             "standings": played["standings"], "matches": played["matches"], "games": len(played["games"])}
     (out / "results.json").write_text(json.dumps(data, indent=1))
