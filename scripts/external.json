@@ -1,0 +1,25 @@
+{
+ "source": "Artificial Analysis Intelligence Index, as listed in the OpenRouter model catalog on 2026-12-17",
+ "intelligence_index": {
+  "anthropic/claude-fable-5.2": 65,
+  "anthropic/claude-haiku-5.5": 37,
+  "anthropic/claude-opus-5.5": 59,
+  "anthropic/claude-sonnet-5.5": 55,
+  "deepseek/deepseek-v4-pro-0813": 23,
+  "deepseek/deepseek-v4.1-flash-1214": 41,
+  "google/gemini-4-argon": 51,
+  "google/gemini-4-neon": 62,
+  "meta/muse-wonder": 44,
+  "minimax/minimax-m4": 47,
+  "moonshotai/kimi-k3.1-pro": 47,
+  "nvidia/nemotron-3-ultra-550b-a55b:free": 12,
+  "openai/gpt-6-luna": 28,
+  "openai/gpt-6.2-sol": 57,
+  "openai/gpt-6.3-astra": 64,
+  "qwen/qwen4-35b-a3b": 25,
+  "qwen/qwen4-max": 43,
+  "x-ai/grok-4.7": 35,
+  "z-ai/glm-5.3-flash": 28,
+  "z-ai/glm-5.4": 42
+ }
+}

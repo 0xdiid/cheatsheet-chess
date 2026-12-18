@@ -26,25 +26,28 @@
   <section id="benchmark">
     <h2>Benchmark</h2>
     <p class="about">Every model writes three cheat sheets from scratch. Each one plays 152 games against four fixed opponents plus a set of tactics positions. The score is the mean of the three; the dots show each attempt, and each links to the sheet itself. Select a column heading to sort.</p>
+    <div class="tabs" role="tablist" aria-label="Benchmark tier" id="tiers">
+      <button role="tab" data-tier="standard" aria-selected="true">Standard</button>
+      <button role="tab" id="shallow" data-tier="shallow" aria-selected="false">Shallow</button>
+      <button role="tab" id="deep" data-tier="deep" aria-selected="false">Deep</button>
+      <button role="tab" id="overall" data-tier="overall" aria-selected="false">Overall</button>
+    </div>
+    <p class="about" id="tier-note" hidden></p>
+    <div class="charts">
+      <figure><figcaption><b>Score against cost.</b> Up and to the left is better. The line joins the models that nothing cheaper beats; the cost axis is stretched so the cheap ones are not squashed together.</figcaption><div class="chart" id="by-cost"></div></figure>
+      <figure><figcaption><b>Score against general ability.</b> Across is the Artificial Analysis Intelligence Index, a broad test of the model itself. The line is the trend; named models sit furthest from it.</figcaption><div class="chart" id="by-index"></div></figure>
+    </div>
     <h3>What three tiers show</h3>
     <ul class="about findings">
       <li><b>Look-ahead is the biggest lever.</b> Given a wider search, 18 of 20 models scored higher, by 10 points on average, for the same money ($25 for the whole field).</li>
       <li><b>The order changes with the rules.</b> Opus 5.5 goes from 10th to 1st (60.0 to 88.2). Argon, first in the standard tier, gains under a point and lands 9th.</li>
       <li><b>Models spent the search and ignored the words.</b> 59 of 60 deep sheets look wider than the standard tier allows. None came near the 2,000-word limit, and four in five still look only 3 moves ahead.</li>
+      <li><b>The three tiers together say more than any one.</b> Averaged, they track a broad outside measure of ability (rank correlation 0.87 with the Artificial Analysis Intelligence Index) better than standard (0.70), shallow (0.77) or deep (0.82) alone. Astra leads overall at 76.2.</li>
       <li><b>Small models are better off without look-ahead.</b> With none allowed the ceiling is 68, yet Nemotron, Luna and GLM 5.4 post their best scores there.</li>
     </ul>
-    <div class="tabs" role="tablist" aria-label="Benchmark tier" id="tiers">
-      <button role="tab" data-tier="standard" aria-selected="true">Standard</button>
-      <button role="tab" id="shallow" data-tier="shallow" aria-selected="false">Shallow</button>
-      <button role="tab" id="deep" data-tier="deep" aria-selected="false">Deep</button>
-    </div>
-    <p class="about" id="tier-note" hidden></p>
     <div class="scroll"><table id="board"></table></div>
     <p class="key"><span class="tick"></span> <span id="ref-label"></span> scores <b id="ref"></b>.</p>
     <p class="about">Setup: each model ran at the lowest reasoning setting it offers, with temperature 0.2 where the provider accepts one. Cost is what the three attempts cost through OpenRouter.</p>
-    <h3>Score against cost</h3>
-    <p class="about">Standard tier. Up and to the left is better. The line joins the models that nothing cheaper beats. The cost axis is stretched so the cheap models are not squashed together.</p>
-    <div class="scroll"><div id="value"></div></div>
   </section>
 
   <section id="open">
@@ -91,27 +94,36 @@ $("protocol").textContent = D.protocol;
 
 // Benchmark table: one strip per model with a dot per attempt on a 0 to 100 axis.
 const money = (c) => c ? "$" + c.toFixed(2) : "free";
-for (const set of [D.models, D.shallow, D.deep]) set.forEach((m, i) => { m.rank = i + 1; });
+for (const set of [D.models, D.shallow, D.deep, D.overall]) set.forEach((m, i) => { m.rank = m.score == null ? "" : i + 1; });
 let tier = "standard";
 const TIERS = {
   standard: { rows: D.models, ref: D.reference_score, anchor: "A hand-written reference sheet" },
   shallow: { rows: D.shallow, ref: D.shallow_reference, anchor: "A hand-written five-rule sheet", note: "The shallow tier: a 300-word sheet, about five rules, and no look-ahead at all." },
+  overall: { rows: D.overall, ref: (D.reference_score + D.shallow_reference + D.deep_reference) / 3, anchor: "The hand-written sheets, averaged over the three tiers,",
+    note: "Overall is the plain mean of a model's standard, shallow and deep scores. Weighting the tiers, ranking within each, or scaling each to its own spread gives nearly the same order, and none of them tracks outside measures better. A model that has not run every tier is listed without a rank." },
   deep: { rows: D.deep, ref: D.deep_reference, anchor: "A hand-written reference sheet", note: "The deep tier: a sheet of up to 2,000 words whose look-ahead may be twice as wide and visit 16 times as many positions." },
 };
 const baseCols = [["model", "Model"], ["score", "Score"], [null, "Three attempts, 0 to 100"], ["arena", "Games"], ["conversion", "Winning endgames"], ["tactics", "Tactics"], ["cost", "Cost"]];
 let sort = { key: "score", down: true };
 const drawBoard = () => {
-  const by = (m) => sort.key === "model" ? short(m.model).toLowerCase() : m[sort.key];
+  const by = (m) => sort.key === "model" ? short(m.model).toLowerCase() : m[sort.key] ?? -1;
   const T = TIERS[tier], shallow = tier !== "standard", ref = T.ref;
-  const cols = shallow ? [...baseCols, ["standard", "Standard"]] : baseCols;
+  const all = tier === "overall";
+  const cols = all ? [["model", "Model"], ["score", "Overall"], [null, "The three tiers, 0 to 100"], ["standard", "Standard"], ["shallow", "Shallow"], ["deep", "Deep"], ["cost", "Cost"]]
+    : shallow ? [...baseCols, ["standard", "Standard"]] : baseCols;
+  const num = (v) => v == null ? "" : v.toFixed(1);
   $("ref").textContent = ref.toFixed(1);
   $("ref-label").textContent = T.anchor;
   $("tier-note").hidden = !shallow;
-  $("tier-note").textContent = shallow ? `${T.note} Same opponents and games as the standard tier. ${T.rows.length} models have run it; the last column is the same model's standard score.` : "";
+  $("tier-note").textContent = all ? T.note : shallow ? `${T.note} Same opponents and games as the standard tier. ${T.rows.length} models have run it; the last column is the same model's standard score.` : "";
   const rows = [...T.rows].sort((a, b) => (by(a) < by(b) ? -1 : by(a) > by(b) ? 1 : 0) * (sort.down ? -1 : 1));
   $("board").innerHTML = "<thead><tr><th></th>" + cols.map(([k, label]) => !k ? `<th>${label}</th>`
     : `<th class="${k === "model" ? "" : "num"}" aria-sort="${sort.key === k ? (sort.down ? "descending" : "ascending") : "none"}"><button data-key="${k}">${label}</button></th>`).join("") + "</tr></thead><tbody>" +
     rows.map((m) => {
+      if (all) return `<tr><td class=num>${m.rank}</td><th scope=row>${esc(short(m.model))}<small>${esc(m.model.split("/")[0])}</small></th>
+        <td class="num big">${m.score == null ? "<small>not every tier run</small>" : m.score.toFixed(1)}</td>
+        <td><div class=strip><i class=tick style="left:${ref}%"></i>${["standard", "shallow", "deep"].filter((t) => m[t] != null).map((t) => `<span class=dot style="left:${m[t]}%" title="${t}: ${m[t].toFixed(1)}"><span>${t} ${m[t].toFixed(0)}</span></span>`).join("")}</div></td>
+        <td class=num>${num(m.standard)}</td><td class=num>${num(m.shallow)}</td><td class=num>${num(m.deep)}</td><td class=num>${money(m.cost)}</td></tr>`;
       const dots = m.trials.map((t) => t.sheet
         ? `<a class=dot style="left:${t.score}%" href="${t.sheet}" title="Attempt ${t.trial}: ${t.score.toFixed(1)}. Read this sheet"><span>${t.score.toFixed(0)}</span></a>`
         : `<span class="dot void" style="left:0%" title="Attempt ${t.trial}: no valid sheet"></span>`).join("");
@@ -124,16 +136,15 @@ const drawBoard = () => {
 drawBoard();
 $("tiers").hidden = !D.shallow.length && !D.deep.length;
 for (const t of ["shallow", "deep"]) $(t).hidden = !D[t].length;
+$("overall").hidden = !(D.shallow.length && D.deep.length);
 $("tiers").addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b) return;
   tier = b.dataset.tier;
-  if (sort.key === "standard" && tier === "standard") sort = { key: "score", down: true };
+  if (!["model", "score", "cost"].includes(sort.key)) sort = { key: "score", down: true };
   for (const t of $("tiers").children) t.setAttribute("aria-selected", t === b);
-  drawBoard();
+  drawBoard(); drawCharts();
 });
-// index.html#shallow and index.html#deep open that tier directly.
-if (TIERS[location.hash.slice(1)]?.rows.length) $(location.hash.slice(1)).click();
 $("board").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-key]");
   if (!b) return;
@@ -142,30 +153,51 @@ $("board").addEventListener("click", (e) => {
   $("board").querySelector(`button[data-key="${sort.key}"]`).focus();
 });
 
-// Score against cost. Log cost axis; free models sit at the left edge.
-(() => {
-  const W = 720, H = 400, L = 44, R = 16, T = 16, B = 44, lo = 0.02, hi = 10, y0 = 20, y1 = 85;
-  const x = (c) => L + (W - L - R) * Math.log(Math.max(c, lo) / lo) / Math.log(hi / lo);
-  const y = (s) => T + (H - T - B) * (y1 - s) / (y1 - y0);
+// Two scatters for the selected tier. Cost is on a log axis with free models at the left edge.
+const scatter = (id, rows, ref, { x, ticks, label, tipX, line, named }) => {
+  const W = 510, H = 360, L = 36, R = 14, T = 14, B = 44, y0 = 20, y1 = 95;
+  const px = (v) => L + (W - L - R) * x(v), py = (s) => T + (H - T - B) * (y1 - s) / (y1 - y0);
+  const grid = [20, 40, 60, 80].map((v) => `<line class=grid x1=${L} x2=${W - R} y1=${py(v)} y2=${py(v)} /><text class=axis x=${L - 8} y=${py(v) + 4} text-anchor=end>${v}</text>`).join("") +
+    ticks.map(([v, t]) => `<text class=axis x=${px(v)} y=${H - B + 18} text-anchor=middle>${t}</text>`).join("");
+  // Best score first; a name that would sit on an earlier one is left to the hover text.
+  const labels = [];
+  for (const m of [...named].sort((a, b) => b.score - a.score))
+    if (!labels.some((o) => Math.abs(px(o.v) - px(m.v)) < 120 && Math.abs(py(o.score) - py(m.score)) < 18)) labels.push(m);
+  $(id).innerHTML = `<svg width=${W} height=${H} viewBox="0 0 ${W} ${H}" role=img aria-label="Score against ${label.toLowerCase()}. The same numbers are in the table below.">${grid}
+    <text class=axis x=${(L + W - R) / 2} y=${H - 6} text-anchor=middle>${label}</text>
+    <line class=ref x1=${L} x2=${W - R} y1=${py(ref)} y2=${py(ref)} /><text class=axis x=${L + 4} y=${py(ref) - 6}>hand-written</text>
+    <polyline class=front points="${line.map(([v, s]) => px(v) + "," + py(s)).join(" ")}" />
+    ${rows.map((m) => `<circle class="pt${named.includes(m) ? " on" : ""}" tabindex=0 cx=${px(m.v)} cy=${py(m.score)} r=6 data-tip="${esc(short(m.model))}: ${m.score.toFixed(1)}, ${tipX(m.v)}" aria-label="${esc(short(m.model))}: score ${m.score.toFixed(1)}, ${tipX(m.v)}" />`).join("")}
+    ${labels.map((m) => `<text class=name ${px(m.v) < L + 110 ? `x=${px(m.v) + 10} y=${py(m.score) + 16} text-anchor=start` : `x=${px(m.v) - 9} y=${py(m.score) - 8} text-anchor=end`}>${esc(short(m.model))}</text>`).join("")}
+  </svg><p class=tip hidden></p>`;
+};
+const drawCharts = () => {
+  const T = TIERS[tier], scored = T.rows.filter((m) => m.score != null);
+  const lo = 0.02, hi = 25, cost = scored.map((m) => ({ ...m, v: m.cost })).sort((a, b) => a.v - b.v || b.score - a.score);
   let best = -1;
-  const front = [...D.models].sort((a, b) => a.cost - b.cost || b.score - a.score).filter((m) => m.score > best && ((best = m.score), true));
-  const grid = [20, 40, 60, 80].map((v) => `<line class=grid x1=${L} x2=${W - R} y1=${y(v)} y2=${y(v)} /><text class=axis x=${L - 8} y=${y(v) + 4} text-anchor=end>${v}</text>`).join("") +
-    [[lo, "free"], [0.1, "$0.10"], [0.5, "$0.50"], [2, "$2"], [10, "$10"]].map(([c, t]) => `<text class=axis x=${x(c)} y=${H - B + 18} text-anchor=middle>${t}</text>`).join("");
-  $("value").innerHTML = `<svg width=${W} height=${H} viewBox="0 0 ${W} ${H}" role=img aria-label="Benchmark score against the cost of three attempts. The same numbers are in the table above.">${grid}
-    <text class=axis x=${(L + W - R) / 2} y=${H - 6} text-anchor=middle>Cost of three attempts</text>
-    <line class=ref x1=${L} x2=${W - R} y1=${y(D.reference_score)} y2=${y(D.reference_score)} /><text class=axis x=${W - R} y=${y(D.reference_score) - 6} text-anchor=end>hand-written reference</text>
-    <polyline class=front points="${front.map((m) => x(m.cost) + "," + y(m.score)).join(" ")}" />
-    ${D.models.map((m) => `<circle class="pt${front.includes(m) ? " on" : ""}" tabindex=0 cx=${x(m.cost)} cy=${y(m.score)} r=6 data-tip="${esc(short(m.model))}: ${m.score.toFixed(1)}, ${money(m.cost)}" aria-label="${esc(short(m.model))}: score ${m.score.toFixed(1)}, cost ${money(m.cost)}" />`).join("")}
-    ${front.map((m) => `<text class=name ${x(m.cost) < L + 90 ? `x=${x(m.cost) + 12} y=${y(m.score) + 16} text-anchor=start` : `x=${x(m.cost) - 10} y=${y(m.score) - 8} text-anchor=end`}>${esc(short(m.model))}</text>`).join("")}
-  </svg><p id=tip hidden></p>`;
-  const tip = $("tip"), show = (e) => {
-    const c = e.target.closest("circle");
-    tip.hidden = !c;
-    if (c) { tip.textContent = c.dataset.tip; tip.style.left = c.getAttribute("cx") + "px"; tip.style.top = c.getAttribute("cy") + "px"; }
-  };
-  for (const ev of ["mouseover", "focusin"]) $("value").addEventListener(ev, show);
-  for (const ev of ["mouseleave", "focusout"]) $("value").addEventListener(ev, () => { tip.hidden = true; });
-})();
+  const front = cost.filter((m) => m.score > best && ((best = m.score), true));
+  scatter("by-cost", cost, T.ref, { x: (c) => Math.log(Math.max(c, lo) / lo) / Math.log(hi / lo), label: "Cost of the attempts", tipX: money,
+    ticks: [[lo, "free"], [0.1, "$0.10"], [0.5, "$0.50"], [2, "$2"], [10, "$10"]], line: front.map((m) => [m.v, m.score]), named: front });
+  // Least-squares trend; the four models furthest from it are named.
+  const pts = scored.filter((m) => m.index != null).map((m) => ({ ...m, v: m.index })), n = pts.length;
+  const mx = pts.reduce((a, m) => a + m.v, 0) / n, my = pts.reduce((a, m) => a + m.score, 0) / n;
+  const slope = pts.reduce((a, m) => a + (m.v - mx) * (m.score - my), 0) / pts.reduce((a, m) => a + (m.v - mx) ** 2, 0);
+  const fit = (v) => my + slope * (v - mx);
+  scatter("by-index", pts, T.ref, { x: (v) => (v - 10) / 60, label: "Intelligence Index", tipX: (v) => "index " + v,
+    ticks: [10, 20, 30, 40, 50, 60, 70].map((v) => [v, v]), line: [[12, fit(12)], [66, fit(66)]],
+    named: [...pts].sort((a, b) => Math.abs(b.score - fit(b.v)) - Math.abs(a.score - fit(a.v))).slice(0, 4) });
+};
+drawCharts();
+for (const ev of ["mouseover", "focusin", "mouseout", "focusout"]) document.querySelector(".charts").addEventListener(ev, (e) => {
+  const c = ev.endsWith("out") ? null : e.target.closest("circle");
+  for (const tip of document.querySelectorAll(".tip")) tip.hidden = true;
+  if (!c) return;
+  const tip = c.closest(".chart").querySelector(".tip");
+  tip.hidden = false; tip.textContent = c.dataset.tip; tip.style.left = c.getAttribute("cx") + "px"; tip.style.top = c.getAttribute("cy") + "px";
+});
+
+// index.html#shallow, #deep and #overall open that tier directly.
+if (TIERS[location.hash.slice(1)]?.rows.length) $(location.hash.slice(1)).click();
 
 $("n-seeds").textContent = D.knockout.length ? D.knockout[0].length * 2 : 0;
 $("n-entrants").textContent = D.standings.length;

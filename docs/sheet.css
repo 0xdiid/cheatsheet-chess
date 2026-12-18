@@ -170,16 +170,19 @@ thead th button { font: inherit; color: inherit; background: none; border: 0; pa
 thead th[aria-sort=descending] button::after { content: " \2193"; }
 thead th[aria-sort=ascending] button::after { content: " \2191"; }
 thead th[aria-sort]:not([aria-sort=none]) button { color: var(--ink); font-weight: 700; }
-#value { position: relative; width: 720px; }
-#value .grid { stroke: var(--rule); stroke-width: 1; }
-#value .ref { stroke: var(--faint); stroke-width: 1.5; stroke-dasharray: 4 4; }
-#value .axis { fill: var(--faint); font-size: 13px; }
-#value .name { fill: var(--ink); font-size: 13px; font-weight: 700; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
-#value .front { fill: none; stroke: var(--ink); stroke-width: 2; }
-#value .pt { fill: var(--faint); stroke: var(--paper); stroke-width: 2; }
-#value .pt.on { fill: var(--copy); stroke: var(--ink); }
-#value .pt:hover, #value .pt:focus { fill: var(--ink); outline: none; }
-#tip { position: absolute; margin: 0; transform: translate(-50%, -2.4rem); background: var(--ink); color: var(--paper); padding: .2rem .5rem; font-size: .85rem; white-space: nowrap; pointer-events: none; }
+.charts { display: flex; flex-wrap: wrap; gap: 1.5rem 1.75rem; margin: 0 0 2rem; }
+.charts figure { margin: 0; width: 510px; max-width: 100%; overflow-x: auto; }
+.charts figcaption { font-size: .9rem; margin-bottom: .5rem; min-height: 3.4em; }
+.chart { position: relative; width: 510px; }
+.chart .grid { stroke: var(--rule); stroke-width: 1; }
+.chart .ref { stroke: var(--faint); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.chart .axis { fill: var(--faint); font-size: 13px; }
+.chart .name { fill: var(--ink); font-size: 13px; font-weight: 700; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
+.chart .front { fill: none; stroke: var(--ink); stroke-width: 2; }
+.chart .pt { fill: var(--faint); stroke: var(--paper); stroke-width: 2; }
+.chart .pt.on { fill: var(--copy); stroke: var(--ink); }
+.chart .pt:hover, .chart .pt:focus { fill: var(--ink); outline: none; }
+.tip { position: absolute; margin: 0; transform: translate(-50%, -2.4rem); background: var(--ink); color: var(--paper); padding: .2rem .5rem; font-size: .85rem; white-space: nowrap; pointer-events: none; }
 .findings { padding-left: 1.2rem; }
 .findings li { margin-bottom: .4rem; }
 .tabs { display: flex; gap: .5rem; margin: 0 0 1rem; }

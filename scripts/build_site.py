@@ -1,5 +1,5 @@
 """Build the static results site. Usage: build_site.py COMPARISON.json TOURNAMENT_DIR [OUT_DIR=docs]"""
-import html, io, json, re, shutil, sys
+import html, io, json, re, shutil, statistics, sys
 from pathlib import Path
 
 import chess, chess.pgn
@@ -222,6 +222,17 @@ def main(comparison, tournament, out="docs", shallow=None, deep=None):
     standard = {m["model"]: m["score"] for m in models}
     for rows in tiers.values():
         for m in rows: m["standard"] = standard.get(m["model"])
+    index = json.loads((HERE / "external.json").read_text())["intelligence_index"]
+    by_tier = {"standard": {m["model"]: m for m in models}, **{name: {m["model"]: m for m in rows} for name, rows in tiers.items()}}
+    overall = []
+    for m in models:
+        mine = {name: rows[m["model"]] for name, rows in by_tier.items() if m["model"] in rows}
+        # Overall needs every tier; a model missing one is listed unranked.
+        overall.append({"model": m["model"], "score": statistics.fmean(t["score"] for t in mine.values()) if len(mine) == len(by_tier) else None,
+                        "cost": sum(t["cost"] for t in mine.values()), **{name: t["score"] for name, t in mine.items()}})
+    for rows in (*by_tier.values(), {m["model"]: m for m in overall}):
+        for name, m in rows.items(): m["index"] = index.get(name)
+    overall.sort(key=lambda m: -(m["score"] or 0))
     played, finals = json.loads((tournament / "tournament.json").read_text()), {}
     for match in played["matches"]:
         shutil.copy(tournament / match["pgn"], out / match["pgn"])
@@ -248,7 +259,7 @@ def main(comparison, tournament, out="docs", shallow=None, deep=None):
     data = {"hero": hero, "knockout": knockout(ranked[:1 << (len(ranked).bit_length() - 1)], played["matches"]), "protocol": report["version"], "reference_score": report["reference_score"],
             "models": sorted(models, key=lambda m: -m["score"]), "scoring": played["scoring"],
             **{k: v for name in ("shallow", "deep") for k, v in ((name, tiers.get(name, [])), (name + "_reference", extra[name]["reference_score"] if name in extra else None))},
-            "standings": played["standings"], "matches": played["matches"], "games": len(played["games"])}
+            "overall": overall, "standings": played["standings"], "matches": played["matches"], "games": len(played["games"])}
     (out / "results.json").write_text(json.dumps(data, indent=1))
     (out / "index.html").write_text((HERE / "site_template.html").read_text().replace("/*DATA*/", json.dumps(data).replace("</", "<\\/")))
     print(f"{len(models)} models, {len(entries)} sheets, {len(picks)} featured games -> {out}/index.html")

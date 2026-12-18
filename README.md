@@ -41,9 +41,11 @@ V1.6 keeps the v1.3 rule format and changes the measurement: the authoring promp
 
 The v1.6 run of 20 models (three trials each, December 2026) ranged from 25.5 to 78.1. The top five, gemini-4-argon 78.1, gemini-4-neon 76.8, gpt-6.3-astra 75.7, claude-fable-5.2 74.0 and qwen4-max 72.4, are within the spread between their own trials, so the benchmark places them in one tier. Scores from earlier protocol versions are not comparable.
 
-A shallow tier, `uv run cheatsheet compare MODEL --shallow`, limits the sheet to 300 words and forbids calculation. It uses the same opponents and games, is scored separately, and is anchored on the hand-written principles sheet (54.6). Fourteen models have run it: without calculation the top three fall from 76 to 78 to 65.5, while several weaker models score higher than they do with it.
+A shallow tier, `uv run cheatsheet compare MODEL --shallow`, limits the sheet to 300 words and forbids calculation. It uses the same opponents and games, is scored separately, and is anchored on the hand-written principles sheet (54.6). All 20 models have run it (six of them after the tier settings gained two fields, so under a different protocol id with the same limits): without calculation the best score is 68.2 and the standard tier's top three fall from 76 to 78 to 65.5, while several weaker models score higher than they do with it.
 
 A deep tier, `uv run cheatsheet compare MODEL --deep`, allows a 2,000-word sheet (no penalty through 1,600) whose calculations may keep 8 moves per turn and visit 4,096 positions, against 4 and 256. All 20 models have run it, and it is scored separately against the same reference sheet (75.5). Eighteen scored higher than in the standard tier, by 10 points on average at the same cost. The order changes: claude-opus-5.5 88.2, gpt-6.3-astra 87.3, gpt-6.2-sol 85.6, qwen4-max 84.9 and claude-fable-5.2 84.3 lead, and gemini-4-argon (78.9) is ninth. Nearly every sheet spent the wider search and none used the extra words; the longest is 1,426.
+
+The site's Overall score is the plain mean of a model's three tier scores: gpt-6.3-astra 76.2, gemini-4-neon 74.6, claude-fable-5.2 74.4, gemini-4-argon 74.2, gpt-6.2-sol 73.5. Weighting, ranking or rescaling the tiers gives nearly the same order. Against the Artificial Analysis Intelligence Index (`scripts/external.json`), the mean has a rank correlation of 0.87, higher than standard (0.70), shallow (0.77) or deep (0.82) alone.
 
 ## The Cheat Sheet Open
 
