@@ -162,6 +162,11 @@ def check_limits(policy, size, settings=DEFAULTS):
         raise ValueError(f"playing card has {size['guide_words']} words, limit {settings.guide_words}")
     if len(policy.calculations) > settings.calculations:
         raise ValueError(f"constitution has {len(policy.calculations)} calculations, limit {settings.calculations}")
+    for c in policy.calculations:
+        if max(c.width, c.reply_width) > settings.calculation_width:
+            raise ValueError(f"calculation {c.id} keeps more than {settings.calculation_width} moves per turn")
+        if c.positions > settings.calculation_positions:
+            raise ValueError(f"calculation {c.id} visits {c.positions} positions, limit {settings.calculation_positions}")
 
 
 def complexity(policy, settings=DEFAULTS):

@@ -1,0 +1,394 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture"
+      ],
+      "id": "tactic_scan",
+      "max_depth": 4,
+      "name": "Tactic scan",
+      "positions": 200,
+      "replies": {
+        "order": [],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 3,
+      "width": 6
+    }
+  ],
+  "definitions": [
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "capture",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "safe_capture",
+      "name": "Safe capture"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "fork",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "safe_fork",
+      "name": "Safe fork"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "promotion",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "safe_promo",
+      "name": "Safe promotion"
+    }
+  ],
+  "format_version": "1.3",
+  "name": "Classical Casual",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate",
+      "name": "Play checkmate",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "rank",
+      "id": "block_mate",
+      "name": "Block checkmate",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "in_check",
+        "value": null
+      }
+    },
+    {
+      "calculation": "tactic_scan",
+      "candidates": {
+        "order": [],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe_capture",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "safe_cap",
+      "name": "Safe capture",
+      "when": null
+    },
+    {
+      "calculation": "tactic_scan",
+      "candidates": {
+        "order": [],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe_fork",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "safe_fork_r",
+      "name": "Safe fork",
+      "when": null
+    },
+    {
+      "calculation": "tactic_scan",
+      "candidates": {
+        "order": [],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe_promo",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "safe_promo_r",
+      "name": "Safe promotion",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "gives_check",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "safe_check",
+      "name": "Safe check",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "development",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "safe_dev",
+      "name": "Safe development",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "at_least",
+        "concept": "development_balance",
+        "value": 1
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "safe_centre",
+      "name": "Safe centralization",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "safe_any",
+      "name": "Safe move",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "rank",
+      "id": "any_legal",
+      "name": "Any legal move",
+      "when": null
+    }
+  ]
+}

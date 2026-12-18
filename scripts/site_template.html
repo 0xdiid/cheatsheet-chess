@@ -26,11 +26,19 @@
   <section id="benchmark">
     <h2>Benchmark</h2>
     <p class="about">Every model writes three cheat sheets from scratch. Each one plays 152 games against four fixed opponents plus a set of tactics positions. The score is the mean of the three; the dots show each attempt, and each links to the sheet itself. Select a column heading to sort.</p>
+    <h3>What three tiers show</h3>
+    <ul class="about findings">
+      <li><b>Look-ahead is the biggest lever.</b> Given a wider search, 18 of 20 models scored higher, by 10 points on average, for the same money ($25 for the whole field).</li>
+      <li><b>The order changes with the rules.</b> Opus 5.5 goes from 10th to 1st (60.0 to 88.2). Argon, first in the standard tier, gains under a point and lands 9th.</li>
+      <li><b>Models spent the search and ignored the words.</b> 59 of 60 deep sheets look wider than the standard tier allows. None came near the 2,000-word limit, and four in five still look only 3 moves ahead.</li>
+      <li><b>Small models are better off without look-ahead.</b> With none allowed the ceiling is 68, yet Nemotron, Luna and GLM 5.4 post their best scores there.</li>
+    </ul>
     <div class="tabs" role="tablist" aria-label="Benchmark tier" id="tiers">
       <button role="tab" data-tier="standard" aria-selected="true">Standard</button>
       <button role="tab" id="shallow" data-tier="shallow" aria-selected="false">Shallow</button>
+      <button role="tab" id="deep" data-tier="deep" aria-selected="false">Deep</button>
     </div>
-    <p class="about" id="tier-note" hidden>The shallow tier: a 300-word sheet, about five rules, and no look-ahead at all. Same opponents and games as the standard tier. <span id="n-shallow"></span> models have run it so far; the last column is the same model's standard score.</p>
+    <p class="about" id="tier-note" hidden></p>
     <div class="scroll"><table id="board"></table></div>
     <p class="key"><span class="tick"></span> <span id="ref-label"></span> scores <b id="ref"></b>.</p>
     <p class="about">Setup: each model ran at the lowest reasoning setting it offers, with temperature 0.2 where the provider accepts one. Cost is what the three attempts cost through OpenRouter.</p>
@@ -83,18 +91,24 @@ $("protocol").textContent = D.protocol;
 
 // Benchmark table: one strip per model with a dot per attempt on a 0 to 100 axis.
 const money = (c) => c ? "$" + c.toFixed(2) : "free";
-for (const set of [D.models, D.shallow]) set.forEach((m, i) => { m.rank = i + 1; });
+for (const set of [D.models, D.shallow, D.deep]) set.forEach((m, i) => { m.rank = i + 1; });
 let tier = "standard";
+const TIERS = {
+  standard: { rows: D.models, ref: D.reference_score, anchor: "A hand-written reference sheet" },
+  shallow: { rows: D.shallow, ref: D.shallow_reference, anchor: "A hand-written five-rule sheet", note: "The shallow tier: a 300-word sheet, about five rules, and no look-ahead at all." },
+  deep: { rows: D.deep, ref: D.deep_reference, anchor: "A hand-written reference sheet", note: "The deep tier: a sheet of up to 2,000 words whose look-ahead may be twice as wide and visit 16 times as many positions." },
+};
 const baseCols = [["model", "Model"], ["score", "Score"], [null, "Three attempts, 0 to 100"], ["arena", "Games"], ["conversion", "Winning endgames"], ["tactics", "Tactics"], ["cost", "Cost"]];
 let sort = { key: "score", down: true };
 const drawBoard = () => {
   const by = (m) => sort.key === "model" ? short(m.model).toLowerCase() : m[sort.key];
-  const shallow = tier === "shallow", ref = shallow ? D.shallow_reference : D.reference_score;
+  const T = TIERS[tier], shallow = tier !== "standard", ref = T.ref;
   const cols = shallow ? [...baseCols, ["standard", "Standard"]] : baseCols;
   $("ref").textContent = ref.toFixed(1);
-  $("ref-label").textContent = shallow ? "A hand-written five-rule sheet" : "A hand-written reference sheet";
+  $("ref-label").textContent = T.anchor;
   $("tier-note").hidden = !shallow;
-  const rows = [...(shallow ? D.shallow : D.models)].sort((a, b) => (by(a) < by(b) ? -1 : by(a) > by(b) ? 1 : 0) * (sort.down ? -1 : 1));
+  $("tier-note").textContent = shallow ? `${T.note} Same opponents and games as the standard tier. ${T.rows.length} models have run it; the last column is the same model's standard score.` : "";
+  const rows = [...T.rows].sort((a, b) => (by(a) < by(b) ? -1 : by(a) > by(b) ? 1 : 0) * (sort.down ? -1 : 1));
   $("board").innerHTML = "<thead><tr><th></th>" + cols.map(([k, label]) => !k ? `<th>${label}</th>`
     : `<th class="${k === "model" ? "" : "num"}" aria-sort="${sort.key === k ? (sort.down ? "descending" : "ascending") : "none"}"><button data-key="${k}">${label}</button></th>`).join("") + "</tr></thead><tbody>" +
     rows.map((m) => {
@@ -108,18 +122,18 @@ const drawBoard = () => {
     }).join("") + "</tbody>";
 };
 drawBoard();
-$("n-shallow").textContent = D.shallow.length;
-$("tiers").hidden = !D.shallow.length;
+$("tiers").hidden = !D.shallow.length && !D.deep.length;
+for (const t of ["shallow", "deep"]) $(t).hidden = !D[t].length;
 $("tiers").addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b) return;
   tier = b.dataset.tier;
-  if (sort.key === "standard" && tier !== "shallow") sort = { key: "score", down: true };
+  if (sort.key === "standard" && tier === "standard") sort = { key: "score", down: true };
   for (const t of $("tiers").children) t.setAttribute("aria-selected", t === b);
   drawBoard();
 });
-// index.html#shallow opens the shallow tier directly.
-if (location.hash === "#shallow" && D.shallow.length) $("tiers").querySelector("[data-tier=shallow]").click();
+// index.html#shallow and index.html#deep open that tier directly.
+if (TIERS[location.hash.slice(1)]?.rows.length) $(location.hash.slice(1)).click();
 $("board").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-key]");
   if (!b) return;

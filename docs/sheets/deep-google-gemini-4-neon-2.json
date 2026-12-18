@@ -1,0 +1,425 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_confinement",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "gives_stalemate",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "repeats",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_confinement",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_proximity",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_mobility",
+          "direction": "lower"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture",
+        "promotion"
+      ],
+      "id": "convert_calc",
+      "max_depth": 6,
+      "name": "Endgame conversion search",
+      "positions": 2560,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 4,
+      "width": 7
+    },
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "development_balance",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture",
+        "promotion"
+      ],
+      "id": "main_calc",
+      "max_depth": 5,
+      "name": "General tactical and positional search",
+      "positions": 2560,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 6,
+      "width": 7
+    }
+  ],
+  "definitions": [],
+  "format_version": "1.3",
+  "name": "Tactical Development and Conversion Constitution",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate_in_one",
+      "name": "Deliver immediate checkmate",
+      "when": null
+    },
+    {
+      "calculation": "convert_calc",
+      "candidates": {
+        "order": [
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_confinement",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "gives_stalemate",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "repeats",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "convert_endgame",
+      "name": "Convert a winning endgame without stalemate or repetition",
+      "when": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "endgame",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "ahead",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      }
+    },
+    {
+      "calculation": "main_calc",
+      "candidates": {
+        "order": [
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "gives_stalemate",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "repeats",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "press_advantage",
+      "name": "Press a material advantage while avoiding draws",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "ahead",
+        "value": null
+      }
+    },
+    {
+      "calculation": "main_calc",
+      "candidates": {
+        "order": [
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "play_position",
+      "name": "Calculate best tactical and positional move",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "rank",
+      "id": "fallback",
+      "name": "Safe legal fallback",
+      "when": null
+    }
+  ]
+}

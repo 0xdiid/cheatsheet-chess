@@ -1,0 +1,542 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_confinement",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_mobility",
+            "direction": "lower"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_confinement",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_proximity",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_mobility",
+          "direction": "lower"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture",
+        "promotion"
+      ],
+      "id": "convert_line",
+      "max_depth": 4,
+      "name": "Drive king toward mate and take material",
+      "positions": 1536,
+      "replies": {
+        "order": [
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 4,
+      "width": 6
+    },
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "castle",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "no_idle_repeat",
+          "value": null
+        }
+      },
+      "depth": 2,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        },
+        {
+          "concept": "development_balance",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture",
+        "promotion"
+      ],
+      "id": "main_line",
+      "max_depth": 3,
+      "name": "Short forcing and positional line",
+      "positions": 1280,
+      "replies": {
+        "order": [
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 4,
+      "width": 5
+    }
+  ],
+  "definitions": [
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "endgame",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "ahead",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "endgame_ahead",
+      "name": "Sparse ending while ahead"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "repeats",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "gives_stalemate",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "no_repeat_or_stalemate",
+      "name": "No repeat and no stalemate"
+    },
+    {
+      "condition": {
+        "all": [],
+        "any": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "ahead",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "repeats",
+            "value": null
+          }
+        ],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "no_idle_repeat",
+      "name": "Do not repeat while ahead"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "fork",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_least",
+            "concept": "fork_value",
+            "value": 3
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "strong_safe_fork",
+      "name": "Safe fork worth using"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "promotion",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "gives_stalemate",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "safe_promotion",
+      "name": "Safe non-stalemating promotion"
+    }
+  ],
+  "format_version": "1.3",
+  "name": "Compact Classical Constitution v7",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate_any",
+      "name": "Play checkmate",
+      "when": null
+    },
+    {
+      "calculation": "main_line",
+      "candidates": {
+        "order": [
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "evade",
+      "name": "Calculate the escape from check",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "in_check",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe_promotion",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "promote",
+      "name": "Promote safely",
+      "when": null
+    },
+    {
+      "calculation": "convert_line",
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_confinement",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_mobility",
+            "direction": "lower"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "no_repeat_or_stalemate",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "convert",
+      "name": "Convert ending without repetition",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "endgame_ahead",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "captures",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "grab",
+      "name": "Take safe material",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork_targets",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "strong_safe_fork",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "fork",
+      "name": "Make a strong safe fork",
+      "when": null
+    },
+    {
+      "calculation": "main_line",
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "no_idle_repeat",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "search",
+      "name": "Compare short lines",
+      "when": null
+    }
+  ]
+}

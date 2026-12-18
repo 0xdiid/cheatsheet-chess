@@ -1,0 +1,531 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        },
+        {
+          "concept": "development_balance",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture"
+      ],
+      "id": "verify",
+      "max_depth": 5,
+      "name": "My move, their reply, my response",
+      "positions": 4096,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 5,
+      "width": 8
+    },
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_confinement",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_proximity",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_mobility",
+          "direction": "lower"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture"
+      ],
+      "id": "convert",
+      "max_depth": 5,
+      "name": "Convert a material lead in a sparse ending",
+      "positions": 4096,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 5,
+      "width": 6
+    }
+  ],
+  "definitions": [
+    {
+      "condition": {
+        "all": [],
+        "any": [],
+        "comparison": "false",
+        "concept": "gives_stalemate",
+        "value": null
+      },
+      "id": "no_stalemate",
+      "name": "Does not stalemate"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "gives_stalemate",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "repeats",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "fresh",
+      "name": "No stalemate, no repeated position"
+    }
+  ],
+  "format_version": "1.3",
+  "name": "Card: Fresh Progress, Deep Force, Ending Hunt",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate",
+      "name": "Play checkmate if one exists",
+      "when": null
+    },
+    {
+      "calculation": "verify",
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "escape",
+      "name": "In check, compare every evasion",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "in_check",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "promotion",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "no_stalemate",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "promote",
+      "name": "Take a safe, non-stalemating promotion",
+      "when": null
+    },
+    {
+      "calculation": "convert",
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_mobility",
+            "direction": "lower"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          },
+          {
+            "concept": "repeats",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "no_stalemate",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "convert",
+      "name": "Any material lead in a sparse ending: hunt the king, push pawns",
+      "when": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "endgame",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_least",
+            "concept": "material",
+            "value": 1
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "king_safety",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "castle",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "castle",
+      "name": "Castle when shelter is no better than theirs",
+      "when": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_most",
+            "concept": "king_safety",
+            "value": 0
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "endgame",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      }
+    },
+    {
+      "calculation": "verify",
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "fresh",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "press",
+      "name": "Level or ahead: never repeat, compare forcing tries then improve",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "at_least",
+        "concept": "material",
+        "value": 0
+      }
+    },
+    {
+      "calculation": "verify",
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "no_stalemate",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "hold",
+      "name": "Behind: compare forcing tries, keep every defensive resource",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "rank",
+      "id": "fallback",
+      "name": "Fallback: safest useful legal move",
+      "when": null
+    }
+  ]
+}

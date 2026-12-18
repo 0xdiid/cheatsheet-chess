@@ -1,0 +1,385 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "centre",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_safety",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 2,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture"
+      ],
+      "id": "main_search",
+      "max_depth": 3,
+      "name": "Two-ply safety check",
+      "positions": 96,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 2,
+      "width": 6
+    }
+  ],
+  "definitions": [],
+  "format_version": "1.3",
+  "name": "Classical casual constitution",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate",
+      "name": "Take checkmate",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "material",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "rank",
+      "id": "evade",
+      "name": "Escape check with the best safe move",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "in_check",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "promotion",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "gives_stalemate",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "promote",
+      "name": "Promote without stalemate",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "captures",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "at_least",
+              "concept": "capture_value",
+              "value": 3
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "safe_capture",
+      "name": "Take a safe valuable piece",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "fork",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "safe_fork",
+      "name": "Play a safe fork",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "material",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_confinement",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_mobility",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "gives_stalemate",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "repeats",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "convert",
+      "name": "Convert an advantage without repetition or stalemate",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "ahead",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          }
+        ],
+        "source": "king",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "endgame_king",
+      "name": "Activate the king in an ending",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "endgame",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          },
+          {
+            "concept": "development_balance",
+            "direction": "lower"
+          }
+        ],
+        "source": "development",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "develop",
+      "name": "Develop safely toward the centre",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "false",
+        "concept": "endgame",
+        "value": null
+      }
+    },
+    {
+      "calculation": "main_search",
+      "candidates": {
+        "order": [],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "search",
+      "name": "Verify a shortlist by calculation",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "hanging",
+            "direction": "lower"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "rank",
+      "id": "fallback",
+      "name": "Affordable safe fallback",
+      "when": null
+    }
+  ]
+}

@@ -43,6 +43,8 @@ The v1.6 run of 20 models (three trials each, December 2026) ranged from 25.5 to
 
 A shallow tier, `uv run cheatsheet compare MODEL --shallow`, limits the sheet to 300 words and forbids calculation. It uses the same opponents and games, is scored separately, and is anchored on the hand-written principles sheet (54.6). Fourteen models have run it: without calculation the top three fall from 76 to 78 to 65.5, while several weaker models score higher than they do with it.
 
+A deep tier, `uv run cheatsheet compare MODEL --deep`, allows a 2,000-word sheet (no penalty through 1,600) whose calculations may keep 8 moves per turn and visit 4,096 positions, against 4 and 256. All 20 models have run it, and it is scored separately against the same reference sheet (75.5). Eighteen scored higher than in the standard tier, by 10 points on average at the same cost. The order changes: claude-opus-5.5 88.2, gpt-6.3-astra 87.3, gpt-6.2-sol 85.6, qwen4-max 84.9 and claude-fable-5.2 84.3 lead, and gemini-4-argon (78.9) is ninth. Nearly every sheet spent the wider search and none used the extra words; the longest is 1,426.
+
 ## The Cheat Sheet Open
 
 A separate round-robin plays the models' sheets against each other. Every sheet meets every other model's sheets over four openings with both colours. A win is 3 points and a draw is 1; a level match goes to the side with more wins, then to the side with more material left in its drawn games. The tournament depends on who entered, so it is a showcase and does not feed the benchmark score.

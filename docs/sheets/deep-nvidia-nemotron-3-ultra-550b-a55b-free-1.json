@@ -1,0 +1,318 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          }
+        ],
+        "source": "forcing",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture"
+      ],
+      "id": "tactical",
+      "max_depth": 5,
+      "name": "Tactical calculation",
+      "positions": 512,
+      "replies": {
+        "order": [],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 3,
+      "width": 4
+    }
+  ],
+  "definitions": [
+    {
+      "condition": {
+        "all": [],
+        "any": [],
+        "comparison": "at_least",
+        "concept": "development_balance",
+        "value": 2
+      },
+      "id": "opening_phase",
+      "name": "Opening phase"
+    },
+    {
+      "condition": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "endgame",
+        "value": null
+      },
+      "id": "endgame_phase",
+      "name": "Endgame phase"
+    },
+    {
+      "condition": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "ahead",
+        "value": null
+      },
+      "id": "material_up",
+      "name": "Material advantage"
+    },
+    {
+      "condition": {
+        "all": [],
+        "any": [],
+        "comparison": "at_most",
+        "concept": "king_safety",
+        "value": -1
+      },
+      "id": "in_danger",
+      "name": "King under pressure"
+    },
+    {
+      "condition": {
+        "all": [],
+        "any": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "in_check",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "in_danger",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "material_up",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "endgame_phase",
+            "value": null
+          }
+        ],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "tactical_trigger",
+      "name": "Tactical calculation needed"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [
+              {
+                "all": [],
+                "any": [],
+                "comparison": "true",
+                "concept": "capture",
+                "value": null
+              },
+              {
+                "all": [],
+                "any": [],
+                "comparison": "true",
+                "concept": "gives_check",
+                "value": null
+              }
+            ],
+            "comparison": "true",
+            "concept": null,
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "safe_forcing",
+      "name": "Safe forcing move"
+    }
+  ],
+  "format_version": "1.3",
+  "name": "Compact Classical Constitution v2",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate_now",
+      "name": "Deliver checkmate",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "captures",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "safe_capture",
+      "name": "Take safe material",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "safe",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "safe_check",
+      "name": "Play safe check",
+      "when": null
+    },
+    {
+      "calculation": "tactical",
+      "candidates": {
+        "order": [],
+        "source": "forcing",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "tactical_search",
+      "name": "Calculate tactics",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "tactical_trigger",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "development",
+        "where": null
+      },
+      "choose": "first",
+      "id": "opening_develop",
+      "name": "Develop in opening",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "opening_phase",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "king",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "false",
+          "concept": "repeats",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "endgame_king",
+      "name": "Activate king in endgame",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "endgame_phase",
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          },
+          {
+            "concept": "outpost",
+            "direction": "higher"
+          }
+        ],
+        "source": "quiet",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "false",
+          "concept": "repeats",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "improve_position",
+      "name": "Improve piece placement",
+      "when": null
+    }
+  ]
+}

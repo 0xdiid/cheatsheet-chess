@@ -54,7 +54,7 @@ def sheet_page(entry, policy, usage, games):
     others = [e for e in entry["siblings"] if e["sheet"] and e["trial"] != entry["trial"]]
     fine = "".join("<ul class=fine>" + "".join(f"<li>{inline(l[2:])}</li>" for l in b.splitlines()) + "</ul>" if b.startswith("- ")
                    else f"<p class=fine>{inline(b)}</p>" for b in rest)
-    body = (f"<p class=meta>Written by <b>{esc(entry['model'])}</b>, attempt {entry['trial']} of 3{", shallow tier (300 words, no look-ahead)" if entry["tier"] else ""}</p><h1>{esc(policy.name)}</h1>"
+    body = (f"<p class=meta>Written by <b>{esc(entry['model'])}</b>, attempt {entry['trial']} of 3{TIER_NOTES.get(entry["tier"], "")}</p><h1>{esc(policy.name)}</h1>"
             f"<dl class=facts><div><dt>Benchmark score</dt><dd>{entry['score']:.1f}</dd></div>"
             + "".join(f"<div><dt>{label}</dt><dd>{entry['components'][k]:.0%}</dd></div>" for k, label in
                       (("arena", "Games"), ("conversion", "Winning endgames"), ("tactics", "Tactics")))
@@ -185,7 +185,10 @@ def knockout(seeds, matches):
     return rounds
 
 
-def main(comparison, tournament, out="docs", shallow=None):
+TIER_NOTES = {"shallow-": ", shallow tier (300 words, no look-ahead)", "deep-": ", deep tier (2,000 words, wider look-ahead)"}
+
+
+def main(comparison, tournament, out="docs", shallow=None, deep=None):
     out, tournament = Path(out), Path(tournament)
     report = json.loads(Path(comparison).read_text())
     for folder in ("sheets", "matches", "games"):
@@ -214,9 +217,11 @@ def main(comparison, tournament, out="docs", shallow=None):
         return sorted(models, key=lambda m: -m["score"])
 
     models = gather(report)
-    lite = gather(json.loads(Path(shallow).read_text()), "shallow-") if shallow else []
+    extra = {name: json.loads(Path(path).read_text()) for name, path in (("shallow", shallow), ("deep", deep)) if path}
+    tiers = {name: gather(r, name + "-") for name, r in extra.items()}
     standard = {m["model"]: m["score"] for m in models}
-    for m in lite: m["standard"] = standard.get(m["model"])
+    for rows in tiers.values():
+        for m in rows: m["standard"] = standard.get(m["model"])
     played, finals = json.loads((tournament / "tournament.json").read_text()), {}
     for match in played["matches"]:
         shutil.copy(tournament / match["pgn"], out / match["pgn"])
@@ -242,7 +247,7 @@ def main(comparison, tournament, out="docs", shallow=None):
     ranked = [m["model"] for m in sorted(models, key=lambda m: -m["score"])]
     data = {"hero": hero, "knockout": knockout(ranked[:1 << (len(ranked).bit_length() - 1)], played["matches"]), "protocol": report["version"], "reference_score": report["reference_score"],
             "models": sorted(models, key=lambda m: -m["score"]), "scoring": played["scoring"],
-            "shallow": lite, "shallow_reference": json.loads(Path(shallow).read_text())["reference_score"] if shallow else None,
+            **{k: v for name in ("shallow", "deep") for k, v in ((name, tiers.get(name, [])), (name + "_reference", extra[name]["reference_score"] if name in extra else None))},
             "standings": played["standings"], "matches": played["matches"], "games": len(played["games"])}
     (out / "results.json").write_text(json.dumps(data, indent=1))
     (out / "index.html").write_text((HERE / "site_template.html").read_text().replace("/*DATA*/", json.dumps(data).replace("</", "<\\/")))

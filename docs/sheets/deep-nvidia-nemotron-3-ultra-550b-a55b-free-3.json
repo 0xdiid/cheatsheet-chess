@@ -1,0 +1,224 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        },
+        {
+          "concept": "development_balance",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check",
+        "capture",
+        "promotion"
+      ],
+      "id": "tactical",
+      "max_depth": 5,
+      "name": "Tactical calculation",
+      "positions": 1024,
+      "replies": {
+        "order": [],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 3,
+      "width": 6
+    }
+  ],
+  "definitions": [
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_least",
+            "concept": "material",
+            "value": -2
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_most",
+            "concept": "material",
+            "value": 2
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "near_material",
+      "name": "Material near equality"
+    }
+  ],
+  "format_version": "1.3",
+  "name": "Classical Constitution 1.6",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate_in_one",
+      "name": "Mate in one",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "false",
+          "concept": "gives_stalemate",
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "avoid_stalemate",
+      "name": "Avoid stalemate when ahead",
+      "when": {
+        "all": [],
+        "any": [],
+        "comparison": "true",
+        "concept": "ahead",
+        "value": null
+      }
+    },
+    {
+      "calculation": "tactical",
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork",
+            "direction": "higher"
+          },
+          {
+            "concept": "safe",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "calculate",
+      "id": "tactical_calc",
+      "name": "Tactical calculation",
+      "when": {
+        "all": [],
+        "any": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "in_check",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "near_material",
+            "value": null
+          }
+        ],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      }
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          },
+          {
+            "concept": "outpost",
+            "direction": "higher"
+          },
+          {
+            "concept": "repeats",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "rank",
+      "id": "general_play",
+      "name": "General play",
+      "when": null
+    }
+  ]
+}

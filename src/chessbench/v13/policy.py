@@ -43,12 +43,12 @@ class Calculation(Strict):
     name: str = Field(min_length=1, max_length=64)
     candidates: Candidates = Field(default_factory=Candidates)
     replies: Candidates = Field(default_factory=Candidates)
-    width: int = Field(default=3, ge=1, le=4)
-    reply_width: int = Field(default=2, ge=1, le=4)
+    width: int = Field(default=3, ge=1, le=8)
+    reply_width: int = Field(default=2, ge=1, le=8)
     depth: int = Field(default=3, ge=2, le=7)
     max_depth: int = Field(default=5, ge=2, le=7)
     extend_on: list[Literal["check", "capture", "promotion"]] = Field(default_factory=lambda: ["check", "capture"], max_length=3)
-    positions: int = Field(default=96, ge=8, le=256)
+    positions: int = Field(default=96, ge=8, le=4096)
     evaluate: list[Preference] = Field(min_length=1, max_length=6)
 
 

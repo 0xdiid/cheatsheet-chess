@@ -15,7 +15,7 @@ import chess
 
 from . import author, benchmark, fixtures, guide, study
 from .baselines import baseline
-from .config import DEFAULTS, SHALLOW, TRIALS
+from .config import DEEP, DEFAULTS, SHALLOW, TRIALS
 from .policy import Constitution, load
 from .provider import Gateway, ProviderError
 from .records import digest, environment, freeze_manifest, interval, read_sealed, seal, verify_source, write_json, SourceDrift
@@ -51,7 +51,7 @@ def local_policy(target):
 
 
 def settings_for(args):
-    base = SHALLOW if getattr(args, "shallow", False) else DEFAULTS
+    base = SHALLOW if getattr(args, "shallow", False) else DEEP if getattr(args, "deep", False) else DEFAULTS
     return base.model_copy(update={"games_per_opponent": 2, "max_plies": 60}) if getattr(args, "quick", False) else base
 
 
@@ -266,6 +266,7 @@ def main(argv=None):
         p.add_argument("--trials", "-n", type=positive, default=TRIALS)
         p.add_argument("--fresh", action="store_true", help="start a fresh run; default resumes matching checkpoints")
         p.add_argument("--shallow", action="store_true", help="shallow tier: 300-word card, no calculations; scored separately")
+        p.add_argument("--deep", action="store_true", help="deep tier: 2000-word card, lookahead 8 wide and 4096 positions; scored separately")
         p.add_argument("--quick", action="store_true", help="small CUSTOM integration check; not the default benchmark score")
         p.set_defaults(func=evaluate_targets)
     p = sub.add_parser("build", help="write a playing card, learning guide, illustrated examples and execution contract")

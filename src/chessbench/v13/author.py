@@ -55,6 +55,15 @@ def response_outcome(response):
     return "candidate", raw, None
 
 
+def schema(settings):
+    """Constitution schema with this tier's calculation caps."""
+    data = Constitution.model_json_schema()
+    fields = data["$defs"]["Calculation"]["properties"]
+    fields["width"]["maximum"] = fields["reply_width"]["maximum"] = settings.calculation_width
+    fields["positions"]["maximum"] = settings.calculation_positions
+    return data
+
+
 def prompt(settings=DEFAULTS):
     return (
         "Write a reusable chess constitution: a written procedure that a fixed, deliberately limited executor follows move by move. "
@@ -80,7 +89,7 @@ def prompt(settings=DEFAULTS):
         f"You receive {AUTHOR_ROUNDS} revision rounds, with at most one separate format repair per round. "
         "Only public development feedback selects your final candidate; final tasks are withheld. "
         f"Selection: {AUTHOR_SPEC['selection']}\n"
-        f"Score specification: {json.dumps(benchmark.SCORE_SPEC)}\n"
+        f"Score specification: {json.dumps(benchmark.score_spec(settings))}\n"
         f"Limits: {settings.model_dump_json()}. The playing card (not the common teaching/accounting appendices) must fit guide_words. "
         + ("This tier allows no calculations: leave calculations empty and use only first and rank rules. The card fits about five short rules. "
            if settings.calculations == 0 else "Use at most one or two calculations unless the extra procedure earns its reading cost. ") +
@@ -88,7 +97,7 @@ def prompt(settings=DEFAULTS):
         f"Shared vocabulary: {json.dumps(CATALOG)}\n\n"
         f"Syntax illustration only (deliberately weak; a copy of it or of a published baseline does not score): {json.dumps(SYNTAX_EXAMPLE)}\n\n"
         f"Public development protocol: {json.dumps(fixtures.protocol('development'))}\n\n"
-        f"Schema: {json.dumps(Constitution.model_json_schema())}"
+        f"Schema: {json.dumps(schema(settings))}"
     )
 
 

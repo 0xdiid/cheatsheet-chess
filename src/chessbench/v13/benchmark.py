@@ -118,8 +118,13 @@ def game_specs(split, settings):
     return specs
 
 
-def score_components(arena, conversion, tactics, completion, words):
-    guide_factor = min(1.0, 800 / max(1, words))
+def score_spec(settings):
+    free = settings.guide_free_words
+    return {**SCORE_SPEC, "guide_factor": f"1 through {free} playing-card words, then {free} / words; hard maximum {settings.guide_words}. Shared teaching material is reported separately."}
+
+
+def score_components(arena, conversion, tactics, completion, words, free=800):
+    guide_factor = min(1.0, free / max(1, words))
     chess_quality = .7 * arena + .2 * conversion + .1 * tactics
     return {"value": round(100 * chess_quality * completion * guide_factor, 3),
             "scale": 100, "kind": "automated_proxy", "chess_quality": chess_quality,
@@ -139,7 +144,7 @@ def summarise(policy, settings, games, tasks):
     turns = [t for g in games for t in g["turns"]] + [t["decision"] for t in tasks]
     executed = execution(turns)
     size = guide.complexity(policy, settings)
-    return {"score": score_components(arena, conversion, tactics, executed["completion"], size["guide_words"]),
+    return {"score": score_components(arena, conversion, tactics, executed["completion"], size["guide_words"], settings.guide_free_words),
             "arena": {**game_summary(arena_games), "opponents": by_opponent},
             "conversion": game_summary(conversion_games),
             "tactics": {"tasks": len(tasks), "passed": sum(t["success"] for t in tasks), "by_category": by_task},
