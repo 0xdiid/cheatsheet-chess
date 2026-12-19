@@ -189,3 +189,6 @@ thead th[aria-sort]:not([aria-sort=none]) button { color: var(--ink); font-weigh
 .tabs button { font: 700 1rem var(--body); color: var(--ink); background: none; border: 2px solid var(--ink); padding: .35rem .9rem; cursor: pointer; }
 .tabs button[aria-selected=true] { background: var(--ink); color: var(--paper); }
 .tabs[hidden] { display: none; }
+
+/* One template, three pages: an element marked data-on shows only on the pages it names. */
+[data-page=home] [data-on]:not([data-on~=home]), [data-page=tiers] [data-on]:not([data-on~=tiers]), [data-page=tournament] [data-on]:not([data-on~=tournament]) { display: none !important; }

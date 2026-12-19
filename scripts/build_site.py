@@ -29,8 +29,8 @@ def page(title, body, depth=1):
             f"<title>{esc(title)} | Cheat Sheet</title><link rel=preconnect href=https://fonts.googleapis.com>"
             f"<link href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap' rel=stylesheet>"
             f"<link rel=icon href=\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♞</text></svg>\">"
-            f"<link rel=stylesheet href={up}sheet.css><nav class=crumbs><a href={up}index.html>Cheat Sheet</a> <a href={up}index.html#benchmark>Benchmark</a> "
-            f"<a href={up}index.html#open>Tournament</a> <a href={up}games/index.html>Featured games</a></nav><main class=doc>{body}</main></html>")
+            f"<link rel=stylesheet href={up}sheet.css><nav class=crumbs><a href={up}index.html>Cheat Sheet</a> <a href={up}tiers.html>Tiers</a> "
+            f"<a href={up}tournament.html>Tournament</a> <a href={up}games/index.html>Featured games</a></nav><main class=doc>{body}</main></html>")
 
 
 def inline(text): return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", esc(text))
@@ -271,7 +271,10 @@ def main(comparison, tournament, out="docs", shallow=None, deep=None):
             **{k: v for name in ("shallow", "deep") for k, v in ((name, tiers.get(name, [])), (name + "_reference", extra[name]["reference_score"] if name in extra else None))},
             "overall": overall, "reference_positions": {t: graded("reference", t).get("positions") for t in ("standard", "shallow", "deep")}, "standings": played["standings"], "matches": played["matches"], "games": len(played["games"])}
     (out / "results.json").write_text(json.dumps(data, indent=1))
-    (out / "index.html").write_text((HERE / "site_template.html").read_text().replace("/*DATA*/", json.dumps(data).replace("</", "<\\/")))
+    # ponytail: every page carries the full data; split it if page weight matters.
+    filled = (HERE / "site_template.html").read_text().replace("/*DATA*/", json.dumps(data).replace("</", "<\\/"))
+    for name, title in (("index", "Cheat Sheet: which model writes the best chess notes?"), ("tiers", "Cheat Sheet: the three tiers"), ("tournament", "Cheat Sheet: the Cheat Sheet Open")):
+        (out / f"{name}.html").write_text(filled.replace("/*PAGE*/", "home" if name == "index" else name).replace("/*TITLE*/", title))
     print(f"{len(models)} models, {len(entries)} sheets, {len(picks)} featured games -> {out}/index.html")
 
 
