@@ -25,7 +25,7 @@
 <main>
   <section id="benchmark">
     <h2>Benchmark</h2>
-    <p class="about">Every model writes three cheat sheets from scratch. Each one plays 152 games against four fixed opponents plus a set of tactics positions. The score is the mean of the three; the dots show each attempt, and each links to the sheet itself. Select a column heading to sort.</p>
+    <p class="about">Every model writes three cheat sheets from scratch. Each one plays 152 games against four fixed opponents plus a set of tactics positions. The score is the mean of the three; the dots show each attempt, and each links to the sheet itself. Positions is a separate test: the share of 701 fixed positions the sheets get right. Select a column heading to sort.</p>
     <div class="tabs" role="tablist" aria-label="Benchmark tier" id="tiers">
       <button role="tab" data-tier="standard" aria-selected="true">Standard</button>
       <button role="tab" id="shallow" data-tier="shallow" aria-selected="false">Shallow</button>
@@ -36,14 +36,23 @@
     <div class="charts">
       <figure><figcaption><b>Score against cost.</b> Up and to the left is better. The line joins the models that nothing cheaper beats; the cost axis is stretched so the cheap ones are not squashed together.</figcaption><div class="chart" id="by-cost"></div></figure>
       <figure><figcaption><b>Score against general ability.</b> Across is the Artificial Analysis Intelligence Index, a broad test of the model itself. The line is the trend; named models sit furthest from it.</figcaption><div class="chart" id="by-index"></div></figure>
+      <figure><figcaption><b>Games against positions.</b> Across is the share of 701 fixed positions a model's sheets get right. Above the trend line, a model wins more games than its move quality predicts.</figcaption><div class="chart" id="by-positions"></div></figure>
     </div>
     <h3>What three tiers show</h3>
     <ul class="about findings">
       <li><b>Look-ahead is the biggest lever.</b> Given a wider search, 18 of 20 models scored higher, by 10 points on average, for the same money ($25 for the whole field).</li>
       <li><b>The order changes with the rules.</b> Opus 5.5 goes from 10th to 1st (60.0 to 88.2). Argon, first in the standard tier, gains under a point and lands 9th.</li>
       <li><b>Models spent the search and ignored the words.</b> 59 of 60 deep sheets look wider than the standard tier allows. None came near the 2,000-word limit, and four in five still look only 3 moves ahead.</li>
-      <li><b>The three tiers together say more than any one.</b> Averaged, they track a broad outside measure of ability (rank correlation 0.87 with the Artificial Analysis Intelligence Index) better than standard (0.70), shallow (0.77) or deep (0.82) alone. Astra leads overall at 76.2.</li>
+      <li><b>The three tiers together say more than any one.</b> Averaged, they track a broad outside measure of ability (rank correlation 0.87 with the Artificial Analysis Intelligence Index) better than standard (0.70), shallow (0.77) or deep (0.82) alone. Astra has the best game average, 76.2.</li>
       <li><b>Small models are better off without look-ahead.</b> With none allowed the ceiling is 68, yet Nemotron, Luna and GLM 5.4 post their best scores there.</li>
+    </ul>
+    <h3>What fixed positions show</h3>
+    <p class="about">Every sheet also answers 701 positions with a known right move: 390 from real games graded by Stockfish, 111 forced mates, and 200 king and rook endings with exact mate distances from <a href="https://github.com/vondele/matetrack">matetrack</a>.</p>
+    <ul class="about findings">
+      <li><b>Positions agree with games, at a tenth of the computing.</b> The two orders match closely (rank correlation 0.93), and 390 positions rank sheets as consistently as 128 full games.</li>
+      <li><b>Sheets cannot follow a forced line.</b> Every sheet takes a mate in one. Half keep a mate in two, and fewer than one in ten keep a mate in four. Wider look-ahead barely helps, because sheets search for material, not for checks.</li>
+      <li><b>Winning is not the same as winning quickly.</b> With king and rook against king, the average sheet plays a fastest mating move 36% of the time; the best, by Astra, 63%.</li>
+      <li><b>Adding positions does not change who is good.</b> Overall is three parts games to one part positions. It tracks outside measures as well as games alone (0.86 against 0.87), and the top six keep their places bar one swap.</li>
     </ul>
     <div class="scroll"><table id="board"></table></div>
     <p class="key"><span class="tick"></span> <span id="ref-label"></span> scores <b id="ref"></b>.</p>
@@ -96,22 +105,23 @@ $("protocol").textContent = D.protocol;
 const money = (c) => c ? "$" + c.toFixed(2) : "free";
 for (const set of [D.models, D.shallow, D.deep, D.overall]) set.forEach((m, i) => { m.rank = m.score == null ? "" : i + 1; });
 let tier = "standard";
+const RP = D.reference_positions, GAMES_REF = (D.reference_score + D.shallow_reference + D.deep_reference) / 3;
 const TIERS = {
   standard: { rows: D.models, ref: D.reference_score, anchor: "A hand-written reference sheet" },
   shallow: { rows: D.shallow, ref: D.shallow_reference, anchor: "A hand-written five-rule sheet", note: "The shallow tier: a 300-word sheet, about five rules, and no look-ahead at all." },
-  overall: { rows: D.overall, ref: (D.reference_score + D.shallow_reference + D.deep_reference) / 3, anchor: "The hand-written sheets, averaged over the three tiers,",
-    note: "Overall is the plain mean of a model's standard, shallow and deep scores. Weighting the tiers, ranking within each, or scaling each to its own spread gives nearly the same order, and none of them tracks outside measures better. A model that has not run every tier is listed without a rank." },
+  overall: { rows: D.overall, ref: 0.75 * GAMES_REF + 0.25 * (RP.standard + RP.shallow + RP.deep) / 3, anchor: "The hand-written sheets, scored the same way,",
+    note: "Overall is three parts games to one part positions. Games is the plain mean of a model's standard, shallow and deep scores. Positions is the mean of three shares: best moves found, forced mates kept, and fastest mates played with king and rook. A model that has not run every tier is listed without a rank." },
   deep: { rows: D.deep, ref: D.deep_reference, anchor: "A hand-written reference sheet", note: "The deep tier: a sheet of up to 2,000 words whose look-ahead may be twice as wide and visit 16 times as many positions." },
 };
-const baseCols = [["model", "Model"], ["score", "Score"], [null, "Three attempts, 0 to 100"], ["arena", "Games"], ["conversion", "Winning endgames"], ["tactics", "Tactics"], ["cost", "Cost"]];
+const baseCols = [["model", "Model"], ["score", "Score"], [null, "Three attempts, 0 to 100"], ["arena", "Games"], ["conversion", "Winning endgames"], ["tactics", "Tactics"], ["positions", "Positions"], ["cost", "Cost"]];
 let sort = { key: "score", down: true };
 const drawBoard = () => {
   const by = (m) => sort.key === "model" ? short(m.model).toLowerCase() : m[sort.key] ?? -1;
   const T = TIERS[tier], shallow = tier !== "standard", ref = T.ref;
   const all = tier === "overall";
-  const cols = all ? [["model", "Model"], ["score", "Overall"], [null, "The three tiers, 0 to 100"], ["standard", "Standard"], ["shallow", "Shallow"], ["deep", "Deep"], ["cost", "Cost"]]
+  const cols = all ? [["model", "Model"], ["score", "Overall"], [null, "The three tiers, 0 to 100"], ["games", "Games"], ["positions", "Positions"], ["moves", "Best moves"], ["mates", "Forced mates"], ["endgame", "Rook mates"], ["cost", "Cost"]]
     : shallow ? [...baseCols, ["standard", "Standard"]] : baseCols;
-  const num = (v) => v == null ? "" : v.toFixed(1);
+  const num = (v) => v == null ? "" : v.toFixed(1), share = (v) => v == null ? "" : v.toFixed(0) + "%";
   $("ref").textContent = ref.toFixed(1);
   $("ref-label").textContent = T.anchor;
   $("tier-note").hidden = !shallow;
@@ -123,14 +133,14 @@ const drawBoard = () => {
       if (all) return `<tr><td class=num>${m.rank}</td><th scope=row>${esc(short(m.model))}<small>${esc(m.model.split("/")[0])}</small></th>
         <td class="num big">${m.score == null ? "<small>not every tier run</small>" : m.score.toFixed(1)}</td>
         <td><div class=strip><i class=tick style="left:${ref}%"></i>${["standard", "shallow", "deep"].filter((t) => m[t] != null).map((t) => `<span class=dot style="left:${m[t]}%" title="${t}: ${m[t].toFixed(1)}"><span>${t} ${m[t].toFixed(0)}</span></span>`).join("")}</div></td>
-        <td class=num>${num(m.standard)}</td><td class=num>${num(m.shallow)}</td><td class=num>${num(m.deep)}</td><td class=num>${money(m.cost)}</td></tr>`;
+        <td class=num>${num(m.games)}</td><td class=num>${num(m.positions)}</td><td class=num>${share(m.moves)}</td><td class=num>${share(m.mates)}</td><td class=num>${share(m.endgame)}</td><td class=num>${money(m.cost)}</td></tr>`;
       const dots = m.trials.map((t) => t.sheet
         ? `<a class=dot style="left:${t.score}%" href="${t.sheet}" title="Attempt ${t.trial}: ${t.score.toFixed(1)}. Read this sheet"><span>${t.score.toFixed(0)}</span></a>`
         : `<span class="dot void" style="left:0%" title="Attempt ${t.trial}: no valid sheet"></span>`).join("");
       return `<tr><td class=num>${m.rank}</td><th scope=row>${esc(short(m.model))}<small>${esc(m.model.split("/")[0])}</small></th>
         <td class="num big">${m.score.toFixed(1)}<small>&plusmn;${m.spread.toFixed(1)}</small></td>
         <td><div class=strip><i class=tick style="left:${ref}%"></i>${dots}</div></td>
-        <td class=num>${pct(m.arena)}</td><td class=num>${pct(m.conversion)}</td><td class=num>${pct(m.tactics)}</td><td class=num>${money(m.cost)}</td>${shallow ? `<td class=num>${m.standard == null ? "" : m.standard.toFixed(1)}</td>` : ""}</tr>`;
+        <td class=num>${pct(m.arena)}</td><td class=num>${pct(m.conversion)}</td><td class=num>${pct(m.tactics)}</td><td class=num title="Best moves ${share(m.moves)}, forced mates ${share(m.mates)}, rook mates ${share(m.endgame)}">${num(m.positions)}</td><td class=num>${money(m.cost)}</td>${shallow ? `<td class=num>${m.standard == null ? "" : m.standard.toFixed(1)}</td>` : ""}</tr>`;
     }).join("") + "</tbody>";
 };
 drawBoard();
@@ -141,7 +151,7 @@ $("tiers").addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b) return;
   tier = b.dataset.tier;
-  if (!["model", "score", "cost"].includes(sort.key)) sort = { key: "score", down: true };
+  if (!["model", "score", "positions", "cost"].includes(sort.key)) sort = { key: "score", down: true };
   for (const t of $("tiers").children) t.setAttribute("aria-selected", t === b);
   drawBoard(); drawCharts();
 });
@@ -162,7 +172,7 @@ const scatter = (id, rows, ref, { x, ticks, label, tipX, line, named }) => {
   // Best score first; a name that would sit on an earlier one is left to the hover text.
   const labels = [];
   for (const m of [...named].sort((a, b) => b.score - a.score))
-    if (!labels.some((o) => Math.abs(px(o.v) - px(m.v)) < 120 && Math.abs(py(o.score) - py(m.score)) < 18)) labels.push(m);
+    if (!labels.some((o) => Math.abs(px(o.v) - px(m.v)) < 170 && Math.abs(py(o.score) - py(m.score)) < 36)) labels.push(m);
   $(id).innerHTML = `<svg width=${W} height=${H} viewBox="0 0 ${W} ${H}" role=img aria-label="Score against ${label.toLowerCase()}. The same numbers are in the table below.">${grid}
     <text class=axis x=${(L + W - R) / 2} y=${H - 6} text-anchor=middle>${label}</text>
     <line class=ref x1=${L} x2=${W - R} y1=${py(ref)} y2=${py(ref)} /><text class=axis x=${L + 4} y=${py(ref) - 6}>hand-written</text>
@@ -179,13 +189,20 @@ const drawCharts = () => {
   scatter("by-cost", cost, T.ref, { x: (c) => Math.log(Math.max(c, lo) / lo) / Math.log(hi / lo), label: "Cost of the attempts", tipX: money,
     ticks: [[lo, "free"], [0.1, "$0.10"], [0.5, "$0.50"], [2, "$2"], [10, "$10"]], line: front.map((m) => [m.v, m.score]), named: front });
   // Least-squares trend; the four models furthest from it are named.
-  const pts = scored.filter((m) => m.index != null).map((m) => ({ ...m, v: m.index })), n = pts.length;
-  const mx = pts.reduce((a, m) => a + m.v, 0) / n, my = pts.reduce((a, m) => a + m.score, 0) / n;
-  const slope = pts.reduce((a, m) => a + (m.v - mx) * (m.score - my), 0) / pts.reduce((a, m) => a + (m.v - mx) ** 2, 0);
-  const fit = (v) => my + slope * (v - mx);
-  scatter("by-index", pts, T.ref, { x: (v) => (v - 10) / 60, label: "Intelligence Index", tipX: (v) => "index " + v,
-    ticks: [10, 20, 30, 40, 50, 60, 70].map((v) => [v, v]), line: [[12, fit(12)], [66, fit(66)]],
-    named: [...pts].sort((a, b) => Math.abs(b.score - fit(b.v)) - Math.abs(a.score - fit(a.v))).slice(0, 4) });
+  const trend = (id, pts, ref, x0, x1, opts) => {
+    const n = pts.length, mx = pts.reduce((a, m) => a + m.v, 0) / n, my = pts.reduce((a, m) => a + m.score, 0) / n;
+    const slope = pts.reduce((a, m) => a + (m.v - mx) * (m.score - my), 0) / pts.reduce((a, m) => a + (m.v - mx) ** 2, 0);
+    const fit = (v) => my + slope * (v - mx);
+    scatter(id, pts, ref, { ...opts, line: [[x0, fit(x0)], [x1, fit(x1)]],
+      named: [...pts].sort((a, b) => Math.abs(b.score - fit(b.v)) - Math.abs(a.score - fit(a.v))).slice(0, 4) });
+  };
+  trend("by-index", scored.filter((m) => m.index != null).map((m) => ({ ...m, v: m.index })), T.ref, 12, 66,
+    { x: (v) => (v - 10) / 60, label: "Intelligence Index", tipX: (v) => "index " + v, ticks: [10, 20, 30, 40, 50, 60, 70].map((v) => [v, v]) });
+  // Overall already contains the position score, so that tab plots games alone against it.
+  const all = tier === "overall", pos = scored.filter((m) => m.positions != null).map((m) => ({ ...m, v: m.positions, score: all ? m.games : m.score }));
+  const [p0, p1] = [Math.floor(Math.min(...pos.map((m) => m.v)) / 5) * 5, Math.ceil(Math.max(...pos.map((m) => m.v)) / 5) * 5];
+  trend("by-positions", pos, all ? GAMES_REF : T.ref, p0 + 1, p1 - 1,
+    { x: (v) => (v - p0) / (p1 - p0), label: "Positions right", tipX: (v) => v.toFixed(1) + "% of positions", ticks: [...Array((p1 - p0) / 5 + 1)].map((_, i) => [p0 + 5 * i, p0 + 5 * i + "%"]) });
 };
 drawCharts();
 for (const ev of ["mouseover", "focusin", "mouseout", "focusout"]) document.querySelector(".charts").addEventListener(ev, (e) => {

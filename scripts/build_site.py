@@ -224,12 +224,22 @@ def main(comparison, tournament, out="docs", shallow=None, deep=None):
         for m in rows: m["standard"] = standard.get(m["model"])
     index = json.loads((HERE / "external.json").read_text())["intelligence_index"]
     by_tier = {"standard": {m["model"]: m for m in models}, **{name: {m["model"]: m for m in rows} for name, rows in tiers.items()}}
+    # Position test: share of fixed positions a model's sheets get right (scripts/position_test.py).
+    positions, parts = json.loads((HERE / "positions.json").read_text()), ("moves", "mates", "endgame")
+    graded = lambda name, tier: {**positions[name][tier], "positions": statistics.fmean(positions[name][tier].values())} if tier in positions.get(name, {}) else {}
+    for tier, rows in by_tier.items():
+        for name, m in rows.items(): m.update(graded(name, tier))
+    blend = lambda games, pos: 0.75 * games + 0.25 * pos
     overall = []
     for m in models:
         mine = {name: rows[m["model"]] for name, rows in by_tier.items() if m["model"] in rows}
         # Overall needs every tier; a model missing one is listed unranked.
-        overall.append({"model": m["model"], "score": statistics.fmean(t["score"] for t in mine.values()) if len(mine) == len(by_tier) else None,
-                        "cost": sum(t["cost"] for t in mine.values()), **{name: t["score"] for name, t in mine.items()}})
+        full = len(mine) == len(by_tier) and all("positions" in t for t in mine.values())
+        row = {"model": m["model"], "score": None, "cost": sum(t["cost"] for t in mine.values()), **{name: t["score"] for name, t in mine.items()}}
+        if full:
+            row.update(games=statistics.fmean(t["score"] for t in mine.values()), **{k: statistics.fmean(t[k] for t in mine.values()) for k in (*parts, "positions")})
+            row["score"] = blend(row["games"], row["positions"])
+        overall.append(row)
     for rows in (*by_tier.values(), {m["model"]: m for m in overall}):
         for name, m in rows.items(): m["index"] = index.get(name)
     overall.sort(key=lambda m: -(m["score"] or 0))
@@ -259,7 +269,7 @@ def main(comparison, tournament, out="docs", shallow=None, deep=None):
     data = {"hero": hero, "knockout": knockout(ranked[:1 << (len(ranked).bit_length() - 1)], played["matches"]), "protocol": report["version"], "reference_score": report["reference_score"],
             "models": sorted(models, key=lambda m: -m["score"]), "scoring": played["scoring"],
             **{k: v for name in ("shallow", "deep") for k, v in ((name, tiers.get(name, [])), (name + "_reference", extra[name]["reference_score"] if name in extra else None))},
-            "overall": overall, "standings": played["standings"], "matches": played["matches"], "games": len(played["games"])}
+            "overall": overall, "reference_positions": {t: graded("reference", t).get("positions") for t in ("standard", "shallow", "deep")}, "standings": played["standings"], "matches": played["matches"], "games": len(played["games"])}
     (out / "results.json").write_text(json.dumps(data, indent=1))
     (out / "index.html").write_text((HERE / "site_template.html").read_text().replace("/*DATA*/", json.dumps(data).replace("</", "<\\/")))
     print(f"{len(models)} models, {len(entries)} sheets, {len(picks)} featured games -> {out}/index.html")

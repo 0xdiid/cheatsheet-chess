@@ -1,0 +1,359 @@
+{
+ "anthropic/claude-fable-5.2": {
+  "deep": {
+   "endgame": 37.0,
+   "mates": 25.2,
+   "moves": 66.0
+  },
+  "shallow": {
+   "endgame": 35.5,
+   "mates": 18.6,
+   "moves": 61.2
+  },
+  "standard": {
+   "endgame": 45.3,
+   "mates": 21.3,
+   "moves": 61.3
+  }
+ },
+ "anthropic/claude-haiku-5.5": {
+  "deep": {
+   "endgame": 23.0,
+   "mates": 18.9,
+   "moves": 56.2
+  },
+  "shallow": {
+   "endgame": 31.7,
+   "mates": 18.6,
+   "moves": 58.5
+  },
+  "standard": {
+   "endgame": 35.3,
+   "mates": 17.7,
+   "moves": 59.5
+  }
+ },
+ "anthropic/claude-opus-5.5": {
+  "deep": {
+   "endgame": 46.7,
+   "mates": 27.0,
+   "moves": 66.7
+  },
+  "shallow": {
+   "endgame": 36.0,
+   "mates": 19.8,
+   "moves": 61.9
+  },
+  "standard": {
+   "endgame": 39.0,
+   "mates": 19.8,
+   "moves": 61.9
+  }
+ },
+ "anthropic/claude-sonnet-5.5": {
+  "deep": {
+   "endgame": 31.2,
+   "mates": 20.7,
+   "moves": 59.1
+  },
+  "shallow": {
+   "endgame": 42.3,
+   "mates": 18.9,
+   "moves": 60.9
+  },
+  "standard": {
+   "endgame": 36.8,
+   "mates": 18.9,
+   "moves": 61.0
+  }
+ },
+ "deepseek/deepseek-v4-pro-0813": {
+  "deep": {
+   "endgame": 38.0,
+   "mates": 18.6,
+   "moves": 59.7
+  },
+  "shallow": {
+   "endgame": 32.3,
+   "mates": 18.0,
+   "moves": 58.9
+  },
+  "standard": {
+   "endgame": 38.5,
+   "mates": 17.7,
+   "moves": 52.3
+  }
+ },
+ "deepseek/deepseek-v4.1-flash-1214": {
+  "deep": {
+   "endgame": 44.5,
+   "mates": 20.4,
+   "moves": 64.5
+  },
+  "shallow": {
+   "endgame": 30.3,
+   "mates": 19.2,
+   "moves": 61.2
+  },
+  "standard": {
+   "endgame": 39.0,
+   "mates": 19.2,
+   "moves": 61.8
+  }
+ },
+ "google/gemini-4-argon": {
+  "deep": {
+   "endgame": 46.2,
+   "mates": 25.8,
+   "moves": 66.5
+  },
+  "shallow": {
+   "endgame": 33.7,
+   "mates": 21.9,
+   "moves": 64.1
+  },
+  "standard": {
+   "endgame": 52.8,
+   "mates": 21.9,
+   "moves": 65.7
+  }
+ },
+ "google/gemini-4-neon": {
+  "deep": {
+   "endgame": 47.3,
+   "mates": 26.1,
+   "moves": 63.5
+  },
+  "shallow": {
+   "endgame": 35.0,
+   "mates": 21.6,
+   "moves": 65.9
+  },
+  "standard": {
+   "endgame": 47.7,
+   "mates": 22.2,
+   "moves": 63.7
+  }
+ },
+ "meta/muse-wonder": {
+  "deep": {
+   "endgame": 38.3,
+   "mates": 24.0,
+   "moves": 64.4
+  },
+  "shallow": {
+   "endgame": 32.3,
+   "mates": 17.7,
+   "moves": 58.9
+  },
+  "standard": {
+   "endgame": 39.7,
+   "mates": 20.4,
+   "moves": 59.7
+  }
+ },
+ "minimax/minimax-m4": {
+  "deep": {
+   "endgame": 45.3,
+   "mates": 22.8,
+   "moves": 65.6
+  },
+  "shallow": {
+   "endgame": 29.7,
+   "mates": 19.2,
+   "moves": 61.4
+  },
+  "standard": {
+   "endgame": 23.2,
+   "mates": 20.4,
+   "moves": 57.4
+  }
+ },
+ "moonshotai/kimi-k3.1-pro": {
+  "deep": {
+   "endgame": 37.5,
+   "mates": 22.5,
+   "moves": 65.2
+  },
+  "shallow": {
+   "endgame": 47.3,
+   "mates": 19.2,
+   "moves": 58.8
+  },
+  "standard": {
+   "endgame": 33.5,
+   "mates": 20.4,
+   "moves": 64.7
+  }
+ },
+ "nvidia/nemotron-3-ultra-550b-a55b:free": {
+  "deep": {
+   "endgame": 8.8,
+   "mates": 17.1,
+   "moves": 56.4
+  },
+  "shallow": {
+   "endgame": 26.0,
+   "mates": 17.4,
+   "moves": 59.7
+  },
+  "standard": {
+   "endgame": 16.5,
+   "mates": 16.7,
+   "moves": 58.3
+  }
+ },
+ "openai/gpt-6-luna": {
+  "deep": {
+   "endgame": 32.2,
+   "mates": 18.0,
+   "moves": 60.7
+  },
+  "shallow": {
+   "endgame": 25.5,
+   "mates": 17.7,
+   "moves": 60.3
+  },
+  "standard": {
+   "endgame": 11.8,
+   "mates": 17.4,
+   "moves": 58.9
+  }
+ },
+ "openai/gpt-6.2-sol": {
+  "deep": {
+   "endgame": 42.5,
+   "mates": 26.1,
+   "moves": 66.5
+  },
+  "shallow": {
+   "endgame": 36.7,
+   "mates": 23.1,
+   "moves": 63.0
+  },
+  "standard": {
+   "endgame": 39.8,
+   "mates": 24.6,
+   "moves": 63.6
+  }
+ },
+ "openai/gpt-6.3-astra": {
+  "deep": {
+   "endgame": 63.2,
+   "mates": 28.5,
+   "moves": 65.6
+  },
+  "shallow": {
+   "endgame": 35.5,
+   "mates": 19.2,
+   "moves": 62.9
+  },
+  "standard": {
+   "endgame": 55.3,
+   "mates": 24.6,
+   "moves": 65.6
+  }
+ },
+ "qwen/qwen4-35b-a3b": {
+  "deep": {
+   "endgame": 17.8,
+   "mates": 16.2,
+   "moves": 51.9
+  },
+  "shallow": {
+   "endgame": 16.7,
+   "mates": 17.7,
+   "moves": 53.7
+  },
+  "standard": {
+   "endgame": 24.3,
+   "mates": 20.1,
+   "moves": 58.6
+  }
+ },
+ "qwen/qwen4-max": {
+  "deep": {
+   "endgame": 51.5,
+   "mates": 25.2,
+   "moves": 63.5
+  },
+  "shallow": {
+   "endgame": 41.8,
+   "mates": 17.1,
+   "moves": 60.9
+  },
+  "standard": {
+   "endgame": 32.2,
+   "mates": 20.7,
+   "moves": 62.9
+  }
+ },
+ "reference": {
+  "deep": {
+   "endgame": 36.5,
+   "mates": 20.7,
+   "moves": 63.3
+  },
+  "shallow": {
+   "endgame": 36.5,
+   "mates": 18.9,
+   "moves": 61.5
+  },
+  "standard": {
+   "endgame": 36.5,
+   "mates": 20.7,
+   "moves": 63.3
+  }
+ },
+ "x-ai/grok-4.7": {
+  "deep": {
+   "endgame": 37.2,
+   "mates": 24.0,
+   "moves": 64.5
+  },
+  "shallow": {
+   "endgame": 35.3,
+   "mates": 19.5,
+   "moves": 61.5
+  },
+  "standard": {
+   "endgame": 42.8,
+   "mates": 20.7,
+   "moves": 62.0
+  }
+ },
+ "z-ai/glm-5.3-flash": {
+  "deep": {
+   "endgame": 28.8,
+   "mates": 19.2,
+   "moves": 58.3
+  },
+  "shallow": {
+   "endgame": 43.5,
+   "mates": 16.2,
+   "moves": 53.2
+  },
+  "standard": {
+   "endgame": 33.3,
+   "mates": 18.0,
+   "moves": 57.4
+  }
+ },
+ "z-ai/glm-5.4": {
+  "deep": {
+   "endgame": 22.5,
+   "mates": 17.7,
+   "moves": 58.5
+  },
+  "shallow": {
+   "endgame": 46.8,
+   "mates": 18.3,
+   "moves": 59.0
+  },
+  "standard": {
+   "endgame": 24.3,
+   "mates": 18.3,
+   "moves": 59.7
+  }
+ }
+}
