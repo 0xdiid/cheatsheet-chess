@@ -42,7 +42,7 @@
     </div>
     <ul class="about findings" data-on="home">
       <li><b>Money stops mattering early.</b> <span id="value-note"></span></li>
-      <li><b>General ability predicts the order, mostly.</b> Overall scores follow the Intelligence Index closely (rank correlation 0.86 across the 20 models that have an index figure; Opus 5.6 is too new to have one). The named models are the exceptions: Argon and Grok write better sheets than their index suggests, Sonnet worse.</li>
+      <li><b>General ability predicts the order, mostly.</b> Overall scores follow the Intelligence Index closely (rank correlation 0.88 across the 21 models). The named models are the exceptions: Argon and Grok write better sheets than their index suggests, Sonnet worse.</li>
       <li><b>The size of the sheet changes who wins.</b> Look-ahead is the biggest lever, and small models do best with none. <a href="tiers.html">See the three tiers</a>.</li>
     </ul>
     <h3 data-on="tiers">What three tiers show</h3>
@@ -50,7 +50,7 @@
       <li><b>Look-ahead is the biggest lever.</b> Given a wider search, 19 of 21 models scored higher, by 10 points on average, for the same money ($28 for the whole field).</li>
       <li><b>The order changes with the rules.</b> Opus 5.5 goes from 11th to 1st (60.0 to 88.2). Opus 5.6, first in the standard tier, is 5th here, and Argon, second, gains under a point and lands 10th.</li>
       <li><b>Models spent the search and ignored the words.</b> 62 of 63 deep sheets look wider than the standard tier allows. None came near the 2,000-word limit, and four in five still look only 3 moves ahead.</li>
-      <li><b>The three tiers together say more than any one.</b> Averaged, they track a broad outside measure of ability (rank correlation 0.87 with the Artificial Analysis Intelligence Index) better than standard (0.70), shallow (0.77) or deep (0.82) alone. Opus 5.6 has the best game average, 76.5, ahead of Astra's 76.2.</li>
+      <li><b>The three tiers together say more than any one.</b> Averaged, they track a broad outside measure of ability (rank correlation 0.88 with the Artificial Analysis Intelligence Index) better than standard (0.73), shallow (0.79) or deep (0.82) alone. Opus 5.6 has the best game average, 76.5, ahead of Astra's 76.2.</li>
       <li><b>Small models are better off without look-ahead.</b> With none allowed the ceiling is 68, yet Nemotron, Luna and GLM 5.4 post their best scores there.</li>
     </ul>
     <h3 data-on="tiers">What fixed positions show</h3>
@@ -59,7 +59,7 @@
       <li><b>Positions agree with games, at a tenth of the computing.</b> The two orders match closely (rank correlation 0.93), and 390 positions rank sheets as consistently as 128 full games.</li>
       <li><b>Sheets cannot follow a forced line.</b> Every sheet takes a mate in one. Half keep a mate in two, and fewer than one in ten keep a mate in four. Wider look-ahead barely helps, because sheets search for material, not for checks.</li>
       <li><b>Winning is not the same as winning quickly.</b> With king and rook against king, the average sheet plays a fastest mating move 36% of the time; the best, by Astra, 63%.</li>
-      <li><b>Adding positions does not change who is good.</b> Overall is three parts games to one part positions. It tracks outside measures as well as games alone (0.86 against 0.87), and the top six by games are the top six overall.</li>
+      <li><b>Adding positions does not change who is good.</b> Overall is three parts games to one part positions. It tracks outside measures as well as games alone (0.88 for both), and the top six by games are the top six overall.</li>
     </ul>
     <div class="scroll"><table id="board"></table></div>
     <p class="key"><span class="tick"></span> <span id="ref-label"></span> scores <b id="ref"></b>.</p>

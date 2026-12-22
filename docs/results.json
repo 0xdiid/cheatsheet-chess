@@ -301,7 +301,7 @@
    "mates": 24.9,
    "moves": 65.1,
    "positions": 47.4,
-   "index": null
+   "index": 65
   },
   {
    "model": "google/gemini-4-argon",
@@ -988,7 +988,7 @@
    "mates": 19.2,
    "moves": 64.4,
    "positions": 39.76666666666667,
-   "index": null
+   "index": 65
   },
   {
    "model": "google/gemini-4-argon",
@@ -1759,7 +1759,7 @@
    "mates": 25.2,
    "moves": 64.3,
    "positions": 49.099999999999994,
-   "index": null
+   "index": 65
   },
   {
    "model": "anthropic/claude-fable-5.2",
@@ -2302,7 +2302,7 @@
    "mates": 23.099999999999998,
    "endgame": 48.56666666666666,
    "positions": 45.42222222222222,
-   "index": null
+   "index": 65
   },
   {
    "model": "google/gemini-4-neon",

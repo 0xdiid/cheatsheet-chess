@@ -1,9 +1,10 @@
 {
- "source": "Artificial Analysis Intelligence Index, as listed in the OpenRouter model catalog on 2026-12-17",
+ "source": "Artificial Analysis Intelligence Index, as listed in the OpenRouter model catalog on 2026-12-17; claude-opus-5.6 (max effort) added 2026-12-21",
  "intelligence_index": {
   "anthropic/claude-fable-5.2": 65,
   "anthropic/claude-haiku-5.5": 37,
   "anthropic/claude-opus-5.5": 59,
+  "anthropic/claude-opus-5.6": 65,
   "anthropic/claude-sonnet-5.5": 55,
   "deepseek/deepseek-v4-pro-0813": 23,
   "deepseek/deepseek-v4.1-flash-1214": 41,
