@@ -1,0 +1,470 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "capture",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "attacked",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "recapture",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "equal",
+              "concept": "capture_value",
+              "value": 9
+            }
+          ],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "development_balance",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [],
+      "id": "compare",
+      "max_depth": 3,
+      "name": "Compare",
+      "positions": 256,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 3,
+      "width": 4
+    },
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_mate",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "false",
+          "concept": "hanging",
+          "value": null
+        }
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_confinement",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_proximity",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_mobility",
+          "direction": "lower"
+        }
+      ],
+      "extend_on": [],
+      "id": "net",
+      "max_depth": 3,
+      "name": "Net",
+      "positions": 256,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 2,
+      "width": 4
+    }
+  ],
+  "definitions": [
+    {
+      "condition": {
+        "all": [],
+        "any": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "recapture",
+            "value": null
+          },
+          {
+            "all": [
+              {
+                "all": [],
+                "any": [],
+                "comparison": "at_least",
+                "concept": "capture_value",
+                "value": 3
+              },
+              {
+                "all": [],
+                "any": [],
+                "comparison": "at_most",
+                "concept": "moving_value",
+                "value": 3
+              }
+            ],
+            "any": [],
+            "comparison": "true",
+            "concept": null,
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "equal",
+            "concept": "capture_value",
+            "value": 9
+          }
+        ],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "sound",
+      "name": "Sound"
+    },
+    {
+      "condition": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "gives_stalemate",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "repeats",
+            "value": null
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "no_draw",
+      "name": "No draw"
+    }
+  ],
+  "format_version": "1.3",
+  "name": "Check, Compare, Convert",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate",
+      "name": "Mate",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "at_most",
+              "concept": "moving_value",
+              "value": 3
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "at_least",
+              "concept": "fork_value",
+              "value": 5
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "rank",
+      "id": "fork",
+      "name": "Fork",
+      "when": null
+    },
+    {
+      "calculation": "net",
+      "candidates": {
+        "order": [
+          {
+            "concept": "sound",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_mobility",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "no_draw",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "mating",
+      "name": "Trap king",
+      "when": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "endgame",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_least",
+            "concept": "material",
+            "value": 5
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      }
+    },
+    {
+      "calculation": "compare",
+      "candidates": {
+        "order": [
+          {
+            "concept": "sound",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "no_draw",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "pawns",
+      "name": "Advance",
+      "when": {
+        "all": [],
+        "any": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "endgame",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_least",
+            "concept": "material",
+            "value": 5
+          }
+        ],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      }
+    },
+    {
+      "calculation": "compare",
+      "candidates": {
+        "order": [
+          {
+            "concept": "sound",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "castle",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "centre",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "no_draw",
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "main",
+      "name": "Otherwise",
+      "when": null
+    }
+  ]
+}

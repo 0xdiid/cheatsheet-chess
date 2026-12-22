@@ -1,0 +1,599 @@
+{
+  "calculations": [
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "quiet_or_sound",
+          "value": null
+        }
+      },
+      "depth": 2,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_safety",
+          "direction": "higher"
+        },
+        {
+          "concept": "centre",
+          "direction": "higher"
+        },
+        {
+          "concept": "development_balance",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "capture"
+      ],
+      "id": "main",
+      "max_depth": 4,
+      "name": "Move, reply, recapture",
+      "positions": 4096,
+      "replies": {
+        "order": [
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "moving_value",
+            "direction": "lower"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 8,
+      "width": 8
+    },
+    {
+      "candidates": {
+        "order": [
+          {
+            "concept": "gives_mate",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "quiet_or_sound",
+          "value": null
+        }
+      },
+      "depth": 3,
+      "evaluate": [
+        {
+          "concept": "material",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_confinement",
+          "direction": "higher"
+        },
+        {
+          "concept": "king_mobility",
+          "direction": "lower"
+        },
+        {
+          "concept": "king_proximity",
+          "direction": "higher"
+        }
+      ],
+      "extend_on": [
+        "check"
+      ],
+      "id": "convert",
+      "max_depth": 5,
+      "name": "Confine the king",
+      "positions": 4096,
+      "replies": {
+        "order": [
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "gives_check",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "reply_width": 7,
+      "width": 6
+    }
+  ],
+  "definitions": [
+    {
+      "condition": {
+        "all": [],
+        "any": [
+          {
+            "all": [
+              {
+                "all": [],
+                "any": [],
+                "comparison": "true",
+                "concept": "capture",
+                "value": null
+              },
+              {
+                "all": [],
+                "any": [],
+                "comparison": "true",
+                "concept": "safe",
+                "value": null
+              }
+            ],
+            "any": [],
+            "comparison": "true",
+            "concept": null,
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_least",
+            "concept": "capture_value",
+            "value": 9
+          },
+          {
+            "all": [
+              {
+                "all": [],
+                "any": [],
+                "comparison": "at_least",
+                "concept": "capture_value",
+                "value": 5
+              },
+              {
+                "all": [],
+                "any": [],
+                "comparison": "at_most",
+                "concept": "moving_value",
+                "value": 5
+              }
+            ],
+            "any": [],
+            "comparison": "true",
+            "concept": null,
+            "value": null
+          },
+          {
+            "all": [
+              {
+                "all": [],
+                "any": [],
+                "comparison": "at_least",
+                "concept": "capture_value",
+                "value": 3
+              },
+              {
+                "all": [],
+                "any": [],
+                "comparison": "at_most",
+                "concept": "moving_value",
+                "value": 3
+              }
+            ],
+            "any": [],
+            "comparison": "true",
+            "concept": null,
+            "value": null
+          },
+          {
+            "all": [
+              {
+                "all": [],
+                "any": [],
+                "comparison": "true",
+                "concept": "capture",
+                "value": null
+              },
+              {
+                "all": [],
+                "any": [],
+                "comparison": "equal",
+                "concept": "moving_value",
+                "value": 1
+              }
+            ],
+            "any": [],
+            "comparison": "true",
+            "concept": null,
+            "value": null
+          }
+        ],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "sound_trade",
+      "name": "Sound capture"
+    },
+    {
+      "condition": {
+        "all": [],
+        "any": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "safe",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "sound_trade",
+            "value": null
+          }
+        ],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "sensible",
+      "name": "Safe move or sound capture"
+    },
+    {
+      "condition": {
+        "all": [],
+        "any": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "repeats",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_most",
+            "concept": "material",
+            "value": -3
+          }
+        ],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "no_wasted_repeat",
+      "name": "Repeat only when clearly behind"
+    },
+    {
+      "condition": {
+        "all": [],
+        "any": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "false",
+            "concept": "capture",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "sound_trade",
+            "value": null
+          }
+        ],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      },
+      "id": "quiet_or_sound",
+      "name": "Quiet move or sound capture"
+    }
+  ],
+  "format_version": "1.3",
+  "name": "Check, Count, Improve",
+  "rules": [
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [],
+        "source": "checks",
+        "where": {
+          "all": [],
+          "any": [],
+          "comparison": "true",
+          "concept": "gives_mate",
+          "value": null
+        }
+      },
+      "choose": "first",
+      "id": "mate",
+      "name": "Take checkmate",
+      "when": null
+    },
+    {
+      "calculation": "convert",
+      "candidates": {
+        "order": [
+          {
+            "concept": "promotion_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "advance",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "equal",
+              "concept": "moving_value",
+              "value": 1
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "safe",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "gives_stalemate",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "pawns",
+      "name": "With a modest winning edge, march safe pawns",
+      "when": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "endgame",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_least",
+            "concept": "material",
+            "value": 3
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_most",
+            "concept": "material",
+            "value": 8
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      }
+    },
+    {
+      "calculation": "convert",
+      "candidates": {
+        "order": [
+          {
+            "concept": "material",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_mobility",
+            "direction": "lower"
+          },
+          {
+            "concept": "king_proximity",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_confinement",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "sensible",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "repeats",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "false",
+              "concept": "gives_stalemate",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "finish",
+      "name": "When winning an ending, confine the king",
+      "when": {
+        "all": [
+          {
+            "all": [],
+            "any": [],
+            "comparison": "true",
+            "concept": "endgame",
+            "value": null
+          },
+          {
+            "all": [],
+            "any": [],
+            "comparison": "at_least",
+            "concept": "material",
+            "value": 3
+          }
+        ],
+        "any": [],
+        "comparison": "true",
+        "concept": null,
+        "value": null
+      }
+    },
+    {
+      "calculation": "main",
+      "candidates": {
+        "order": [
+          {
+            "concept": "material",
+            "direction": "higher"
+          },
+          {
+            "concept": "fork_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "castle",
+            "direction": "higher"
+          },
+          {
+            "concept": "development",
+            "direction": "higher"
+          },
+          {
+            "concept": "king_safety",
+            "direction": "higher"
+          },
+          {
+            "concept": "centre",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": {
+          "all": [
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "sensible",
+              "value": null
+            },
+            {
+              "all": [],
+              "any": [],
+              "comparison": "true",
+              "concept": "no_wasted_repeat",
+              "value": null
+            }
+          ],
+          "any": [],
+          "comparison": "true",
+          "concept": null,
+          "value": null
+        }
+      },
+      "choose": "calculate",
+      "id": "think",
+      "name": "Compare the best sensible moves",
+      "when": null
+    },
+    {
+      "calculation": null,
+      "candidates": {
+        "order": [
+          {
+            "concept": "safe",
+            "direction": "higher"
+          },
+          {
+            "concept": "capture_value",
+            "direction": "higher"
+          },
+          {
+            "concept": "centralization",
+            "direction": "higher"
+          }
+        ],
+        "source": "legal",
+        "where": null
+      },
+      "choose": "rank",
+      "id": "fallback",
+      "name": "Otherwise play the safest useful move",
+      "when": null
+    }
+  ]
+}

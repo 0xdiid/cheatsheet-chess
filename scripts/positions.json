@@ -50,6 +50,23 @@
    "moves": 61.9
   }
  },
+ "anthropic/claude-opus-5.6": {
+  "deep": {
+   "endgame": 57.8,
+   "mates": 25.2,
+   "moves": 64.3
+  },
+  "shallow": {
+   "endgame": 35.7,
+   "mates": 19.2,
+   "moves": 64.4
+  },
+  "standard": {
+   "endgame": 52.2,
+   "mates": 24.9,
+   "moves": 65.1
+  }
+ },
  "anthropic/claude-sonnet-5.5": {
   "deep": {
    "endgame": 31.2,
