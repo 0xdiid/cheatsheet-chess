@@ -192,3 +192,11 @@ thead th[aria-sort]:not([aria-sort=none]) button { color: var(--ink); font-weigh
 
 /* One template, three pages: an element marked data-on shows only on the pages it names. */
 [data-page=home] [data-on]:not([data-on~=home]), [data-page=tiers] [data-on]:not([data-on~=tiers]), [data-page=tournament] [data-on]:not([data-on~=tournament]) { display: none !important; }
+
+/* For the money: a bar either side of zero. */
+.worth { white-space: nowrap; }
+.strip.tight { min-width: 9rem; }
+#board:has(.worth) :is(th, td) { padding-right: .45rem; }
+#board .worth { padding-right: 0; }
+.worth i { display: inline-block; position: relative; width: 2.5rem; height: .7rem; margin-left: .5rem; vertical-align: -.05rem; background: linear-gradient(var(--faint), var(--faint)) 50% 0 / 1px 100% no-repeat; }
+.worth i b { position: absolute; top: .1rem; bottom: .1rem; background: var(--ink); }

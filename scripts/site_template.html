@@ -119,16 +119,16 @@ const TIERS = {
   standard: { rows: D.models, ref: D.reference_score, anchor: "A hand-written reference sheet" },
   shallow: { rows: D.shallow, ref: D.shallow_reference, anchor: "A hand-written five-rule sheet", note: "The shallow tier: a 300-word sheet, about five rules, and no look-ahead at all." },
   overall: { rows: D.overall, ref: 0.75 * GAMES_REF + 0.25 * (RP.standard + RP.shallow + RP.deep) / 3, anchor: "The hand-written sheets, scored the same way,",
-    note: "Overall is three parts games to one part positions. Games is the plain mean of a model's standard, shallow and deep scores. Positions is the mean of three shares: best moves found, forced mates kept, and fastest mates played with king and rook. A model that has not run every tier is listed without a rank." },
+    note: "Overall is three parts games to one part positions. Games is the plain mean of a model's standard, shallow and deep scores. Positions is the mean of three shares: best moves found, forced mates kept, and fastest mates played with king and rook. For the money is the overall score minus the score that a model's cost usually buys, from a straight line fitted to score against the logarithm of cost across the paid models; above zero is better than the price suggests. A model that has not run every tier is listed without a rank." },
   deep: { rows: D.deep, ref: D.deep_reference, anchor: "A hand-written reference sheet", note: "The deep tier: a sheet of up to 2,000 words whose look-ahead may be twice as wide and visit 16 times as many positions." },
 };
 const baseCols = [["model", "Model"], ["score", "Score"], [null, "Three attempts, 0 to 100"], ["arena", "Games"], ["conversion", "Winning endgames"], ["tactics", "Tactics"], ["positions", "Positions"], ["cost", "Cost"]];
 let sort = { key: "score", down: true };
 const drawBoard = () => {
-  const by = (m) => sort.key === "model" ? short(m.model).toLowerCase() : m[sort.key] ?? -1;
+  const by = (m) => sort.key === "model" ? short(m.model).toLowerCase() : m[sort.key] ?? -Infinity;
   const T = TIERS[tier], shallow = tier !== "standard", ref = T.ref;
   const all = tier === "overall";
-  const cols = all ? [["model", "Model"], ["score", "Overall"], [null, "The three tiers, 0 to 100"], ["games", "Games"], ["positions", "Positions"], ["moves", "Best moves"], ["mates", "Forced mates"], ["endgame", "Rook mates"], ["cost", "Cost"]]
+  const cols = all ? [["model", "Model"], ["score", "Overall"], [null, "The three tiers, 0 to 100"], ["games", "Games"], ["positions", "Positions"], ["moves", "Best moves"], ["mates", "Forced mates"], ["endgame", "Rook mates"], ["cost", "Cost"], ["value", "For the money"]]
     : shallow ? [...baseCols, ["standard", "Standard"]] : baseCols;
   const num = (v) => v == null ? "" : v.toFixed(1), share = (v) => v == null ? "" : v.toFixed(0) + "%";
   $("ref").textContent = ref.toFixed(1);
@@ -141,8 +141,8 @@ const drawBoard = () => {
     rows.map((m) => {
       if (all) return `<tr><td class=num>${m.rank}</td><th scope=row>${esc(short(m.model))}<small>${esc(m.model.split("/")[0])}</small></th>
         <td class="num big">${m.score == null ? "<small>not every tier run</small>" : m.score.toFixed(1)}</td>
-        <td><div class=strip><i class=tick style="left:${ref}%"></i>${["standard", "shallow", "deep"].filter((t) => m[t] != null).map((t) => `<span class=dot style="left:${m[t]}%" title="${t}: ${m[t].toFixed(1)}"><span>${t} ${m[t].toFixed(0)}</span></span>`).join("")}</div></td>
-        <td class=num>${num(m.games)}</td><td class=num>${num(m.positions)}</td><td class=num>${share(m.moves)}</td><td class=num>${share(m.mates)}</td><td class=num>${share(m.endgame)}</td><td class=num>${money(m.cost)}</td></tr>`;
+        <td><div class="strip tight"><i class=tick style="left:${ref}%"></i>${["standard", "shallow", "deep"].filter((t) => m[t] != null).map((t) => `<span class=dot style="left:${m[t]}%" title="${t}: ${m[t].toFixed(1)}"><span>${t} ${m[t].toFixed(0)}</span></span>`).join("")}</div></td>
+        <td class=num>${num(m.games)}</td><td class=num>${num(m.positions)}</td><td class=num>${share(m.moves)}</td><td class=num>${share(m.mates)}</td><td class=num>${share(m.endgame)}</td><td class=num>${money(m.cost)}</td><td class="num worth">${m.value == null ? "" : `${(m.value > 0 ? "+" : m.value < 0 ? "&minus;" : "") + Math.abs(m.value).toFixed(1)}<i><b style="${m.value < 0 ? "right" : "left"}:50%;width:${Math.min(50, Math.abs(m.value) / 15 * 50)}%"></b></i>`}</td></tr>`;
       const dots = m.trials.map((t) => t.sheet
         ? `<a class=dot style="left:${t.score}%" href="${t.sheet}" title="Attempt ${t.trial}: ${t.score.toFixed(1)}. Read this sheet"><span>${t.score.toFixed(0)}</span></a>`
         : `<span class="dot void" style="left:0%" title="Attempt ${t.trial}: no valid sheet"></span>`).join("");

@@ -1,5 +1,5 @@
 """Build the static results site. Usage: build_site.py COMPARISON.json TOURNAMENT_DIR [OUT_DIR=docs]"""
-import html, io, json, re, shutil, statistics, sys
+import html, io, json, math, re, shutil, statistics, sys
 from pathlib import Path
 
 import chess, chess.pgn
@@ -243,6 +243,11 @@ def main(comparison, tournament, out="docs", shallow=None, deep=None):
     for rows in (*by_tier.values(), {m["model"]: m for m in overall}):
         for name, m in rows.items(): m["index"] = index.get(name)
     overall.sort(key=lambda m: -(m["score"] or 0))
+    # For the money: overall score minus what that cost usually buys (line fitted on log cost; free models are left out).
+    paid = [m for m in overall if m["score"] is not None and m["cost"] > 0]
+    if len(paid) > 2:
+        slope, base = statistics.linear_regression([math.log2(m["cost"]) for m in paid], [m["score"] for m in paid])
+        for m in paid: m["value"] = m["score"] - (base + slope * math.log2(m["cost"]))
     played, finals = json.loads((tournament / "tournament.json").read_text()), {}
     for match in played["matches"]:
         shutil.copy(tournament / match["pgn"], out / match["pgn"])

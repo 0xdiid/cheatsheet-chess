@@ -2288,7 +2288,8 @@
    "mates": 24.099999999999998,
    "endgame": 51.333333333333336,
    "positions": 46.71111111111111,
-   "index": 64
+   "index": 64,
+   "value": 5.293820079302947
   },
   {
    "model": "anthropic/claude-opus-5.6",
@@ -2302,7 +2303,8 @@
    "mates": 23.099999999999998,
    "endgame": 48.56666666666666,
    "positions": 45.42222222222222,
-   "index": 65
+   "index": 65,
+   "value": 3.3548824336162966
   },
   {
    "model": "google/gemini-4-neon",
@@ -2316,7 +2318,8 @@
    "mates": 23.3,
    "endgame": 43.333333333333336,
    "positions": 43.666666666666664,
-   "index": 62
+   "index": 62,
+   "value": 4.285482471160293
   },
   {
    "model": "google/gemini-4-argon",
@@ -2330,7 +2333,8 @@
    "mates": 23.2,
    "endgame": 44.23333333333333,
    "positions": 44.28888888888889,
-   "index": 51
+   "index": 51,
+   "value": 6.669575241381729
   },
   {
    "model": "anthropic/claude-fable-5.2",
@@ -2344,7 +2348,8 @@
    "mates": 21.7,
    "endgame": 39.266666666666666,
    "positions": 41.266666666666666,
-   "index": 65
+   "index": 65,
+   "value": -2.676258248056598
   },
   {
    "model": "openai/gpt-6.2-sol",
@@ -2358,7 +2363,8 @@
    "mates": 24.600000000000005,
    "endgame": 39.666666666666664,
    "positions": 42.87777777777777,
-   "index": 57
+   "index": 57,
+   "value": 9.61507689095427
   },
   {
    "model": "anthropic/claude-opus-5.5",
@@ -2372,7 +2378,8 @@
    "mates": 22.2,
    "endgame": 40.56666666666667,
    "positions": 42.088888888888896,
-   "index": 59
+   "index": 59,
+   "value": -0.4512010845910339
   },
   {
    "model": "x-ai/grok-4.7",
@@ -2386,7 +2393,8 @@
    "mates": 21.400000000000002,
    "endgame": 38.43333333333333,
    "positions": 40.833333333333336,
-   "index": 35
+   "index": 35,
+   "value": 1.7578867523637811
   },
   {
    "model": "meta/muse-wonder",
@@ -2400,7 +2408,8 @@
    "mates": 20.7,
    "endgame": 36.766666666666666,
    "positions": 39.48888888888889,
-   "index": 44
+   "index": 44,
+   "value": -1.7726597792775607
   },
   {
    "model": "qwen/qwen4-max",
@@ -2414,7 +2423,8 @@
    "mates": 21.0,
    "endgame": 41.833333333333336,
    "positions": 41.75555555555555,
-   "index": 43
+   "index": 43,
+   "value": -1.8320006991947153
   },
   {
    "model": "moonshotai/kimi-k3.1-pro",
@@ -2428,7 +2438,8 @@
    "mates": 20.7,
    "endgame": 39.43333333333333,
    "positions": 41.01111111111111,
-   "index": 47
+   "index": 47,
+   "value": -1.1827613090927613
   },
   {
    "model": "deepseek/deepseek-v4.1-flash-1214",
@@ -2442,7 +2453,8 @@
    "mates": 19.599999999999998,
    "endgame": 37.93333333333333,
    "positions": 40.01111111111111,
-   "index": 41
+   "index": 41,
+   "value": 4.9299880877234585
   },
   {
    "model": "anthropic/claude-sonnet-5.5",
@@ -2456,7 +2468,8 @@
    "mates": 19.5,
    "endgame": 36.766666666666666,
    "positions": 38.86666666666667,
-   "index": 55
+   "index": 55,
+   "value": -5.849833616229333
   },
   {
    "model": "minimax/minimax-m4",
@@ -2470,7 +2483,8 @@
    "mates": 20.8,
    "endgame": 32.73333333333333,
    "positions": 38.333333333333336,
-   "index": 47
+   "index": 47,
+   "value": -2.0419077718097327
   },
   {
    "model": "z-ai/glm-5.4",
@@ -2484,7 +2498,8 @@
    "mates": 18.099999999999998,
    "endgame": 31.2,
    "positions": 36.12222222222223,
-   "index": 42
+   "index": 42,
+   "value": -6.576152070620971
   },
   {
    "model": "openai/gpt-6-luna",
@@ -2498,7 +2513,8 @@
    "mates": 17.7,
    "endgame": 23.166666666666668,
    "positions": 33.61111111111111,
-   "index": 28
+   "index": 28,
+   "value": 7.152406790709179
   },
   {
    "model": "anthropic/claude-haiku-5.5",
@@ -2512,7 +2528,8 @@
    "mates": 18.400000000000002,
    "endgame": 30.0,
    "positions": 35.48888888888889,
-   "index": 37
+   "index": 37,
+   "value": 2.5724959034368666
   },
   {
    "model": "deepseek/deepseek-v4-pro-0813",
@@ -2526,7 +2543,8 @@
    "mates": 18.099999999999998,
    "endgame": 36.266666666666666,
    "positions": 37.111111111111114,
-   "index": 23
+   "index": 23,
+   "value": -12.3849439519216
   },
   {
    "model": "z-ai/glm-5.3-flash",
@@ -2540,7 +2558,8 @@
    "mates": 17.8,
    "endgame": 35.199999999999996,
    "positions": 36.43333333333333,
-   "index": 28
+   "index": 28,
+   "value": -2.0012209376870658
   },
   {
    "model": "qwen/qwen4-35b-a3b",
@@ -2554,7 +2573,8 @@
    "mates": 18.0,
    "endgame": 19.599999999999998,
    "positions": 30.777777777777782,
-   "index": 25
+   "index": 25,
+   "value": -8.8626751821674
   },
   {
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
